@@ -1,20 +1,44 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>dotnet/efcore - Issues &amp; Pull Requests</title>
   <link href="https://github.com/dotnet/efcore" />
-  <updated>2026-11-29T00:06:26Z</updated>
+  <updated>2026-11-30T00:06:36Z</updated>
   <id>https://github.com/dotnet/efcore</id>
   <entry>
-    <title>dotnet/efcore - Issues &amp; Pull Requests - 2026-11-28</title>
-    <id>https://github.com/dotnet/efcore#2026-11-28</id>
+    <title>dotnet/efcore - Issues &amp; Pull Requests - 2026-11-29</title>
+    <id>https://github.com/dotnet/efcore#2026-11-29</id>
     <link href="https://github.com/dotnet/efcore" />
-    <updated>2026-11-29T00:06:26Z</updated>
+    <updated>2026-11-30T00:06:36Z</updated>
     <content type="html">&lt;section&gt;
   &lt;h2&gt;Issues&lt;/h2&gt;
   &lt;h3&gt;Created&lt;/h3&gt;
   &lt;ul&gt;
     &lt;li&gt;
       &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/issues/39843"&gt;[Bug] EF Core InvalidOperationException on split query with FromSql join and collection Include #39843&lt;/a&gt;
+        &lt;a href="https://github.com/dotnet/efcore/issues/39855"&gt;Compiled model: generate a deterministic model ID #39855&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/issues/39849"&gt;SQL Server: Batched inserts mixing null and non-null SqlVector values fail with error 42211 #39849&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/issues/39848"&gt;Test bug: Include_collection_with_cross_apply_with_filter relies on nondeterministic ORDER BY with Take #39848&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/issues/39846"&gt;ExecuteUpdate writes a column/JSON value into a value-converted JSON property without applying the converter, corrupting the document #39846&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/issues/39845"&gt;Comparing a complex type to an inline instance whose nested optional complex property is null drops all other comparisons #39845&lt;/a&gt;
       &lt;/div&gt;
       &lt;div&gt;&lt;/div&gt;
     &lt;/li&gt;
@@ -25,7 +49,43 @@
   &lt;ul&gt;
     &lt;li&gt;
       &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39844"&gt;Translate composed projections over null-guarded DTOs #39844&lt;/a&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39856"&gt;Generate a deterministic model ID for compiled models #39856&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39854"&gt;Escape table names in SQL Server temporal table migration SQL #39854&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39853"&gt;Quote JSON property names in json_each and json_set paths on SQLite #39853&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39852"&gt;Make GetHashCode consistent with Equals in relational query expressions #39852&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39851"&gt;Expand |DataDirectory| followed by a directory separator in MicrosoftData.Sqlite #39851&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39850"&gt;Don't report stale changes for statements that return rows in Microsoft.Data.Sqlite #39850&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39847"&gt;Don't rewrite `Any`/`All` to `Contains` when the item references the lambda parameter #39847&lt;/a&gt;
       &lt;/div&gt;
       &lt;div&gt;community-contribution&lt;/div&gt;
     &lt;/li&gt;
@@ -34,9 +94,15 @@
   &lt;ul&gt;
     &lt;li&gt;
       &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39837"&gt;[release/11.0] Source code updates from dotnet/dotnet #39837&lt;/a&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39721"&gt;Fix ExecuteUpdate setter over left-joined GroupBy projection #39721&lt;/a&gt;
       &lt;/div&gt;
-      &lt;div&gt;&lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/39738"&gt;Preserve init-only field assignments in ReplacingExpressionVisitor #39738&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
     &lt;/li&gt;
   &lt;/ul&gt;
 &lt;/section&gt;</content>
