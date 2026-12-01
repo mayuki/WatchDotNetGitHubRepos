@@ -1,6 +1,47 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>grpc/grpc - Releases</title>
   <link href="https://github.com/grpc/grpc" />
-  <updated>2026-11-30T00:07:14Z</updated>
+  <updated>2026-12-01T00:07:58Z</updated>
   <id>https://github.com/grpc/grpc</id>
+  <entry>
+    <title>grpc/grpc - Releases - 2026-11-30</title>
+    <id>https://github.com/grpc/grpc#2026-11-30</id>
+    <link href="https://github.com/grpc/grpc" />
+    <updated>2026-12-01T00:07:58Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/grpc/grpc/releases/tag/v1.86.0"&gt;Release v1.86.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;This is release 1.86.0 (&lt;a href="https://github.com/grpc/grpc/blob/master/doc/g_stands_for.md"&gt;gannet&lt;/a&gt;) of gRPC Core.&lt;/p&gt;
+&lt;p&gt;For gRPC documentation, see &lt;a href="https://grpc.io/" rel="nofollow"&gt;grpc.io&lt;/a&gt;. For previous releases, see &lt;a href="https://github.com/grpc/grpc/releases"&gt;Releases&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This release contains refinements, improvements, and bug fixes, with highlights listed below.&lt;/p&gt;
+&lt;h2&gt;Core&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[Core] Upgrade cares to 1.34.9. (&lt;a href="https://github.com/grpc/grpc/pull/43958" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43958/hovercard"&gt;#43958&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Security] Update repo roots to chromium roots. (&lt;a href="https://github.com/grpc/grpc/pull/43890" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43890/hovercard"&gt;#43890&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[EventEngine] Avoid SIGPIPE on c-ares writes to closed TCP sockets. (&lt;a href="https://github.com/grpc/grpc/pull/43802" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43802/hovercard"&gt;#43802&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[chttp2] enable map_host_header_to_authority experiment. (&lt;a href="https://github.com/grpc/grpc/pull/43799" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43799/hovercard"&gt;#43799&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[API] Channel factory for Sidechannel communication for non-xds cases. (&lt;a href="https://github.com/grpc/grpc/pull/43603" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43603/hovercard"&gt;#43603&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[XdsClient] check that resources are received from the right servers. (&lt;a href="https://github.com/grpc/grpc/pull/43695" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43695/hovercard"&gt;#43695&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[security] Update gRPC repo roots. (&lt;a href="https://github.com/grpc/grpc/pull/43699" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43699/hovercard"&gt;#43699&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Python&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[Python] Fix GIL deadlocks: Release GIL during grpc_channel_destroy/grpc_shutdown in Channel close. (&lt;a href="https://github.com/grpc/grpc/pull/43962" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43962/hovercard"&gt;#43962&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Python] Fix ARM64 Windows compiler patching with setuptools 84. (&lt;a href="https://github.com/grpc/grpc/pull/43785" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43785/hovercard"&gt;#43785&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Python] Fix the ordering of status and details in _NON_OK_CALL_REPRESENTATION. (&lt;a href="https://github.com/grpc/grpc/pull/43869" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43869/hovercard"&gt;#43869&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Python]  Raise ValueError instead of crashing when credential factories receive None. (&lt;a href="https://github.com/grpc/grpc/pull/43592" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43592/hovercard"&gt;#43592&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Python] Added Python API to retrieve library version of grpcio-status. (&lt;a href="https://github.com/grpc/grpc/pull/39037" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/39037/hovercard"&gt;#39037&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Python] grpcio-tools , grpcio-observability: drop setuptools from install_requires. (&lt;a href="https://github.com/grpc/grpc/pull/43601" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43601/hovercard"&gt;#43601&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Python] AIO Part 6 - Type Hints fixes and add Pyright for all aio files &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4697909207" data-permission-text="Title is private" data-url="https://github.com/grpc/grpc/issues/42738" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/42738/hovercard" href="https://github.com/grpc/grpc/pull/42738"&gt;#42738&lt;/a&gt;. (&lt;a href="https://github.com/grpc/grpc/pull/43608" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/43608/hovercard"&gt;#43608&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Python] AIO Part 5 - Type Hints fixes and add Pyright for all aio files. (&lt;a href="https://github.com/grpc/grpc/pull/42743" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/42743/hovercard"&gt;#42743&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
 </feed>
