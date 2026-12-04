@@ -1,27 +1,36 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>open-telemetry/opentelemetry-dotnet-contrib - Releases</title>
   <link href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib" />
-  <updated>2026-12-03T00:08:26Z</updated>
+  <updated>2026-12-04T00:07:41Z</updated>
   <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib</id>
   <entry>
-    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-02</title>
-    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-02</id>
+    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-03</title>
+    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-03</id>
     <link href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib" />
-    <updated>2026-12-03T00:08:26Z</updated>
+    <updated>2026-12-04T00:07:41Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.Wcf-1.21.0-beta.2"&gt;Instrumentation.Wcf-1.21.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Extensions-1.21.0-beta.2"&gt;Extensions-1.21.0-beta.2&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.Wcf/1.21.0-beta.2" rel="nofollow"&gt;OpenTelemetry.Instrumentation.Wcf v1.21.0-beta.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions/1.21.0-beta.2" rel="nofollow"&gt;OpenTelemetry.Extensions v1.21.0-beta.2&lt;/a&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Isolated WCF server activities and baggage to their request execution contexts.&lt;br&gt;
-(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6142" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6142/hovercard"&gt;#6142&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed unbounded memory growth when &lt;code&gt;AttachLogsToActivityEvent&lt;/code&gt; is used. Each&lt;br&gt;
+loaded copy of the assembly now adds at most 128 log and exception events&lt;br&gt;
+combined to an &lt;code&gt;Activity&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6145" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6145/hovercard"&gt;#6145&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed &lt;code&gt;AttachLogsToActivityEvent&lt;/code&gt; attaching log messages when an &lt;code&gt;Activity&lt;/code&gt;&lt;br&gt;
+has already stopped or stops during log conversion.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6145" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6145/hovercard"&gt;#6145&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.Wcf-1.21.0-beta.2/src/OpenTelemetry.Instrumentation.Wcf/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Extensions-1.21.0-beta.2/src/OpenTelemetry.Extensions/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
