@@ -1,89 +1,106 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-04T00:07:44Z</updated>
+  <updated>2026-12-05T00:06:13Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-03</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-03</id>
-    <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-04T00:07:21Z</updated>
+    <title>aws/aws-sdk-net - Releases - 2026-12-04</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-04</id>
+    <link href="https://github.com/aws/aws-sdk-net" />
+    <updated>2026-12-05T00:05:51Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.0"&gt;Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.18.0"&gt;4.1.18.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.1.0 (2026-12-03)&lt;/h2&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+                                &lt;h3&gt;4.1.18.0 (2026-12-04 19:09 UTC)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;code&gt;AddSocketToRoom&lt;/code&gt; now rejects room names, namespaces, and socket IDs containing &lt;code&gt;U+FFFD&lt;/code&gt; or unpaired UTF-16 surrogates to prevent ambiguous group membership. This also rejects intentionally supplied &lt;code&gt;U+FFFD&lt;/code&gt; characters. Sending to and removing members from existing rooms are unchanged.&lt;/li&gt;
+&lt;li&gt;AppFabric (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;ApplicationInsights (4.1.1.0)
 &lt;ul&gt;
-&lt;li&gt;Fixed OData filter operator precedence when sending to multiple rooms with &lt;code&gt;ExceptRooms&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Fixed Socket.IO trigger routing to match namespaces using case-sensitive ordinal comparisons. Namespaces that differ only by case now require separate trigger bindings.&lt;/li&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
 &lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.21.0-beta.1"&gt;Azure.ResourceManager.NetApp_1.21.0-beta.1&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.21.0-beta.1 (2026-11-30)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;Connect (4.1.5.2)
 &lt;ul&gt;
-&lt;li&gt;Upgraded the default service API version from &lt;code&gt;2026-09-01&lt;/code&gt; to &lt;code&gt;2026-09-15-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;NetAppApplicationType.Custom&lt;/code&gt; for custom volume groups containing 2 to 12 data volumes, retaining the service wire value &lt;code&gt;"CUSTOM"&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;WorkloadApplicationType&lt;/code&gt; properties of type &lt;code&gt;NetAppVolumeWorkloadApplicationType&lt;/code&gt; to &lt;code&gt;NetAppVolumeData&lt;/code&gt; and &lt;code&gt;NetAppVolumeGroupVolume&lt;/code&gt; for identifying volume workloads.&lt;/li&gt;
+&lt;li&gt;Updating workspace visibility in docs for end customer workspace launch&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;ConnectHealth (4.1.1.3)
 &lt;ul&gt;
-&lt;li&gt;Fixed &lt;code&gt;LargeVolumeType&lt;/code&gt; and &lt;code&gt;Language&lt;/code&gt; request serialization and response deserialization on volume and volume-group models.&lt;/li&gt;
+&lt;li&gt;Documentation update for EncounterContext.unstructuredContext. The description now covers its two uses, background context the service uses to generate the clinical documentation after the session, and the optional periodontal exam setup block for real-time periodontal chart events (preview).&lt;/li&gt;
 &lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Batch_1.8.0"&gt;Azure.ResourceManager.Batch_1.8.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.8.0 (2026-12-01)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;ControlCatalog (4.1.1.0)
 &lt;ul&gt;
-&lt;li&gt;Updated the default Batch management API version to &lt;code&gt;2026-10-01&lt;/code&gt;, which adds Instance Mix, hardware settings, and zone placement and resiliency policies for pools.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;UpdateSettings&lt;/code&gt; and &lt;code&gt;UpdateSettingsAsync&lt;/code&gt; methods accepting &lt;code&gt;BatchAccountPoolPatch&lt;/code&gt; for updating pools. The existing &lt;code&gt;Update&lt;/code&gt; and &lt;code&gt;UpdateAsync&lt;/code&gt; methods accepting &lt;code&gt;BatchAccountPoolData&lt;/code&gt; remain supported without ambiguous &lt;code&gt;null&lt;/code&gt; calls.&lt;/li&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;CustomerProfiles (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;The default service API version &lt;code&gt;2026-10-01&lt;/code&gt; no longer supports &lt;code&gt;TaskAuthenticationToken&lt;/code&gt; authentication. &lt;code&gt;BatchAuthenticationMode.TaskAuthenticationToken&lt;/code&gt; remains available for compatibility with older API versions. Use &lt;code&gt;BatchAuthenticationMode.Aad&lt;/code&gt; or &lt;code&gt;BatchAuthenticationMode.SharedKey&lt;/code&gt; when configuring authentication with the default API version.&lt;/li&gt;
+&lt;li&gt;Amazon Connect Customer Profiles now supports domain replication for Amazon Connect Global Resiliency. Use CreateDomainReplicaDefinition, GetDomainReplicaDefinition, UpdateDomainReplicaDefinition, and ListDomainReplicaDefinitions to replicate a domain's configuration to the paired Region.&lt;/li&gt;
 &lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Compute.Batch_1.1.0"&gt;Azure.Compute.Batch_1.1.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.1.0 (2026-12-02)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;ElasticFileSystem (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;Added support for service API version &lt;code&gt;2026-10-01&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added mixed-VM pool configuration through &lt;code&gt;VirtualMachineSkuProfile&lt;/code&gt; and the &lt;code&gt;VmSkuProfile&lt;/code&gt; property on pool models.&lt;/li&gt;
-&lt;li&gt;Added hardware customization, zone placement, and resiliency settings to &lt;code&gt;VirtualMachineConfiguration&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Exposed the new placement policy model as &lt;code&gt;ZonePlacement&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;BatchNode.PublicIPAddress&lt;/code&gt; and &lt;code&gt;BatchNode.PublicIPv6Address&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;ContainerRegistryReference.RegistryServer&lt;/code&gt; for registry host names while retaining the legacy &lt;code&gt;RegistryServerUri&lt;/code&gt; property.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;BatchClientOptions.Audience&lt;/code&gt; to support Microsoft Entra authentication in Azure Government, Azure China, and custom clouds while retaining Azure Public Cloud as the default.&lt;/li&gt;
+&lt;li&gt;We are changing the encryption controls for new file systems to always create encrypted file systems. Starting in December 2026, all new file systems created will be encrypted.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;GroundStation (4.1.1.0)
 &lt;ul&gt;
-&lt;li&gt;Preserved positional argument ordering in &lt;code&gt;ComputeBatchModelFactory.BatchNode&lt;/code&gt;, &lt;code&gt;BatchPool&lt;/code&gt;, &lt;code&gt;BatchPoolCreateOptions&lt;/code&gt;, and &lt;code&gt;BatchPoolUpdateOptions&lt;/code&gt; by appending new optional parameters and retaining the original binary-compatible overloads.&lt;/li&gt;
-&lt;li&gt;Fixed registry server serialization to accept host names without requiring an absolute URI.&lt;/li&gt;
-&lt;li&gt;Fixed deserialization of &lt;code&gt;diskReadIOps&lt;/code&gt; and &lt;code&gt;diskWriteIOps&lt;/code&gt; to accept both JSON numbers and legacy string-encoded values.&lt;/li&gt;
-&lt;li&gt;Fixed shared-key authentication to include the content length when signing POST requests with an empty body.&lt;/li&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;/li&gt;
+&lt;li&gt;Invoicing (4.1.1.0)
 &lt;ul&gt;
-&lt;li&gt;&lt;code&gt;2026-10-01&lt;/code&gt; is now the default service version. The pool usage-metrics APIs, &lt;code&gt;BatchPoolStatistics.UsageStatistics&lt;/code&gt;, and the &lt;code&gt;RetainedData&lt;/code&gt; option members are hidden from IntelliSense and work only with &lt;code&gt;BatchClientOptions.ServiceVersion.V2025_06_01&lt;/code&gt;; with the default version, &lt;code&gt;GetPoolUsageMetrics&lt;/code&gt; and &lt;code&gt;GetPoolUsageMetricsAsync&lt;/code&gt; throw &lt;code&gt;NotSupportedException&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Add Zip as an AWS-supported 3rd party procurement portal.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;MarketplaceCatalog (4.1.2.0)
+&lt;ul&gt;
+&lt;li&gt;This release enhances the ListEntities API to support new filter value of Amend for TargetAgreementIntent for the Offer entity type.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;MarketplaceReporting (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;This release adds data subscription APIs to Marketplace Reporting. Sellers can create and manage subscriptions that deliver their marketplace reporting datasets to an Amazon S3 bucket they own.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;MediaLive (4.1.4.0)
+&lt;ul&gt;
+&lt;li&gt;AWS Elemental MediaLive adds a visibility mask (Vmask) profile with presets for Irdeto AB watermarking on CMAF Ingest and MediaPackage v2 outputs, adds frequency mode and initial offset controls to the Custom profile, and adds support for Dolby Vision profile 8.4 (HLG) in H.265 outputs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;MedicalImaging (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;PartnerCentralAnalytics (4.1.0.0)
+&lt;ul&gt;
+&lt;li&gt;This release adds the Partner Central Analytics API. AWS Partners can create and manage data subscriptions that deliver Partner Central analytics datasets to an Amazon S3 bucket they own.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;QuickSight (4.1.3.0)
+&lt;ul&gt;
+&lt;li&gt;Adds support for new capability configurations.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;S3 (4.1.4.0)
+&lt;ul&gt;
+&lt;li&gt;S3 is now generated from its Smithy model.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Wickr (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Adds support for tagging AWS Wickr networks through the Wickr Admin SDK, including tag-on-create and operations to add, remove, and list resource tags.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
@@ -92,158 +109,63 @@
             </content>
   </entry>
   <entry>
-    <title>googleapis/google-cloud-dotnet - Releases - 2026-12-03</title>
-    <id>https://github.com/googleapis/google-cloud-dotnet#2026-12-03</id>
-    <link href="https://github.com/googleapis/google-cloud-dotnet" />
-    <updated>2026-12-04T00:07:33Z</updated>
+    <title>CommunityToolkit/Windows - Releases - 2026-12-04</title>
+    <id>https://github.com/CommunityToolkit/Windows#2026-12-04</id>
+    <link href="https://github.com/CommunityToolkit/Windows" />
+    <updated>2026-12-05T00:05:54Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.DevicesAndServices.Health.V4Beta-1.0.0-beta03"&gt;Google.DevicesAndServices.Health.V4Beta version 1.0.0-beta03&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/CommunityToolkit/Windows/releases/tag/8.3.261203"&gt;8.3.261203&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
+                                &lt;h2&gt;What's Changed&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Add OvulationTest.test_type (TestType enum) and OvulationTestResult.OWN_METHOD&lt;/li&gt;
-&lt;li&gt;Add LIMBS_SWELLING, FACE_SWELLING, and NASAL_CONGESTION to SymptomValue&lt;/li&gt;
-&lt;li&gt;Add location.readonly and *.writeonly OAuth scopes&lt;/li&gt;
+&lt;li&gt;Increment MinorVersion from 2 to 3 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/michael-hawker/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/michael-hawker"&gt;@michael-hawker&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3749317074" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/765" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/765/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/765"&gt;#765&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Convert tests to UIThreadTestMethod pattern by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/michael-hawker/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/michael-hawker"&gt;@michael-hawker&lt;/a&gt; with @Copilot in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3748713691" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/764" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/764/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/764"&gt;#764&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Orientation option for Segmented  by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Avid29/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Avid29"&gt;@Avid29&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3633755777" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/747" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/747/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/747"&gt;#747&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix Segmented control's container VisualState adjustment and arrow key focus issues  by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Avid29/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Avid29"&gt;@Avid29&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3790591475" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/815" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/815/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/815"&gt;#815&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Enable crash dumps for uwp/wasdk unit tests by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="2487739755" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/493" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/493/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/493"&gt;#493&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Disable roll-forward to fix spontaneous CI build failure. by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3818544041" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/826" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/826/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/826"&gt;#826&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update .NET SDK to 9.0.310 and use global.json for CI version control by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3888087991" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/827" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/827/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/827"&gt;#827&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove SpriteVisual from visual tree in attached shadows before disposing of composition resources by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Ryken100/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Ryken100"&gt;@Ryken100&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3794738773" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/818" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/818/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/818"&gt;#818&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Enable procdump first-chance exception monitoring for WinUI 3 test diagnostics by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3898981804" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/828" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/828/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/828"&gt;#828&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;[Extensions] AlternateColor without item containers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Avid29/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Avid29"&gt;@Avid29&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3747768440" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/763" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/763/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/763"&gt;#763&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fixed DoubleToObjectConverterSample by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Avid29/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Avid29"&gt;@Avid29&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3800604233" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/823" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/823/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/823"&gt;#823&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;[RangeSelector] Add support for vertical orientation by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Illustar0/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Illustar0"&gt;@Illustar0&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3690899404" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/756" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/756/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/756"&gt;#756&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Narrow AdvancedCollectionView trimming warning so that it only triggers in unsafe usages, add SortDescription to preserve metadata by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/sylveon/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/sylveon"&gt;@sylveon&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3364828016" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/724" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/724/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/724"&gt;#724&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update Microsoft.WindowsAppSDK to 1.8 stable by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4174420183" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/837" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/837/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/837"&gt;#837&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add new Windows, Visual Studio versions to issue template by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/riverar/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/riverar"&gt;@riverar&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4221169460" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/841" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/841/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/841"&gt;#841&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove redundant property changed callback by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yourordinarycat/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yourordinarycat"&gt;@yourordinarycat&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4241788819" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/842" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/842/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/842"&gt;#842&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Changed Binding to x:Bind in WrapLayoutSample DataTemplates by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Avid29/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Avid29"&gt;@Avid29&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3798647224" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/820" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/820/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/820"&gt;#820&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Upgraded testspace to latest version by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4669533007" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/861" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/861/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/861"&gt;#861&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add SegmentedItemBackgroundBrushTransition resource by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/AndrewKeepCoding/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/AndrewKeepCoding"&gt;@AndrewKeepCoding&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3783493384" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/812" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/812/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/812"&gt;#812&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;[Duplicate] Flipped default Settings Card Action Icon in RTL contexts by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Avid29/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Avid29"&gt;@Avid29&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4842398692" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/871" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/871/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/871"&gt;#871&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Extend KeyDownTriggerBehavior with Modifiers and ability to handle already handled events by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Irina-Konovalova/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Irina-Konovalova"&gt;@Irina-Konovalova&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4444221012" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/853" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/853/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/853"&gt;#853&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Publish a machine-readable index of the Toolkit samples by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Jaylyn-Barbee/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Jaylyn-Barbee"&gt;@Jaylyn-Barbee&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5663265749" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/879" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/879/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/879"&gt;#879&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove Testspace setup and report generation steps by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6048908086" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/886" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/886/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/886"&gt;#886&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Upgrade to .NET 10, runner images to windows-2025, use only 26100 Windows SDK by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6048831666" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/885" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/885/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/885"&gt;#885&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix Uno CI jobs failing in uno-check after runner image added .NET 11 SDK by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nmetulev/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nmetulev"&gt;@nmetulev&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6571178932" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/893" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/893/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/893"&gt;#893&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Use object as ConditionalWeakTable value type in CompositionObjectCache by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6520457369" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/891" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/891/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/891"&gt;#891&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add PR feed exception for well-known dependency authors by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6589668843" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/897" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/897/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/897"&gt;#897&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add PR feed exception for well-known dependency authors by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6634605448" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/902" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/902/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/902"&gt;#902&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add PR feed exception for well-known dependency authors by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6685907618" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/903" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/903/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/903"&gt;#903&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove PR feed exceptions for frequent contributors by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Arlodotexe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Arlodotexe"&gt;@Arlodotexe&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6703427939" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/904" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/904/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/904"&gt;#904&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix Segmented selection automation providers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/azchohfi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/azchohfi"&gt;@azchohfi&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6524005512" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/892" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/892/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/892"&gt;#892&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix TokenizingTextBox counter colors on local theme changes by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/azchohfi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/azchohfi"&gt;@azchohfi&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6572215312" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/895" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/895/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/895"&gt;#895&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;RichSuggestBox: close suggestion popup on unload by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/azchohfi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/azchohfi"&gt;@azchohfi&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6592309265" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/899" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/899/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/899"&gt;#899&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
+&lt;h2&gt;New Contributors&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Update DailyRollUpDataPointsRequest.page_size limits&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Ryken100/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Ryken100"&gt;@Ryken100&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3794738773" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/818" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/818/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/818"&gt;#818&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Illustar0/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Illustar0"&gt;@Illustar0&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3690899404" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/756" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/756/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/756"&gt;#756&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/sylveon/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/sylveon"&gt;@sylveon&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3364828016" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/724" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/724/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/724"&gt;#724&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/riverar/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/riverar"&gt;@riverar&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4221169460" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/841" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/841/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/841"&gt;#841&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yourordinarycat/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yourordinarycat"&gt;@yourordinarycat&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4241788819" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/842" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/842/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/842"&gt;#842&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Irina-Konovalova/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Irina-Konovalova"&gt;@Irina-Konovalova&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4444221012" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/853" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/853/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/853"&gt;#853&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nmetulev/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nmetulev"&gt;@nmetulev&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6571178932" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/893" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/893/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/893"&gt;#893&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.AgentRegistry.V1-1.1.0"&gt;Google.Cloud.AgentRegistry.V1 version 1.1.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Publish Agent Registry v1 public protos for Skill, SkillRevision, Finding, Publisher, AiApplication, and SkillEncryptionSpec&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Update resource patterns, field behaviors, and comments across AgentRegistry, Agent, Endpoint, McpServer, and Service&lt;/li&gt;
-&lt;li&gt;Update documentation for field source in Binding message and field source in FetchAvailableBindingsRequest message&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.DevicesAndServices.Health.V4-1.0.0-beta05"&gt;Google.DevicesAndServices.Health.V4 version 1.0.0-beta05&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add &lt;code&gt;data_source_family&lt;/code&gt; filter to &lt;code&gt;ReconcileDataPointsRequest&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Add &lt;code&gt;OvulationTest.test_type&lt;/code&gt; (&lt;code&gt;TestType&lt;/code&gt; enum) and &lt;code&gt;OvulationTestResult.OWN_METHOD&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Add &lt;code&gt;LIMBS_SWELLING&lt;/code&gt;, &lt;code&gt;FACE_SWELLING&lt;/code&gt;, and &lt;code&gt;NASAL_CONGESTION&lt;/code&gt; to &lt;code&gt;SymptomValue&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Add &lt;code&gt;ecg.readonly&lt;/code&gt;, &lt;code&gt;irn.readonly&lt;/code&gt;, &lt;code&gt;location.readonly&lt;/code&gt;, and &lt;code&gt;*.writeonly&lt;/code&gt; OAuth scopes&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Bug fixes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Pagination feature is changed for method &lt;code&gt;DailyRollUpDataPoints&lt;/code&gt; in service &lt;code&gt;DataPointsService&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Document numeric Health User ID support in resource names and updated &lt;code&gt;DailyRollUpDataPointsRequest.page_size&lt;/code&gt; limits&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.AuditManager.V1-1.5.0"&gt;Google.Cloud.AuditManager.V1 version 1.5.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;API regeneration: 20261125T170101Z (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6609678330" data-permission-text="Title is private" data-url="https://github.com/googleapis/google-cloud-dotnet/issues/16133" data-hovercard-type="pull_request" data-hovercard-url="/googleapis/google-cloud-dotnet/pull/16133/hovercard" href="https://github.com/googleapis/google-cloud-dotnet/pull/16133"&gt;#16133&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Add AgentAnomalyDetectionService API for v1&lt;/li&gt;
-&lt;li&gt;Add the ApiHubAddon service to list, get and configure API hub addons&lt;/li&gt;
-&lt;li&gt;Add the RetrieveApiViews, FetchAdditionalSpecContent and ConfigureAndDeployServer methods to ApiHub&lt;/li&gt;
-&lt;li&gt;Add the ManagePluginInstanceSourceData method to ApiHubPlugin&lt;/li&gt;
-&lt;li&gt;Add the UpdateApiHubInstance method to Provisioning&lt;/li&gt;
-&lt;li&gt;Add the apihub.readonly and apihub.readwrite OAuth scopes to the default scopes&lt;/li&gt;
-&lt;li&gt;Add new fields and enum values to existing messages&lt;/li&gt;
-&lt;li&gt;Add report_export_formats field to GenerateAuditReportRequest, AuditReport, and AuditSchedule&lt;/li&gt;
-&lt;li&gt;Add ReportExportFormat enum&lt;/li&gt;
-&lt;li&gt;Add DONE_WITH_ERRORS value to AuditReport.ReportGenerationState&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Update field and method descriptions&lt;/li&gt;
-&lt;li&gt;Clarify that audit schedules support organizations, folders, and projects&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Spanner-5.13.0-beta15"&gt;Google.Cloud.Spanner version 5.13.0-beta15&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;Bug fixes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Assign universe domain as long as both Endpoint and ChannelCredential arent set&lt;/li&gt;
-&lt;li&gt;Prefer env var for universe domain if not specified in connection string&lt;/li&gt;
-&lt;li&gt;Compare universe domain in client options equality&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Storage.V1-5.1.0"&gt;Google.Cloud.Storage.V1 version 5.1.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Set universe based on credentials&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.SecretManager.V1-3.1.0"&gt;Google.Cloud.SecretManager.V1 version 3.1.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add SecretOperationsService for creating, managing, and restoring secret backups&lt;/li&gt;
-&lt;li&gt;Add Backup resource and OperationMetadata message definitions&lt;/li&gt;
-&lt;li&gt;Add State enum and state field to Secret resource&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.NetworkConnectivity.V1-2.15.0"&gt;Google.Cloud.NetworkConnectivity.V1 version 2.15.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add &lt;code&gt;export_psc_config&lt;/code&gt; (&lt;code&gt;ExportPscConfig&lt;/code&gt;) to &lt;code&gt;Hub&lt;/code&gt; and &lt;code&gt;PSC_GLOBAL_GAPI&lt;/code&gt; to &lt;code&gt;RouteType&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Add &lt;code&gt;Gateway&lt;/code&gt;, &lt;code&gt;GatewayAdvertisedRoute&lt;/code&gt;, and gateway advertised route CRUD RPCs to &lt;code&gt;HubService&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Add hybrid spoke import/export range fields and &lt;code&gt;NextHopSpoke&lt;/code&gt; on &lt;code&gt;Route&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Add &lt;code&gt;GATEWAY_SPOKES&lt;/code&gt; and &lt;code&gt;TRANSPORTS&lt;/code&gt; to &lt;code&gt;LocationFeature&lt;/code&gt; and &lt;code&gt;HYBRID_INSPECTION&lt;/code&gt; to &lt;code&gt;PresetTopology&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Mark &lt;code&gt;routing_vpcs&lt;/code&gt;, &lt;code&gt;field_paths_pending_update&lt;/code&gt;, and &lt;code&gt;proposed_include_export_ranges&lt;/code&gt; as &lt;code&gt;OUTPUT_ONLY&lt;/code&gt; and update comments in &lt;code&gt;hub.proto&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Logging.NLog-6.2.0"&gt;Google.Cloud.Logging.NLog version 6.2.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;Bug fixes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Fix the client builder passing an opaque ChannelCredential&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Logging.Log4Net-5.1.0"&gt;Google.Cloud.Logging.Log4Net version 5.1.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;Bug fixes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Keep GoogleCredential unwrapped for the ClientBuilderBase&lt;/li&gt;
-&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/CommunityToolkit/Windows/compare/v8.2.251219...8.3.261203"&gt;&lt;tt&gt;v8.2.251219...8.3.261203&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
@@ -251,33 +173,177 @@
             </content>
   </entry>
   <entry>
-    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-03</title>
-    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-03</id>
+    <title>dotnet/aspire - Releases - 2026-12-04</title>
+    <id>https://github.com/dotnet/aspire#2026-12-04</id>
+    <link href="https://github.com/dotnet/aspire" />
+    <updated>2026-12-05T00:05:55Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/microsoft/aspire/releases/tag/v17.0.1"&gt;Aspire 17.0.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;What's New in Aspire 17.0.1&lt;/h2&gt;
+&lt;p&gt;Patch release for Aspire 17.0 that fixes AppHost updates and debugging, improves dashboard and tray usability, and updates container orchestration and PostgreSQL integrations.&lt;/p&gt;
+&lt;h3&gt;🐛 Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;⌨️ &lt;strong&gt;&lt;code&gt;aspire update&lt;/code&gt; honors configured channels for C# AppHosts&lt;/strong&gt; — An explicit &lt;code&gt;--channel&lt;/code&gt; still takes precedence. Confirmed channel updates no longer require a successful validation restore; use &lt;code&gt;--channel &amp;lt;name&amp;gt; --dry-run&lt;/code&gt; to validate without keeping the edits. Restore failures show NuGet and MSBuild diagnostics, with best-effort redaction of credentials in known package-source URLs. (&lt;a href="https://github.com/microsoft/aspire/pull/22219" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22219/hovercard"&gt;#22219&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/danegsta/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/danegsta"&gt;David Negstad (@danegsta)&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖥️ &lt;strong&gt;The dashboard keeps you on Home when the window narrows&lt;/strong&gt; — The narrow layout shows resources in a drawer and provides a Home tab. Widening the window restores the resource table without navigating away. (&lt;a href="https://github.com/microsoft/aspire/pull/22478" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22478/hovercard"&gt;#22478&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/IEvangelist/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/IEvangelist"&gt;David Pine (@IEvangelist)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖥️ &lt;strong&gt;The dashboard resource list defaults to Comfortable&lt;/strong&gt; — Resource state and type are visible on a second line. Saved density settings are preserved, and Compact is still available under &lt;strong&gt;Settings &amp;gt; Appearance&lt;/strong&gt;. (&lt;a href="https://github.com/microsoft/aspire/pull/22391" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22391/hovercard"&gt;#22391&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖥️ &lt;strong&gt;Dashboard tooltips and context menus behave as expected&lt;/strong&gt; — Tooltips on controls and resource graph nodes work over plain HTTP on non-localhost addresses. Opening a context menu with the pointer no longer highlights the first item as if it were hovered; keyboard focus remains visible when navigating by keyboard. (&lt;a href="https://github.com/microsoft/aspire/pull/22424" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22424/hovercard"&gt;#22424&lt;/a&gt;, &lt;a href="https://github.com/microsoft/aspire/pull/22388" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22388/hovercard"&gt;#22388&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;💻 &lt;strong&gt;Azure Functions breakpoints work again in Visual Studio&lt;/strong&gt; — Visual Studio can launch and debug Azure Functions projects through its native project launcher. VS Code's launch behavior is unchanged. (&lt;a href="https://github.com/microsoft/aspire/pull/22401" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22401/hovercard"&gt;#22401&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22346" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22346/hovercard"&gt;#22346&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/karolz-ms/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/karolz-ms"&gt;Karol Zadora-Przylecki (@karolz-ms)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🛠️ &lt;strong&gt;AppHost tests run through Microsoft.Testing.Platform&lt;/strong&gt; — &lt;code&gt;dotnet test&lt;/code&gt; now uses the generated test entry point for test apps that reference &lt;code&gt;Aspire.Hosting.AppHost&lt;/code&gt;, instead of launching the Aspire CLI. (&lt;a href="https://github.com/microsoft/aspire/pull/22444" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22444/hovercard"&gt;#22444&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22381" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22381/hovercard"&gt;#22381&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/afscrome/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/afscrome"&gt;Alex Crome (@afscrome)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🛠️ &lt;strong&gt;Coordinated Windows builds avoid a Blazor WebAssembly task failure&lt;/strong&gt; — Aspire disables MSBuild's multithreaded mode for its generated Windows build projects on SDKs that support the switch, so the build can complete before browser debugging starts. (&lt;a href="https://github.com/microsoft/aspire/pull/22576" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22576/hovercard"&gt;#22576&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22526" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22526/hovercard"&gt;#22526&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/radical/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/radical"&gt;Ankit Jain (@radical)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🛠️ &lt;strong&gt;Package-based AppHosts expose their SDK version during project evaluation&lt;/strong&gt; — Properties in the project file can now use &lt;code&gt;$(AspireHostingSDKVersion)&lt;/code&gt;, for example to set a versioned &lt;code&gt;AspireCliBundlePath&lt;/code&gt;. (&lt;a href="https://github.com/microsoft/aspire/pull/22636" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22636/hovercard"&gt;#22636&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/DamianEdwards/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/DamianEdwards"&gt;Damian Edwards (@DamianEdwards)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🔄 &lt;strong&gt;Container network tunnels recover more reliably&lt;/strong&gt; — The bundled Developer Control Plane (DCP) moves from 0.27.3 to 0.27.5, preserving endpoint state and published URLs across proxy recovery and retaining the final container network disconnect in resource status. (&lt;a href="https://github.com/microsoft/aspire/pull/22482" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22482/hovercard"&gt;#22482&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/karolz-ms/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/karolz-ms"&gt;Karol Zadora-Przylecki (@karolz-ms)&lt;/a&gt;; &lt;a href="https://github.com/microsoft/dcp/compare/v0.27.3...v0.27.5"&gt;DCP changelog&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;📦 &lt;strong&gt;Layered .NET container archives match SDK output&lt;/strong&gt; — Projects that add files with &lt;code&gt;PublishWithContainerFiles&lt;/code&gt; can export OCI archives on Docker Engine 25 or later. Output naming and compression now match the .NET SDK, and &lt;code&gt;ContainerImageReference&lt;/code&gt; points to the actual archive when &lt;code&gt;OutputPath&lt;/code&gt; is a directory. (&lt;a href="https://github.com/microsoft/aspire/pull/22672" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22672/hovercard"&gt;#22672&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22666" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22666/hovercard"&gt;#22666&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/eerhardt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/eerhardt"&gt;Eric Erhardt (@eerhardt)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🐘 &lt;strong&gt;PostgreSQL EF Core integrations use stable Npgsql providers&lt;/strong&gt; — The standard and Azure PostgreSQL EF Core integrations move from an RC to Npgsql EF Core 11.0.0 on .NET 11, and from 10.0.3 to 10.0.4 on .NET 10. (&lt;a href="https://github.com/microsoft/aspire/pull/22797" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22797/hovercard"&gt;#22797&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/eerhardt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/eerhardt"&gt;Eric Erhardt (@eerhardt)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖱️ &lt;strong&gt;The tray scrollbar responds to the pointer&lt;/strong&gt; — Drag the scrollbar thumb or click the track to move through a long list of AppHosts. (&lt;a href="https://github.com/microsoft/aspire/pull/22808" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22808/hovercard"&gt;#22808&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22801" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22801/hovercard"&gt;#22801&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/davidfowl/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/davidfowl"&gt;David Fowler (@davidfowl)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🌐 &lt;strong&gt;Translations are refreshed&lt;/strong&gt; — Updates missing or stale translations for the dashboard, CLI, VS Code extension, and templates. (&lt;a href="https://github.com/microsoft/aspire/pull/22596" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22596/hovercard"&gt;#22596&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;📊 &lt;strong&gt;Dashboard product telemetry includes more error detail&lt;/strong&gt; — When product telemetry is enabled, dashboard error events include exception messages and stack traces, truncated when needed. These fields can contain information such as resource names or workspace paths. &lt;code&gt;ASPIRE_DASHBOARD_TELEMETRY_OPTOUT=true&lt;/code&gt; still disables dashboard product telemetry export. (&lt;a href="https://github.com/microsoft/aspire/pull/22712" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22712/hovercard"&gt;#22712&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22705" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22705/hovercard"&gt;#22705&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;em&gt;Full Changelog: &lt;a href="https://github.com/microsoft/aspire/compare/v17.0.0...v17.0.1"&gt;v17.0.0...v17.0.1&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Full commit: &lt;a href="https://github.com/microsoft/aspire/commit/81f56a6b6c58135826723e0e84426b2c42efcfe6"&gt;81f56a6b6c58135826723e0e84426b2c42efcfe6&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>MessagePack-CSharp/MessagePack-CSharp - Releases - 2026-12-04</title>
+    <id>https://github.com/MessagePack-CSharp/MessagePack-CSharp#2026-12-04</id>
+    <link href="https://github.com/MessagePack-CSharp/MessagePack-CSharp" />
+    <updated>2026-12-05T00:06:05Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.0.0"&gt;v4.0.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;MessagePack for C# v4.0.0 is now available on NuGet.&lt;/p&gt;
+&lt;p&gt;v4 is a complete redesign of MessagePack for C#: more than twice the performance, stronger safety defaults, first-class Native AOT support and many new features, including support for C# 15 union types, while staying wire-compatible with v3. The basic API shape is the same, but there are breaking changes. See the &lt;a href="https://github.com/Cysharp/MessagePack-CSharp#readme"&gt;README&lt;/a&gt; for everything v4 does, and the &lt;a href="https://github.com/Cysharp/MessagePack-CSharp/blob/master/doc/migrating_v3-v4.md"&gt;migration guide&lt;/a&gt; for moving from v3.&lt;/p&gt;
+&lt;p&gt;Bug reports and feedback in the issues are very welcome.&lt;/p&gt;
+&lt;h2&gt;The repository has moved to Cysharp&lt;/h2&gt;
+&lt;p&gt;With this release, the repository moved to the &lt;a href="https://github.com/Cysharp"&gt;Cysharp&lt;/a&gt; organization, the company I work for. This was agreed among the maintainers, and v4 is maintained by me and Cysharp.&lt;/p&gt;
+&lt;p&gt;What stays the same:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;MessagePack for C# remains open source under the MIT license.&lt;/li&gt;
+&lt;li&gt;It remains a .NET Foundation project.&lt;/li&gt;
+&lt;li&gt;v3 keeps its current maintenance on the &lt;code&gt;v3.x&lt;/code&gt; branch, and security fixes will continue.&lt;/li&gt;
+&lt;li&gt;The NuGet package IDs and the &lt;code&gt;MessagePack&lt;/code&gt; namespace do not change.&lt;/li&gt;
+&lt;li&gt;GitHub redirects the old repository URL, so existing links, clones and forks keep working.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Why: a serializer that so many applications depend on needs steady, long-term development, and that takes dedicated funding and engineering time. Moving the project to Cysharp lets us commit both to it.&lt;/p&gt;
+&lt;p&gt;Thank you to everyone who has used MessagePack for C#, reported issues and contributed over the years. If you have questions or concerns about the move, please open an issue.&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-04</title>
+    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-04</id>
     <link href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib" />
-    <updated>2026-12-04T00:07:41Z</updated>
+    <updated>2026-12-05T00:06:09Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Extensions-1.21.0-beta.2"&gt;Extensions-1.21.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.ConfluentKafka-0.6.0-alpha.2"&gt;Instrumentation.ConfluentKafka-0.6.0-alpha.2&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions/1.21.0-beta.2" rel="nofollow"&gt;OpenTelemetry.Extensions v1.21.0-beta.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.ConfluentKafka/0.6.0-alpha.2" rel="nofollow"&gt;OpenTelemetry.Instrumentation.ConfluentKafka v0.6.0-alpha.2&lt;/a&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Fixed unbounded memory growth when &lt;code&gt;AttachLogsToActivityEvent&lt;/code&gt; is used. Each&lt;br&gt;
-loaded copy of the assembly now adds at most 128 log and exception events&lt;br&gt;
-combined to an &lt;code&gt;Activity&lt;/code&gt;.&lt;br&gt;
-(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6145" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6145/hovercard"&gt;#6145&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Allow &lt;code&gt;ConsumeAndProcessMessageAsync&lt;/code&gt; to be used with any&lt;br&gt;
+&lt;code&gt;IConsumer&amp;lt;TKey, TValue&amp;gt;&lt;/code&gt; implementation (such as test doubles in unit tests)&lt;br&gt;
+instead of throwing &lt;code&gt;ArgumentException&lt;/code&gt; when the consumer is not an internal&lt;br&gt;
+&lt;code&gt;InstrumentedConsumer&amp;lt;TKey, TValue&amp;gt;&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/5918" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/5918/hovercard"&gt;#5918&lt;/a&gt;)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Fixed &lt;code&gt;AttachLogsToActivityEvent&lt;/code&gt; attaching log messages when an &lt;code&gt;Activity&lt;/code&gt;&lt;br&gt;
-has already stopped or stops during log conversion.&lt;br&gt;
-(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6145" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6145/hovercard"&gt;#6145&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Fixed unbounded memory growth when a producer is called with topic names&lt;br&gt;
+which are too long to be valid. A topic name longer than 249 characters,&lt;br&gt;
+the maximum length Kafka allows, is now omitted from the producer metrics&lt;br&gt;
+and spans.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6151" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6151/hovercard"&gt;#6151&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;A cluster id reported by the broker that is longer than 256 characters is now&lt;br&gt;
+omitted from the &lt;code&gt;kafka.cluster.id&lt;/code&gt; span attribute.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6171" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6171/hovercard"&gt;#6171&lt;/a&gt;)&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Extensions-1.21.0-beta.2/src/OpenTelemetry.Extensions/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.ConfluentKafka-0.6.0-alpha.2/src/OpenTelemetry.Instrumentation.ConfluentKafka/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.Kusto-0.1.0-alpha.11"&gt;Instrumentation.Kusto-0.1.0-alpha.11&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.Kusto/0.1.0-alpha.11" rel="nofollow"&gt;OpenTelemetry.Instrumentation.Kusto v0.1.0-alpha.11&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Fix a stack overflow, or excessive CPU usage, when processing deeply nested&lt;br&gt;
+queries and control commands. Text that nests too deeply to be parsed safely&lt;br&gt;
+is no longer parsed, so neither &lt;code&gt;db.query.summary&lt;/code&gt; nor &lt;code&gt;db.query.text&lt;/code&gt; is&lt;br&gt;
+recorded for it.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6143" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6143/hovercard"&gt;#6143&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The query text is no longer recorded for queries with syntax errors when&lt;br&gt;
+&lt;code&gt;RecordQueryText&lt;/code&gt; is enabled.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6144" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6144/hovercard"&gt;#6144&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Redact inline data containing &lt;code&gt;//&lt;/code&gt; in control commands and preserve&lt;br&gt;
+subsequent commands in database scripts.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6144" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6144/hovercard"&gt;#6144&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fix &lt;code&gt;db.namespace&lt;/code&gt; being taken from the wrong part of the request, such as the&lt;br&gt;
+mapping name of a streaming ingestion. Omit the attribute when the trace&lt;br&gt;
+contains multiple &lt;code&gt;DatabaseName&lt;/code&gt; field markers, including in query text.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6168" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6168/hovercard"&gt;#6168&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.Kusto-0.1.0-alpha.11/src/OpenTelemetry.Instrumentation.Kusto/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
@@ -287,30 +353,48 @@ has already stopped or stops during log conversion.&lt;br&gt;
             </content>
   </entry>
   <entry>
-    <title>unoplatform/uno - Releases - 2026-12-03</title>
-    <id>https://github.com/unoplatform/uno#2026-12-03</id>
-    <link href="https://github.com/unoplatform/uno" />
-    <updated>2026-12-04T00:07:44Z</updated>
+    <title>StackExchange/StackExchange.Redis - Releases - 2026-12-04</title>
+    <id>https://github.com/StackExchange/StackExchange.Redis#2026-12-04</id>
+    <link href="https://github.com/StackExchange/StackExchange.Redis" />
+    <updated>2026-12-05T00:06:10Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/unoplatform/uno/releases/tag/6.7.443"&gt;6.7.443&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/4.0.196-alpha"&gt;4.0.196-alpha&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;p&gt;This new release is a service update as part of Uno Platform 6.7 — &lt;a href="https://aka.platform.uno/blog-6-7" rel="nofollow"&gt;read our blog on the previous 6.7 release&lt;/a&gt; for more details.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2&gt;What's Changed&lt;/h2&gt;
+                                &lt;h2&gt;What's Changed&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;fix(docs): Remove the misnamed .browserlistrc (backport &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6429085709" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26544" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26544/hovercard" href="https://github.com/unoplatform/uno/pull/26544"&gt;#26544&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mergify/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mergify"&gt;@mergify&lt;/a&gt;[bot] in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6430053682" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26548" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26548/hovercard" href="https://github.com/unoplatform/uno/pull/26548"&gt;#26548&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;test: Disable flaky tests, fix HotReload RID test (6.7) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Xiaoy312/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Xiaoy312"&gt;@Xiaoy312&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6273950464" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26222" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26222/hovercard" href="https://github.com/unoplatform/uno/pull/26222"&gt;#26222&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;ci: Use the pipeline token for screenshot comparison (backport &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6727474757" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26927" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26927/hovercard" href="https://github.com/unoplatform/uno/pull/26927"&gt;#26927&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mergify/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mergify"&gt;@mergify&lt;/a&gt;[bot] in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6734175777" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26968" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26968/hovercard" href="https://github.com/unoplatform/uno/pull/26968"&gt;#26968&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;fix(textbox): Keep the caret put on native text input (Backport 6.7) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ajpinedam/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ajpinedam"&gt;@ajpinedam&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6706147647" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26890" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26890/hovercard" href="https://github.com/unoplatform/uno/pull/26890"&gt;#26890&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;fix(wasm): Keep negative pointer ids distinct (backport &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6606413082" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26713" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26713/hovercard" href="https://github.com/unoplatform/uno/pull/26713"&gt;#26713&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/agneszitte/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/agneszitte"&gt;@agneszitte&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6729630754" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26938" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26938/hovercard" href="https://github.com/unoplatform/uno/pull/26938"&gt;#26938&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;fix(logging): Disable all levels when the MEL logger enables none (backport &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5593599602" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/24766" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/24766/hovercard" href="https://github.com/unoplatform/uno/pull/24766"&gt;#24766&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/agneszitte/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/agneszitte"&gt;@agneszitte&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6729631441" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26939" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26939/hovercard" href="https://github.com/unoplatform/uno/pull/26939"&gt;#26939&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;fix(xaml): Hash stable path for generated type names (backport &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6470005944" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26590" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26590/hovercard" href="https://github.com/unoplatform/uno/pull/26590"&gt;#26590&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6512861328" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26619" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26619/hovercard" href="https://github.com/unoplatform/uno/pull/26619"&gt;#26619&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;fix(ios): Adopt the UIKit scene life cycle and accept apps without a scene manifest (backport &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6024653671" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/25688" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/25688/hovercard" href="https://github.com/unoplatform/uno/pull/25688"&gt;#25688&lt;/a&gt;, &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6495055403" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26608" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26608/hovercard" href="https://github.com/unoplatform/uno/pull/26608"&gt;#26608&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/agneszitte/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/agneszitte"&gt;@agneszitte&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6729632276" data-permission-text="Title is private" data-url="https://github.com/unoplatform/uno/issues/26940" data-hovercard-type="pull_request" data-hovercard-url="/unoplatform/uno/pull/26940/hovercard" href="https://github.com/unoplatform/uno/pull/26940"&gt;#26940&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: prefer the announced hostname when dialing a cluster node (port of &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6176334426" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3333" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3333/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3333"&gt;#3333&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6446619648" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3359" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3359/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3359"&gt;#3359&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: an AllowConnect-declined dial no longer overwrites the endpoint's last fault by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6447649283" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3360" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3360/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3360"&gt;#3360&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4 design: generated scripts and functions by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6770604971" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3401" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3401/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3401"&gt;#3401&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: Redis 8.12 test topology (cluster bus protected mode, ZSCAN duplicates), from main's &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6290101248" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3343" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3343/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3343"&gt;#3343&lt;/a&gt; by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6770504116" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3399" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3399/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3399"&gt;#3399&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4 Scripts: build the NOSCRIPT retry from the rendered EVALSHA, not the caller's spans by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6770241946" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3398" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3398/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3398"&gt;#3398&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 1 - small fixes and test hardening by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6771692942" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3403" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3403/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3403"&gt;#3403&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: transactions honour PreferReplica, escalate for primary-only work, and are profiled (port of &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6642810197" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3381" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3381/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3381"&gt;#3381&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6771867809" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3404" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3404/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3404"&gt;#3404&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: queued transaction tasks - no bridge for the retry proxy; tests wait rather than peek (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6771431528" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3402" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/3402/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/3402"&gt;#3402&lt;/a&gt;'s example) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6772275310" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3405" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3405/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3405"&gt;#3405&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 2 - pub/sub: channel hash slot, publish routing, subscribe/unsubscribe race by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6773042151" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3406" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3406/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3406"&gt;#3406&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 3 - pub/sub: overlapping restores cannot register on two servers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6773815446" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3407" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3407/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3407"&gt;#3407&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 4 - pub/sub: retire subscriptions the server still holds by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6774337401" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3408" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3408/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3408"&gt;#3408&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 5 - pub/sub: retry a failed subscribe from the heartbeat by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6774770921" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3409" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3409/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3409"&gt;#3409&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 6 - sentinel: async discovery and recovery (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6043312660" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3301" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3301/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3301"&gt;#3301&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6776161805" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3410" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3410/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3410"&gt;#3410&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 7 - sentinel replica reconcile, READONLY role re-read (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6744204842" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3385" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3385/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3385"&gt;#3385&lt;/a&gt;, &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6749113767" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3391" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/3391/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/3391"&gt;#3391&lt;/a&gt;, &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6729448423" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3384" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3384/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3384"&gt;#3384&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6776457142" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3411" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3411/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3411"&gt;#3411&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 8 - reroute away from LOADING replicas (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6650051969" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3382" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3382/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3382"&gt;#3382&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6777179077" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3412" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3412/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3412"&gt;#3412&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 9 - ReauthenticateAsync (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6535284597" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3373" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3373/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3373"&gt;#3373&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6777668299" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3413" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3413/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3413"&gt;#3413&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 10 - Redis 8.12 commands (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6290101248" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3343" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3343/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3343"&gt;#3343&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6778502014" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3414" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3414/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3414"&gt;#3414&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: absorb main 3.5.0, part 11 - ship the 3.5.0 API surface (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6748613543" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3389" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3389/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3389"&gt;#3389&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6778820060" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3415" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3415/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3415"&gt;#3415&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: honour RequestBufferPool for request staging; hash requests once, on demand by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6779402815" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3416" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3416/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3416"&gt;#3416&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: fix the two tests that fail in Debug by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6788370052" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3417" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3417/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3417"&gt;#3417&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: fix CacheHitSendBenchmarks setup under the default admission by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6790992461" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3418" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3418/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3418"&gt;#3418&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: integer holes compile on C# 12 and earlier by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6792389548" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3419" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3419/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3419"&gt;#3419&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: a sync unsubscribe doesn't wait behind an in-flight subscribe by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6796649546" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3421" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3421/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3421"&gt;#3421&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: RespRequestBuilderHolder - hold a part-built request across an await by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6797919905" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3422" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3422/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3422"&gt;#3422&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: nest the builder holder as RespRequestBuilder.Holder by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6800036992" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3423" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3423/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3423"&gt;#3423&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Refresh the v4 ledger to 2026-12-04 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6801344190" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3424" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3424/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3424"&gt;#3424&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4: group methods forward their CancellationToken through every private core by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6801455168" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3425" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3425/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3425"&gt;#3425&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;v4 ledger: close the group-method token sweep (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6801455168" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3425" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3425/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3425"&gt;#3425&lt;/a&gt;); log two flakes by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6801889257" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3426" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3426/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3426"&gt;#3426&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/unoplatform/uno/compare/6.7.424...6.7.443"&gt;&lt;tt&gt;6.7.424...6.7.443&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/seredis/StackExchange.Redis/compare/4.0.165-alpha...4.0.196-alpha"&gt;&lt;tt&gt;4.0.165-alpha...4.0.196-alpha&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     

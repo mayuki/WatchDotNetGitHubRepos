@@ -1,6 +1,73 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>dotnet/aspire - Releases</title>
   <link href="https://github.com/dotnet/aspire" />
-  <updated>2026-12-04T00:07:26Z</updated>
+  <updated>2026-12-05T00:05:55Z</updated>
   <id>https://github.com/dotnet/aspire</id>
+  <entry>
+    <title>dotnet/aspire - Releases - 2026-12-04</title>
+    <id>https://github.com/dotnet/aspire#2026-12-04</id>
+    <link href="https://github.com/dotnet/aspire" />
+    <updated>2026-12-05T00:05:55Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/microsoft/aspire/releases/tag/v17.0.1"&gt;Aspire 17.0.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;What's New in Aspire 17.0.1&lt;/h2&gt;
+&lt;p&gt;Patch release for Aspire 17.0 that fixes AppHost updates and debugging, improves dashboard and tray usability, and updates container orchestration and PostgreSQL integrations.&lt;/p&gt;
+&lt;h3&gt;🐛 Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;⌨️ &lt;strong&gt;&lt;code&gt;aspire update&lt;/code&gt; honors configured channels for C# AppHosts&lt;/strong&gt; — An explicit &lt;code&gt;--channel&lt;/code&gt; still takes precedence. Confirmed channel updates no longer require a successful validation restore; use &lt;code&gt;--channel &amp;lt;name&amp;gt; --dry-run&lt;/code&gt; to validate without keeping the edits. Restore failures show NuGet and MSBuild diagnostics, with best-effort redaction of credentials in known package-source URLs. (&lt;a href="https://github.com/microsoft/aspire/pull/22219" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22219/hovercard"&gt;#22219&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/danegsta/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/danegsta"&gt;David Negstad (@danegsta)&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖥️ &lt;strong&gt;The dashboard keeps you on Home when the window narrows&lt;/strong&gt; — The narrow layout shows resources in a drawer and provides a Home tab. Widening the window restores the resource table without navigating away. (&lt;a href="https://github.com/microsoft/aspire/pull/22478" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22478/hovercard"&gt;#22478&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/IEvangelist/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/IEvangelist"&gt;David Pine (@IEvangelist)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖥️ &lt;strong&gt;The dashboard resource list defaults to Comfortable&lt;/strong&gt; — Resource state and type are visible on a second line. Saved density settings are preserved, and Compact is still available under &lt;strong&gt;Settings &amp;gt; Appearance&lt;/strong&gt;. (&lt;a href="https://github.com/microsoft/aspire/pull/22391" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22391/hovercard"&gt;#22391&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖥️ &lt;strong&gt;Dashboard tooltips and context menus behave as expected&lt;/strong&gt; — Tooltips on controls and resource graph nodes work over plain HTTP on non-localhost addresses. Opening a context menu with the pointer no longer highlights the first item as if it were hovered; keyboard focus remains visible when navigating by keyboard. (&lt;a href="https://github.com/microsoft/aspire/pull/22424" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22424/hovercard"&gt;#22424&lt;/a&gt;, &lt;a href="https://github.com/microsoft/aspire/pull/22388" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22388/hovercard"&gt;#22388&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;💻 &lt;strong&gt;Azure Functions breakpoints work again in Visual Studio&lt;/strong&gt; — Visual Studio can launch and debug Azure Functions projects through its native project launcher. VS Code's launch behavior is unchanged. (&lt;a href="https://github.com/microsoft/aspire/pull/22401" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22401/hovercard"&gt;#22401&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22346" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22346/hovercard"&gt;#22346&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/karolz-ms/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/karolz-ms"&gt;Karol Zadora-Przylecki (@karolz-ms)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🛠️ &lt;strong&gt;AppHost tests run through Microsoft.Testing.Platform&lt;/strong&gt; — &lt;code&gt;dotnet test&lt;/code&gt; now uses the generated test entry point for test apps that reference &lt;code&gt;Aspire.Hosting.AppHost&lt;/code&gt;, instead of launching the Aspire CLI. (&lt;a href="https://github.com/microsoft/aspire/pull/22444" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22444/hovercard"&gt;#22444&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22381" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22381/hovercard"&gt;#22381&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/afscrome/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/afscrome"&gt;Alex Crome (@afscrome)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🛠️ &lt;strong&gt;Coordinated Windows builds avoid a Blazor WebAssembly task failure&lt;/strong&gt; — Aspire disables MSBuild's multithreaded mode for its generated Windows build projects on SDKs that support the switch, so the build can complete before browser debugging starts. (&lt;a href="https://github.com/microsoft/aspire/pull/22576" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22576/hovercard"&gt;#22576&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22526" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22526/hovercard"&gt;#22526&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/radical/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/radical"&gt;Ankit Jain (@radical)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🛠️ &lt;strong&gt;Package-based AppHosts expose their SDK version during project evaluation&lt;/strong&gt; — Properties in the project file can now use &lt;code&gt;$(AspireHostingSDKVersion)&lt;/code&gt;, for example to set a versioned &lt;code&gt;AspireCliBundlePath&lt;/code&gt;. (&lt;a href="https://github.com/microsoft/aspire/pull/22636" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22636/hovercard"&gt;#22636&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/DamianEdwards/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/DamianEdwards"&gt;Damian Edwards (@DamianEdwards)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🔄 &lt;strong&gt;Container network tunnels recover more reliably&lt;/strong&gt; — The bundled Developer Control Plane (DCP) moves from 0.27.3 to 0.27.5, preserving endpoint state and published URLs across proxy recovery and retaining the final container network disconnect in resource status. (&lt;a href="https://github.com/microsoft/aspire/pull/22482" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22482/hovercard"&gt;#22482&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/karolz-ms/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/karolz-ms"&gt;Karol Zadora-Przylecki (@karolz-ms)&lt;/a&gt;; &lt;a href="https://github.com/microsoft/dcp/compare/v0.27.3...v0.27.5"&gt;DCP changelog&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;📦 &lt;strong&gt;Layered .NET container archives match SDK output&lt;/strong&gt; — Projects that add files with &lt;code&gt;PublishWithContainerFiles&lt;/code&gt; can export OCI archives on Docker Engine 25 or later. Output naming and compression now match the .NET SDK, and &lt;code&gt;ContainerImageReference&lt;/code&gt; points to the actual archive when &lt;code&gt;OutputPath&lt;/code&gt; is a directory. (&lt;a href="https://github.com/microsoft/aspire/pull/22672" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22672/hovercard"&gt;#22672&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22666" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22666/hovercard"&gt;#22666&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/eerhardt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/eerhardt"&gt;Eric Erhardt (@eerhardt)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🐘 &lt;strong&gt;PostgreSQL EF Core integrations use stable Npgsql providers&lt;/strong&gt; — The standard and Azure PostgreSQL EF Core integrations move from an RC to Npgsql EF Core 11.0.0 on .NET 11, and from 10.0.3 to 10.0.4 on .NET 10. (&lt;a href="https://github.com/microsoft/aspire/pull/22797" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22797/hovercard"&gt;#22797&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/eerhardt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/eerhardt"&gt;Eric Erhardt (@eerhardt)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🖱️ &lt;strong&gt;The tray scrollbar responds to the pointer&lt;/strong&gt; — Drag the scrollbar thumb or click the track to move through a long list of AppHosts. (&lt;a href="https://github.com/microsoft/aspire/pull/22808" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22808/hovercard"&gt;#22808&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22801" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22801/hovercard"&gt;#22801&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/davidfowl/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/davidfowl"&gt;David Fowler (@davidfowl)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;🌐 &lt;strong&gt;Translations are refreshed&lt;/strong&gt; — Updates missing or stale translations for the dashboard, CLI, VS Code extension, and templates. (&lt;a href="https://github.com/microsoft/aspire/pull/22596" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22596/hovercard"&gt;#22596&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;📊 &lt;strong&gt;Dashboard product telemetry includes more error detail&lt;/strong&gt; — When product telemetry is enabled, dashboard error events include exception messages and stack traces, truncated when needed. These fields can contain information such as resource names or workspace paths. &lt;code&gt;ASPIRE_DASHBOARD_TELEMETRY_OPTOUT=true&lt;/code&gt; still disables dashboard product telemetry export. (&lt;a href="https://github.com/microsoft/aspire/pull/22712" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22712/hovercard"&gt;#22712&lt;/a&gt;, backport of &lt;a href="https://github.com/microsoft/aspire/pull/22705" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/aspire/pull/22705/hovercard"&gt;#22705&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JamesNK/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JamesNK"&gt;James Newton-King (@JamesNK)&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;em&gt;Full Changelog: &lt;a href="https://github.com/microsoft/aspire/compare/v17.0.0...v17.0.1"&gt;v17.0.0...v17.0.1&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Full commit: &lt;a href="https://github.com/microsoft/aspire/commit/81f56a6b6c58135826723e0e84426b2c42efcfe6"&gt;81f56a6b6c58135826723e0e84426b2c42efcfe6&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
 </feed>

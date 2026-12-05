@@ -1,36 +1,81 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>open-telemetry/opentelemetry-dotnet-contrib - Releases</title>
   <link href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib" />
-  <updated>2026-12-04T00:07:41Z</updated>
+  <updated>2026-12-05T00:06:09Z</updated>
   <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib</id>
   <entry>
-    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-03</title>
-    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-03</id>
+    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-04</title>
+    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-04</id>
     <link href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib" />
-    <updated>2026-12-04T00:07:41Z</updated>
+    <updated>2026-12-05T00:06:09Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Extensions-1.21.0-beta.2"&gt;Extensions-1.21.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.ConfluentKafka-0.6.0-alpha.2"&gt;Instrumentation.ConfluentKafka-0.6.0-alpha.2&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions/1.21.0-beta.2" rel="nofollow"&gt;OpenTelemetry.Extensions v1.21.0-beta.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.ConfluentKafka/0.6.0-alpha.2" rel="nofollow"&gt;OpenTelemetry.Instrumentation.ConfluentKafka v0.6.0-alpha.2&lt;/a&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;Fixed unbounded memory growth when &lt;code&gt;AttachLogsToActivityEvent&lt;/code&gt; is used. Each&lt;br&gt;
-loaded copy of the assembly now adds at most 128 log and exception events&lt;br&gt;
-combined to an &lt;code&gt;Activity&lt;/code&gt;.&lt;br&gt;
-(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6145" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6145/hovercard"&gt;#6145&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Allow &lt;code&gt;ConsumeAndProcessMessageAsync&lt;/code&gt; to be used with any&lt;br&gt;
+&lt;code&gt;IConsumer&amp;lt;TKey, TValue&amp;gt;&lt;/code&gt; implementation (such as test doubles in unit tests)&lt;br&gt;
+instead of throwing &lt;code&gt;ArgumentException&lt;/code&gt; when the consumer is not an internal&lt;br&gt;
+&lt;code&gt;InstrumentedConsumer&amp;lt;TKey, TValue&amp;gt;&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/5918" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/5918/hovercard"&gt;#5918&lt;/a&gt;)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Fixed &lt;code&gt;AttachLogsToActivityEvent&lt;/code&gt; attaching log messages when an &lt;code&gt;Activity&lt;/code&gt;&lt;br&gt;
-has already stopped or stops during log conversion.&lt;br&gt;
-(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6145" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6145/hovercard"&gt;#6145&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Fixed unbounded memory growth when a producer is called with topic names&lt;br&gt;
+which are too long to be valid. A topic name longer than 249 characters,&lt;br&gt;
+the maximum length Kafka allows, is now omitted from the producer metrics&lt;br&gt;
+and spans.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6151" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6151/hovercard"&gt;#6151&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;A cluster id reported by the broker that is longer than 256 characters is now&lt;br&gt;
+omitted from the &lt;code&gt;kafka.cluster.id&lt;/code&gt; span attribute.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6171" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6171/hovercard"&gt;#6171&lt;/a&gt;)&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Extensions-1.21.0-beta.2/src/OpenTelemetry.Extensions/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.ConfluentKafka-0.6.0-alpha.2/src/OpenTelemetry.Instrumentation.ConfluentKafka/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.Kusto-0.1.0-alpha.11"&gt;Instrumentation.Kusto-0.1.0-alpha.11&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.Kusto/0.1.0-alpha.11" rel="nofollow"&gt;OpenTelemetry.Instrumentation.Kusto v0.1.0-alpha.11&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Fix a stack overflow, or excessive CPU usage, when processing deeply nested&lt;br&gt;
+queries and control commands. Text that nests too deeply to be parsed safely&lt;br&gt;
+is no longer parsed, so neither &lt;code&gt;db.query.summary&lt;/code&gt; nor &lt;code&gt;db.query.text&lt;/code&gt; is&lt;br&gt;
+recorded for it.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6143" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6143/hovercard"&gt;#6143&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The query text is no longer recorded for queries with syntax errors when&lt;br&gt;
+&lt;code&gt;RecordQueryText&lt;/code&gt; is enabled.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6144" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6144/hovercard"&gt;#6144&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Redact inline data containing &lt;code&gt;//&lt;/code&gt; in control commands and preserve&lt;br&gt;
+subsequent commands in database scripts.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6144" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6144/hovercard"&gt;#6144&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fix &lt;code&gt;db.namespace&lt;/code&gt; being taken from the wrong part of the request, such as the&lt;br&gt;
+mapping name of a streaming ingestion. Omit the attribute when the trace&lt;br&gt;
+contains multiple &lt;code&gt;DatabaseName&lt;/code&gt; field markers, including in query text.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6168" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6168/hovercard"&gt;#6168&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.Kusto-0.1.0-alpha.11/src/OpenTelemetry.Instrumentation.Kusto/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
