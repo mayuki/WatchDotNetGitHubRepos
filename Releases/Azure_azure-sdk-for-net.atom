@@ -1,61 +1,94 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>Azure/azure-sdk-for-net - Releases</title>
   <link href="https://github.com/Azure/azure-sdk-for-net" />
-  <updated>2026-12-08T00:05:55Z</updated>
+  <updated>2026-12-09T00:06:03Z</updated>
   <id>https://github.com/Azure/azure-sdk-for-net</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-07</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-07</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-08</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-08</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-08T00:05:55Z</updated>
+    <updated>2026-12-09T00:06:03Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.AgentServer.Core_1.0.0"&gt;Azure.AI.AgentServer.Core_1.0.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Terraform_1.0.0-beta.4"&gt;Azure.ResourceManager.Terraform_1.0.0-beta.4&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.0.0 (2026-11-24)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.4 (2026-12-08)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Added experimental (&lt;code&gt;AAAS005&lt;/code&gt;) &lt;a href="https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/agentserver/Azure.AI.AgentServer.Core/ORIGINAL_SUBJECT.md"&gt;original-subject attribution&lt;/a&gt; snapshots and an explicit per-call model header helper.&lt;/li&gt;
-&lt;li&gt;Added memory-snapshot activation for resilient tasks. When&lt;br&gt;
-&lt;code&gt;FOUNDRY_MEMORY_SNAPSHOT_ENABLED=true&lt;/code&gt;, enabled task definitions remain registered&lt;br&gt;
-during capture without constructing task storage or recovery workers. Restore&lt;br&gt;
-prepares the session-bound runtime before the application callback, then starts&lt;br&gt;
-automatic recovery after the callback completes.&lt;/li&gt;
+&lt;li&gt;Updated the default API version for Terraform export operations to &lt;code&gt;2026-09-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;AzureExtensionResourceType&lt;/code&gt; extensible enum (&lt;code&gt;RoleAssignments&lt;/code&gt;, &lt;code&gt;Locks&lt;/code&gt;, &lt;code&gt;DiagnosticSettings&lt;/code&gt;) for specifying extension resource types to export.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;CommonExportProperties.ExtensionsToInclude&lt;/code&gt; (and corresponding &lt;code&gt;extensionsToInclude&lt;/code&gt; optional parameters on &lt;code&gt;ArmTerraformModelFactory.CommonExportProperties&lt;/code&gt;, &lt;code&gt;ExportQueryTerraform&lt;/code&gt;, &lt;code&gt;ExportResourceTerraform&lt;/code&gt;, and &lt;code&gt;ExportResourceGroupTerraform&lt;/code&gt;) to include associated extension resource types in exported Terraform configurations.&lt;/li&gt;
+&lt;li&gt;Documented &lt;code&gt;CommonExportProperties.IncludeRoleAssignment&lt;/code&gt; as deprecated in favor of &lt;code&gt;ExtensionsToInclude&lt;/code&gt; with &lt;code&gt;AzureExtensionResourceType.RoleAssignments&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Breaking Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;code&gt;FoundryStateStore&lt;/code&gt; and the &lt;code&gt;FoundryStorage*Exception&lt;/code&gt; types are now experimental&lt;br&gt;
-(&lt;code&gt;AAAS004&lt;/code&gt;), and &lt;code&gt;AgentRestoreContext&lt;/code&gt; joins the experimental snapshot lifecycle&lt;br&gt;
-contract (&lt;code&gt;AAAS002&lt;/code&gt;). Existing code that uses these types fails to compile until the&lt;br&gt;
-corresponding diagnostic is suppressed (for example, &lt;code&gt;#pragma warning disable AAAS004&lt;/code&gt;&lt;br&gt;
-or &lt;code&gt;&amp;lt;NoWarn&amp;gt;$(NoWarn);AAAS004&amp;lt;/NoWarn&amp;gt;&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;ListRequestOrder&lt;/code&gt; is now an extensible string-backed struct instead of an &lt;code&gt;enum&lt;/code&gt;, so&lt;br&gt;
-callers can pass sort orders added by the service later. &lt;code&gt;FoundryStateStore.ListKeysAsync&lt;/code&gt;&lt;br&gt;
-now takes &lt;code&gt;ListRequestOrder? order&lt;/code&gt;, and &lt;code&gt;null&lt;/code&gt; (the default) still sorts descending.&lt;br&gt;
-Its built-in values are named &lt;code&gt;Ascending&lt;/code&gt; and &lt;code&gt;Descending&lt;/code&gt;. Code using the previous&lt;br&gt;
-&lt;code&gt;Asc&lt;/code&gt;/&lt;code&gt;Desc&lt;/code&gt; member names, &lt;code&gt;switch&lt;/code&gt; case labels, constants, or &lt;code&gt;Enum&lt;/code&gt; APIs must be updated.&lt;br&gt;
-The local fallback supports only the built-in sort orders and throws&lt;br&gt;
-&lt;code&gt;NotSupportedException&lt;/code&gt; for custom values.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;TerraformOperationStatus.StartOn&lt;/code&gt; and &lt;code&gt;TerraformOperationStatus.EndOn&lt;/code&gt; to &lt;code&gt;StartsOn&lt;/code&gt; and &lt;code&gt;EndsOn&lt;/code&gt; (and renamed the corresponding &lt;code&gt;ArmTerraformModelFactory.TerraformOperationStatus&lt;/code&gt; parameters &lt;code&gt;startOn&lt;/code&gt; and &lt;code&gt;endOn&lt;/code&gt; to &lt;code&gt;startsOn&lt;/code&gt; and &lt;code&gt;endsOn&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Inserted the optional &lt;code&gt;extensionsToInclude&lt;/code&gt; parameter after &lt;code&gt;includeRoleAssignment&lt;/code&gt; on &lt;code&gt;ArmTerraformModelFactory.CommonExportProperties&lt;/code&gt;, &lt;code&gt;ExportQueryTerraform&lt;/code&gt;, &lt;code&gt;ExportResourceTerraform&lt;/code&gt;, and &lt;code&gt;ExportResourceGroupTerraform&lt;/code&gt;, which affects callers passing subsequent arguments positionally.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Consumption_1.2.0-beta.1"&gt;Azure.ResourceManager.Consumption_1.2.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0-beta.1 (2026-12-08)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added support for management group scoped reservation recommendations, including management group and tenant identifiers and projected usage details.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Obsoleted &lt;code&gt;BillingAccountConsumptionResource&lt;/code&gt;, &lt;code&gt;BillingCustomerConsumptionResource&lt;/code&gt;, &lt;code&gt;BillingProfileConsumptionResource&lt;/code&gt;, &lt;code&gt;ManagementGroupBillingPeriodConsumptionResource&lt;/code&gt;, &lt;code&gt;ReservationConsumptionResource&lt;/code&gt;, &lt;code&gt;ReservationOrderConsumptionResource&lt;/code&gt;, &lt;code&gt;SubscriptionBillingPeriodConsumptionResource&lt;/code&gt;, &lt;code&gt;TenantBillingPeriodConsumptionResource&lt;/code&gt; as they are no longer supported in the TypeSpec-based SDK. The signatures are preserved for source/binary compatibility, but invoking any of their members now throws &lt;code&gt;NotSupportedException&lt;/code&gt;. Use the corresponding extension methods on the parent scopes instead.&lt;/li&gt;
+&lt;li&gt;Obsoleted &lt;code&gt;ConsumptionCreditSummary&lt;/code&gt; and &lt;code&gt;PriceSheetResult&lt;/code&gt; types. The signatures are preserved for source/binary compatibility, but constructing them or invoking their members now throws &lt;code&gt;NotSupportedException&lt;/code&gt;. Use &lt;code&gt;ConsumptionCreditSummaryData&lt;/code&gt; and &lt;code&gt;PriceSheetResultData&lt;/code&gt; instead.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Bugs Fixed&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Fixed hosted startup failing with &lt;code&gt;MissingMethodException&lt;/code&gt; when Agent365 trace export&lt;br&gt;
-was enabled and a stable &lt;code&gt;Microsoft.OpenTelemetry&lt;/code&gt; distro was resolved.&lt;/li&gt;
-&lt;li&gt;Ensured snapshot rollback and host disposal join owned workers before releasing&lt;br&gt;
-stores, bound cleanup waits to the host shutdown timeout, and retained failed&lt;br&gt;
-cleanup for safe retry without blocking disposal of unrelated services.&lt;/li&gt;
-&lt;li&gt;Paused automatic recovery and external task admission before restored&lt;br&gt;
-configuration is published, while preserving protocol scope for nested task&lt;br&gt;
-calls made by already-running workers.&lt;/li&gt;
-&lt;li&gt;Resolved implicit file-replay storage roots after restoration and compared&lt;br&gt;
-effective task-provider bindings so equivalent hosted endpoints and irrelevant&lt;br&gt;
-local endpoint changes do not reject a restore.&lt;/li&gt;
+&lt;li&gt;Preserved optional argument compatibility for the reservation recommendation details model factory.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Other Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Updated the &lt;code&gt;Microsoft.OpenTelemetry&lt;/code&gt; dependency from &lt;code&gt;1.0.0-beta.1&lt;/code&gt; to &lt;code&gt;1.0.4&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Migrated from AutoRest to TypeSpec-based code generation.&lt;/li&gt;
+&lt;li&gt;Updated to service API version &lt;code&gt;2026-06-01&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.EdgeOperator_1.0.0-beta.1"&gt;Azure.ResourceManager.EdgeOperator_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.0.0-beta.1 (2026-12-02)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Initial release of the Azure Resource Manager EdgeOperator client library, supporting API version &lt;code&gt;2026-06-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Supports retrieving Azure Local Disconnected Operations system readiness, including category readiness percentages and error details.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.MongoCluster_1.3.0-beta.1"&gt;Azure.ResourceManager.MongoCluster_1.3.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.3.0-beta.1 (2026-12-07)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded API version to &lt;code&gt;2026-10-15-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added model &lt;code&gt;MongoClusterServiceManagedFailoverMode&lt;/code&gt; with &lt;code&gt;Enabled&lt;/code&gt; and &lt;code&gt;Disabled&lt;/code&gt; values.&lt;/li&gt;
+&lt;li&gt;Added property &lt;code&gt;ServiceManagedFailoverMode&lt;/code&gt; to &lt;code&gt;MongoClusterProperties&lt;/code&gt; and &lt;code&gt;MongoClusterUpdateProperties&lt;/code&gt; to configure service-managed cross-region failover.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DigitalAssets_1.0.0-beta.1"&gt;Azure.ResourceManager.DigitalAssets_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.0.0-beta.1 (2026-12-02)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;p&gt;This is the first preview release of the Microsoft Azure Digital Assets management client library for .NET, generated from TypeSpec with API version &lt;code&gt;2025-09-01-preview&lt;/code&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Added &lt;code&gt;ZkpRollupResource&lt;/code&gt; and &lt;code&gt;ZkpRollupCollection&lt;/code&gt; to manage ZKP rollups.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ZkpRollupPartitionResource&lt;/code&gt; and &lt;code&gt;ZkpRollupPartitionCollection&lt;/code&gt; to manage rollup partitions.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
