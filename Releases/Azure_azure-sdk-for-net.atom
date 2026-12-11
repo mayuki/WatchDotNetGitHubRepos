@@ -1,54 +1,93 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>Azure/azure-sdk-for-net - Releases</title>
   <link href="https://github.com/Azure/azure-sdk-for-net" />
-  <updated>2026-12-10T00:06:51Z</updated>
+  <updated>2026-12-11T00:06:57Z</updated>
   <id>https://github.com/Azure/azure-sdk-for-net</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-09</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-09</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-10</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-10</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-10T00:06:51Z</updated>
+    <updated>2026-12-11T00:06:57Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DataProtectionBackup_1.10.0"&gt;Azure.ResourceManager.DataProtectionBackup_1.10.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2"&gt;Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.10.0 (2026-12-01)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.2 (2026-12-10)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Stable release of version &lt;code&gt;1.10.0-beta.1&lt;/code&gt;, targeting API version &lt;code&gt;2026-07-01&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added vault and recovery point immutability configuration support.&lt;/li&gt;
-&lt;li&gt;Added PostgreSQL Flexible Server backup solution settings.&lt;/li&gt;
+&lt;li&gt;Added support for API version &lt;code&gt;2026-11-03-preview&lt;/code&gt; and Agent Fabric resources, including members, associations, egress trust bundles, workload enrollment, sandboxes, and network security policies and policy groups.&lt;/li&gt;
+&lt;li&gt;Agent Fabric trust bundle cache validity is exposed as a &lt;code&gt;TimeSpan&lt;/code&gt;, preserving the service's integer-second representation.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerRegistry_1.5.0-beta.5"&gt;Azure.ResourceManager.ContainerRegistry_1.5.0-beta.5&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166685"&gt;Azure.Template_1.0.3-beta.7166685&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.5.0-beta.5 (2026-12-08)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.3-beta.7166685 (2026-12-10)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Updated API version to &lt;code&gt;2026-10-15-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added cache-rule authentication support for AWS Elastic Container Registry and Microsoft Entra federated identity credentials.&lt;/li&gt;
-&lt;li&gt;Added dedicated authentication update models that support partial updates to cache-rule authentication settings.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Changed &lt;code&gt;ContainerRegistryCacheRulePatch.AdditionalAuthenticationProperties&lt;/code&gt; from &lt;code&gt;ContainerRegistryCacheAuthentication&lt;/code&gt; to &lt;code&gt;ContainerRegistryCacheAuthenticationUpdateProperties&lt;/code&gt;. For Google Artifact Registry authentication updates, replace &lt;code&gt;GoogleArtifactRegistryCacheAuthentication&lt;/code&gt; with &lt;code&gt;GoogleArtifactRegistryCacheAuthenticationUpdateProperties&lt;/code&gt;. Continue using the full authentication model for create/read operations.&lt;/li&gt;
-&lt;li&gt;Updated the corresponding cache-rule patch model-factory signature to use &lt;code&gt;ContainerRegistryCacheAuthenticationUpdateProperties&lt;/code&gt;. Update affected factory calls to pass an authentication update model.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;WidgetAnalyticsClientSettings&lt;/code&gt; to support creating a &lt;code&gt;WidgetAnalyticsClient&lt;/code&gt; from &lt;code&gt;IConfiguration&lt;/code&gt;, including configuration-based credential resolution and dependency injection registration.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.3"&gt;Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.3&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.HorizonDB_1.0.0-beta.3"&gt;Azure.ResourceManager.HorizonDB_1.0.0-beta.3&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.10.3 (2026-12-08)&lt;/h2&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+                                &lt;h2&gt;1.0.0-beta.3 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Fix trigger routing for hub and event names containing periods.&lt;/li&gt;
+&lt;li&gt;Upgraded Microsoft.HorizonDb from 2026-05-01-preview to 2026-10-01-preview&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded Azure.Core from 1.62.0 to 1.65.0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The 2026-10-01-preview service contract changes several APIs from beta.2. When migrating:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Replace &lt;code&gt;HorizonDBReplicaResource&lt;/code&gt;, &lt;code&gt;HorizonDBReplicaCollection&lt;/code&gt;, and &lt;code&gt;HorizonDBReplicaData&lt;/code&gt; with &lt;code&gt;HorizonDBNodeResource&lt;/code&gt;, &lt;code&gt;HorizonDBNodeCollection&lt;/code&gt;, and &lt;code&gt;HorizonDBNodeData&lt;/code&gt;. Use the pool's &lt;code&gt;GetHorizonDBNodes()&lt;/code&gt; accessor instead of &lt;code&gt;GetHorizonDBReplicas()&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;On &lt;code&gt;HorizonDBClusterProperties&lt;/code&gt;, replace &lt;code&gt;Version&lt;/code&gt; with the extensible &lt;code&gt;PostgreSqlVersion&lt;/code&gt; value, &lt;code&gt;CreateMode&lt;/code&gt; with &lt;code&gt;CreationMode&lt;/code&gt;, &lt;code&gt;PointInTimeUtcOn&lt;/code&gt; with &lt;code&gt;PointInTimeOn&lt;/code&gt;, and &lt;code&gt;SourceClusterResourceId&lt;/code&gt; with &lt;code&gt;CreationSourceClusterResourceId&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Configure compute on the pool using &lt;code&gt;HorizonDBPoolProperties.ComputeModel&lt;/code&gt; rather than the cluster's previous &lt;code&gt;ComputeModel&lt;/code&gt; property. Cluster creation and pool creation are separate operations.&lt;/li&gt;
+&lt;li&gt;Replace cluster &lt;code&gt;AuthConfig&lt;/code&gt; and administrator-login configuration with the cluster's &lt;code&gt;GetMicrosoftEntraAuthentication()&lt;/code&gt; and &lt;code&gt;GetHorizonDBPasswordAuthentication()&lt;/code&gt; singleton resources.&lt;/li&gt;
+&lt;li&gt;For &lt;code&gt;HorizonDBClusterData.Identity&lt;/code&gt;, &lt;code&gt;HorizonDBClusterPatch.Identity&lt;/code&gt;, and the corresponding model-factory arguments, replace &lt;code&gt;Azure.ResourceManager.Models.ManagedServiceIdentity&lt;/code&gt; with &lt;code&gt;HorizonDBClusterManagedServiceIdentity&lt;/code&gt;.
+&lt;ul&gt;
+&lt;li&gt;Replace the identity's &lt;code&gt;ManagedServiceIdentityType&lt;/code&gt; property with &lt;code&gt;Type&lt;/code&gt;, using &lt;code&gt;HorizonDBClusterIdentityType.UserAssigned&lt;/code&gt; or &lt;code&gt;HorizonDBClusterIdentityType.None&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;UserAssignedIdentities&lt;/code&gt; dictionary now uses full resource-ID strings as keys instead of &lt;code&gt;ResourceIdentifier&lt;/code&gt; keys. Convert existing keys with &lt;code&gt;ToString()&lt;/code&gt; when copying assignments.&lt;/li&gt;
+&lt;li&gt;Omitting the entire identity property preserves existing assignments. When &lt;code&gt;UserAssignedIdentities&lt;/code&gt; is supplied, PUT replaces the complete set and PATCH merges entries; a null PATCH entry removes that identity. Setting &lt;code&gt;Type&lt;/code&gt; to &lt;code&gt;None&lt;/code&gt; clears all assignments, but an identity referenced by a change data capture identity assignment cannot be removed until that referencing assignment is deleted.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Firewall-rule access is unchanged: continue using &lt;code&gt;HorizonDBPoolResource.GetHorizonDBFirewallRules()&lt;/code&gt;.&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166041"&gt;Azure.Template_1.0.3-beta.7166041&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.0.3-beta.7166041 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added &lt;code&gt;WidgetAnalyticsClientSettings&lt;/code&gt; to support creating a &lt;code&gt;WidgetAnalyticsClient&lt;/code&gt; from &lt;code&gt;IConfiguration&lt;/code&gt;, including configuration-based credential resolution and dependency injection registration.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1"&gt;Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0-beta.1 (2026-12-08)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded &lt;code&gt;Components&lt;/code&gt; API version to &lt;code&gt;2025-01-23-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ComponentAzureMonitorWorkspaceIngestionMode&lt;/code&gt; extensible enum (&lt;code&gt;NotOptedIn&lt;/code&gt;, &lt;code&gt;Enabled&lt;/code&gt;, &lt;code&gt;Disabled&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;AzureMonitorWorkspaceResourceId&lt;/code&gt;, &lt;code&gt;AzureMonitorWorkspaceIngestionMode&lt;/code&gt;, &lt;code&gt;DataCollectionRuleResourceId&lt;/code&gt;, &lt;code&gt;OtlpMetricsEndpoint&lt;/code&gt;, &lt;code&gt;OtlpLogsEndpoint&lt;/code&gt;, and &lt;code&gt;OtlpTracesEndpoint&lt;/code&gt; properties to &lt;code&gt;ApplicationInsightsComponentData&lt;/code&gt; and corresponding parameters to &lt;code&gt;ArmApplicationInsightsModelFactory.ApplicationInsightsComponentData&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Migrated the code generation to TypeSpec.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;

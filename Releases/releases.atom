@@ -1,106 +1,119 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-10T00:07:21Z</updated>
+  <updated>2026-12-11T00:07:27Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
   <entry>
-    <title>aws/aws-sdk-net - Releases - 2026-12-09</title>
-    <id>https://github.com/aws/aws-sdk-net#2026-12-09</id>
+    <title>aws/aws-sdk-net - Releases - 2026-12-10</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-10</id>
     <link href="https://github.com/aws/aws-sdk-net" />
-    <updated>2026-12-10T00:06:50Z</updated>
+    <updated>2026-12-11T00:06:57Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.21.0"&gt;4.1.21.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.22.0"&gt;4.1.22.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h3&gt;4.1.21.0 (2026-12-09 19:09 UTC)&lt;/h3&gt;
+                                &lt;h3&gt;4.1.22.0 (2026-12-10 19:10 UTC)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;AgentRegistry (4.1.3.0)
+&lt;li&gt;Athena (4.1.3.0)
 &lt;ul&gt;
-&lt;li&gt;Minor formatting changes, no functional change&lt;/li&gt;
+&lt;li&gt;Marks the AuthToken fields returned by GetSessionEndpoint and CreatePresignedNotebookUrl as sensitive, so SDKs and the AWS CLI no longer print the session token in logs or default output.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;AgentRegistryControl (4.1.4.0)
+&lt;li&gt;DSQL (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;Minor formatting changes, no functional difference&lt;/li&gt;
+&lt;li&gt;Adds support for point-in-time recovery (PITR) in Amazon Aurora DSQL. Create a new cluster from an existing or deleted cluster at a chosen point in time within the configured retention window of 1-35 days.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;CloudFormation (4.1.5.0)
+&lt;li&gt;EC2 (4.1.9.0)
 &lt;ul&gt;
-&lt;li&gt;Adds the PutTypePolicy, GetTypePolicy, and DeleteTypePolicy APIs. An AWS Organizations management account can use them to share a private CloudFormation resource type with accounts and organizational units in its organization.&lt;/li&gt;
+&lt;li&gt;Adding new reserved volume parameters&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Connect (4.1.7.0)
+&lt;li&gt;ElasticLoadBalancingV2 (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;This release updates the UpdateInstanceAttribute, DescribeInstanceAttribute, and ListInstanceAttributes APIs. You can use them to programmatically enable or disable recording of live screen monitoring sessions on the specified Amazon Connect Customer instance.&lt;/li&gt;
+&lt;li&gt;This release adds support for QUIC connection ID encryption on Network Load Balancer target groups. When you create a QUIC target group, you can have your targets encrypt the server ID in QUIC connection IDs using keys that Elastic Load Balancing manages in AWS Secrets Manager.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;DataZone (4.1.2.0)
+&lt;li&gt;EndUserMessaging (4.1.1.0)
 &lt;ul&gt;
-&lt;li&gt;Adds subscribedLocation (account ID and Region) support for identity-based subscriptions. Adds defaultSubscribedLocation to CreateSubscriptionRequest and subscribedLocation to CreateSubscriptionGrant, and returns them in the subscription, subscription request, and subscription grant APIs.&lt;/li&gt;
+&lt;li&gt;AWS End User Messaging now supports agreements. Use ListAgreements and GetAgreement to view terms, and CreateAgreementAcceptance, GetAgreementAcceptance, ListAgreementAcceptances, UpdateAgreementAcceptance, and DeleteAgreementAcceptance to manage your acceptance.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;EC2 (4.1.8.0)
+&lt;li&gt;Inspector2 (4.1.4.0)
 &lt;ul&gt;
-&lt;li&gt;Adds support for applying your organization path as a stamp on your EC2 images (AMIs) and configuring organization paths as ImageProviders in Allowed AMIs&lt;/li&gt;
+&lt;li&gt;Amazon Inspector adds support for AWS Lambda package and code scanning for Node.js 26.x, and code scanning for Node.js 24.x.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;EKS (4.1.2.0)
+&lt;li&gt;Interconnect (4.1.1.0)
 &lt;ul&gt;
-&lt;li&gt;Adds support for worker node Certificate Authorities (CA) cluster insights.&lt;/li&gt;
+&lt;li&gt;Adds the StartPartnerAvailabilitySearch, GetPartnerAvailabilitySearch, and ListPartnerAvailabilitySearches APIs, which let you find Last Mile partners that offer connectivity at a given address.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;ElasticLoadBalancingV2 (4.1.1.3)
+&lt;li&gt;LookoutEquipment (Removed)
 &lt;ul&gt;
-&lt;li&gt;Update documentation for ELB SslPolicies&lt;/li&gt;
+&lt;li&gt;Amazon Lookout for Equipment has been removed from the SDK because it has been discontinued.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;ElementalInference (4.1.3.0)
+&lt;li&gt;MarketplaceAgreement (4.1.3.0)
 &lt;ul&gt;
-&lt;li&gt;Adds soccer and ice hockey as supported sports for play-by-play event clipping and fixture search. DeleteFeedPolicy can now return ConflictException.&lt;/li&gt;
+&lt;li&gt;This release adds invoiceDescription and invoiceId to the AWS Marketplace payment request APIs. Variable payment terms now return paymentRequestApprovalStrategies. GetAgreementRequestApprovalPlans returns the policySource of each buyer approval plan, and organization admins can now call it.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;HealthLake (4.1.1.0)
+&lt;li&gt;MarketplaceDiscovery (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;Updates documentation for AWS HealthLake backup and restore operations, adds a length constraint to the ProfileName parameter, and adds warnings to the TransformData documentation&lt;/li&gt;
+&lt;li&gt;GetOffer API now returns seller compliance documents by country, GetOfferTerms API adds payment request approval strategies to variable payment terms, and ListFulfillmentOptions API adds RTB Fabric Module, ECR Public, Data as a Service, and VPC SSE Connect fulfillment options.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;IoTSiteWise (4.1.1.0)
+&lt;li&gt;Omics (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;Adds RedrivePipelineExecution to resume a failed Scenario Discovery pipeline execution by re-running only failed compute nodes, DeletePipelineExecutionArtifacts to delete retained artifacts, and artifact retention configuration on pipelines and executions.&lt;/li&gt;
+&lt;li&gt;Adds the manifestLogStream field to the logLocation returned by GetRun. It names the CloudWatch Logs log stream that holds the run manifest.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Lambda (4.1.6.0)
+&lt;li&gt;OpenSearchService (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;Adds the CreateLayer, GetLayer, UpdateLayer, and DeleteLayer APIs to manage Lambda layers as resources. You can tag layers and use tags for attribute-based access control (ABAC) on layers and layer versions. ListLayers now supports filtering by layer state.&lt;/li&gt;
+&lt;li&gt;Adds APIs to create, get, list, and cancel ingestion jobs, and to create, get, list, and delete ingestion streams, for ingesting data from Amazon S3 into Amazon OpenSearch Service.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;MailManager (4.1.1.0)
+&lt;li&gt;PcaConnectorAd (4.1.1.0)
 &lt;ul&gt;
-&lt;li&gt;Amazon SES Mail Manager now supports the Reply rule action. Use it in a rule set to send replies that an AWS Lambda function or an Amazon Bedrock AgentCore Harness generates. GetArchiveMessage now also returns the conversation thread of an archived message.&lt;/li&gt;
+&lt;li&gt;AWS Private CA Connector for Active Directory now supports FIPS endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;MediaTailor (4.1.2.0)
+&lt;li&gt;Proton (Removed)
 &lt;ul&gt;
-&lt;li&gt;AWS Elemental MediaTailor - Channel assembly programs can now optionally emit SCTE-35 program start (0x10) and program end (0x11) markers in HLS and DASH output. Set Scte35Markers with ProgramStartEndMarkers on CreateProgram, UpdateProgram, or an AlternateMedia item to turn the markers on.&lt;/li&gt;
+&lt;li&gt;AWS Proton has been removed from the SDK because it has been discontinued.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;SecurityIR (4.1.1.0)
+&lt;li&gt;S3 (4.1.4.3)
 &lt;ul&gt;
-&lt;li&gt;Adds additional response fields to GetFindingMetrics API to support more accurate lifecycle metrics.&lt;/li&gt;
+&lt;li&gt;Add a &lt;code&gt;CancellationToken&lt;/code&gt; overload to &lt;code&gt;AmazonS3Util.DoesS3BucketExistV2Async&lt;/code&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6893468528" data-permission-text="Title is private" data-url="https://github.com/aws/aws-sdk-net/issues/4622" data-hovercard-type="issue" data-hovercard-url="/aws/aws-sdk-net/issues/4622/hovercard" href="https://github.com/aws/aws-sdk-net/issues/4622"&gt;#4622&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;SimpleEmailV2 (4.1.2.0)
+&lt;li&gt;S3Vectors (4.1.2.0)
 &lt;ul&gt;
-&lt;li&gt;Amazon SES now supports message threading for conversational email. Use the new MessageThreading option in TrackingOptions of CreateConfigurationSet and UpdateConfigurationSet to add a unique Reply-To address to your emails and route replies to a Mail Manager rule set.&lt;/li&gt;
+&lt;li&gt;Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Core 4.1.3.0
+&lt;li&gt;SimpleEmailV2 (4.1.2.1)
 &lt;ul&gt;
-&lt;li&gt;Added the &lt;code&gt;System.Formats.Asn1&lt;/code&gt; dependency the managed SigV4a signer needs to the &lt;code&gt;AWSSDK.Core&lt;/code&gt; NuGet package for .NET Framework 4.7.2 and .NET Standard 2.0.&lt;/li&gt;
-&lt;li&gt;Fixed &lt;code&gt;SigV4SigningHandler&lt;/code&gt; throwing &lt;code&gt;InvalidOperationException&lt;/code&gt; when added to an &lt;code&gt;IHttpClientFactory&lt;/code&gt; client with &lt;code&gt;AddHttpMessageHandler&lt;/code&gt;. The default transport handler is now created on first send instead of in the constructor. Fixes &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6877825561" data-permission-text="Title is private" data-url="https://github.com/aws/aws-sdk-net/issues/4619" data-hovercard-type="issue" data-hovercard-url="/aws/aws-sdk-net/issues/4619/hovercard" href="https://github.com/aws/aws-sdk-net/issues/4619"&gt;#4619&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Fixed the &lt;code&gt;AWSSDK.Core&lt;/code&gt; NuGet package missing its &lt;code&gt;System.IO.Hashing&lt;/code&gt; dependency for .NET 11 (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6891395059" data-permission-text="Title is private" data-url="https://github.com/aws/aws-sdk-net/issues/4621" data-hovercard-type="issue" data-hovercard-url="/aws/aws-sdk-net/issues/4621/hovercard" href="https://github.com/aws/aws-sdk-net/issues/4621"&gt;#4621&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Fixes the CreateExportJob and ListExportJobs examples, adds a UTC time zone to the StartDate and EndDate values, and corrects the CreatedTimestamp value.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;SocialMessaging (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;AWS End User Messaging Social now supports WhatsApp business usernames. Use UpdateWhatsAppUsername, ListWhatsAppUsernameSuggestions, and DeleteWhatsAppUsername to set, suggest, and remove a username. GetLinkedWhatsAppBusinessAccountPhoneNumber now returns the phone number's username.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Extensions.CborProtocol (4.1.0.6)
+&lt;ul&gt;
+&lt;li&gt;Update System.Formats.Cbor to 11.0.1 to address &lt;a title="CVE-2026-128145" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-jhxf-6qff-p2jg/hovercard" href="https://github.com/advisories/GHSA-jhxf-6qff-p2jg"&gt;CVE-2026-128145&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Core 4.1.3.1
+&lt;ul&gt;
+&lt;li&gt;Update all service packages to pick up the AWSSDK.Extensions.CborProtocol fix for &lt;a title="CVE-2026-128145" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-jhxf-6qff-p2jg/hovercard" href="https://github.com/advisories/GHSA-jhxf-6qff-p2jg"&gt;CVE-2026-128145&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;All service and extension packages updated to require new Core&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
@@ -112,106 +125,206 @@
             </content>
   </entry>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-09</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-09</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-10</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-10</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-10T00:06:51Z</updated>
+    <updated>2026-12-11T00:06:57Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DataProtectionBackup_1.10.0"&gt;Azure.ResourceManager.DataProtectionBackup_1.10.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2"&gt;Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.10.0 (2026-12-01)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.2 (2026-12-10)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Stable release of version &lt;code&gt;1.10.0-beta.1&lt;/code&gt;, targeting API version &lt;code&gt;2026-07-01&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added vault and recovery point immutability configuration support.&lt;/li&gt;
-&lt;li&gt;Added PostgreSQL Flexible Server backup solution settings.&lt;/li&gt;
+&lt;li&gt;Added support for API version &lt;code&gt;2026-11-03-preview&lt;/code&gt; and Agent Fabric resources, including members, associations, egress trust bundles, workload enrollment, sandboxes, and network security policies and policy groups.&lt;/li&gt;
+&lt;li&gt;Agent Fabric trust bundle cache validity is exposed as a &lt;code&gt;TimeSpan&lt;/code&gt;, preserving the service's integer-second representation.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerRegistry_1.5.0-beta.5"&gt;Azure.ResourceManager.ContainerRegistry_1.5.0-beta.5&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166685"&gt;Azure.Template_1.0.3-beta.7166685&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.5.0-beta.5 (2026-12-08)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.3-beta.7166685 (2026-12-10)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Updated API version to &lt;code&gt;2026-10-15-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added cache-rule authentication support for AWS Elastic Container Registry and Microsoft Entra federated identity credentials.&lt;/li&gt;
-&lt;li&gt;Added dedicated authentication update models that support partial updates to cache-rule authentication settings.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Changed &lt;code&gt;ContainerRegistryCacheRulePatch.AdditionalAuthenticationProperties&lt;/code&gt; from &lt;code&gt;ContainerRegistryCacheAuthentication&lt;/code&gt; to &lt;code&gt;ContainerRegistryCacheAuthenticationUpdateProperties&lt;/code&gt;. For Google Artifact Registry authentication updates, replace &lt;code&gt;GoogleArtifactRegistryCacheAuthentication&lt;/code&gt; with &lt;code&gt;GoogleArtifactRegistryCacheAuthenticationUpdateProperties&lt;/code&gt;. Continue using the full authentication model for create/read operations.&lt;/li&gt;
-&lt;li&gt;Updated the corresponding cache-rule patch model-factory signature to use &lt;code&gt;ContainerRegistryCacheAuthenticationUpdateProperties&lt;/code&gt;. Update affected factory calls to pass an authentication update model.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;WidgetAnalyticsClientSettings&lt;/code&gt; to support creating a &lt;code&gt;WidgetAnalyticsClient&lt;/code&gt; from &lt;code&gt;IConfiguration&lt;/code&gt;, including configuration-based credential resolution and dependency injection registration.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.3"&gt;Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.3&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.HorizonDB_1.0.0-beta.3"&gt;Azure.ResourceManager.HorizonDB_1.0.0-beta.3&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.10.3 (2026-12-08)&lt;/h2&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+                                &lt;h2&gt;1.0.0-beta.3 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Fix trigger routing for hub and event names containing periods.&lt;/li&gt;
+&lt;li&gt;Upgraded Microsoft.HorizonDb from 2026-05-01-preview to 2026-10-01-preview&lt;/li&gt;
 &lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
-  <entry>
-    <title>CommunityToolkit/Windows - Releases - 2026-12-09</title>
-    <id>https://github.com/CommunityToolkit/Windows#2026-12-09</id>
-    <link href="https://github.com/CommunityToolkit/Windows" />
-    <updated>2026-12-10T00:06:57Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/CommunityToolkit/Windows/releases/tag/8.3.261208"&gt;8.3.261208&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;What's Changed&lt;/h2&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Deprecate Surface Dial extensions by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6882584151" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/927" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/927/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/927"&gt;#927&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Restore 19041 WinAppSDK TFMs and install the 19041 SDK in CI by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6882278768" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/926" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/926/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/926"&gt;#926&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Upgraded Azure.Core from 1.62.0 to 1.65.0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/CommunityToolkit/Windows/compare/8.3.261203...8.3.261208"&gt;&lt;tt&gt;8.3.261203...8.3.261208&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
-  <entry>
-    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-09</title>
-    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-09</id>
-    <link href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib" />
-    <updated>2026-12-10T00:07:17Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Extensions-1.21.0-beta.3"&gt;Extensions-1.21.0-beta.3&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions/1.21.0-beta.3" rel="nofollow"&gt;OpenTelemetry.Extensions v1.21.0-beta.3&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The 2026-10-01-preview service contract changes several APIs from beta.2. When migrating:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Breaking Change&lt;/strong&gt; &lt;code&gt;AddBaggageProcessor()&lt;/code&gt; skips keys already in log scopes&lt;br&gt;
-and caps baggage for all exporters using the log record attribute count limit&lt;br&gt;
-(&lt;code&gt;OTEL_LOGRECORD_ATTRIBUTE_COUNT_LIMIT&lt;/code&gt;, then &lt;code&gt;OTEL_ATTRIBUTE_COUNT_LIMIT&lt;/code&gt;,&lt;br&gt;
-128 by default). The processor reserves room for attributes written by&lt;br&gt;
-OTLP and skips baggage when it cannot inspect a scope safely.&lt;br&gt;
-(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6184" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6184/hovercard"&gt;#6184&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Replace &lt;code&gt;HorizonDBReplicaResource&lt;/code&gt;, &lt;code&gt;HorizonDBReplicaCollection&lt;/code&gt;, and &lt;code&gt;HorizonDBReplicaData&lt;/code&gt; with &lt;code&gt;HorizonDBNodeResource&lt;/code&gt;, &lt;code&gt;HorizonDBNodeCollection&lt;/code&gt;, and &lt;code&gt;HorizonDBNodeData&lt;/code&gt;. Use the pool's &lt;code&gt;GetHorizonDBNodes()&lt;/code&gt; accessor instead of &lt;code&gt;GetHorizonDBReplicas()&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;On &lt;code&gt;HorizonDBClusterProperties&lt;/code&gt;, replace &lt;code&gt;Version&lt;/code&gt; with the extensible &lt;code&gt;PostgreSqlVersion&lt;/code&gt; value, &lt;code&gt;CreateMode&lt;/code&gt; with &lt;code&gt;CreationMode&lt;/code&gt;, &lt;code&gt;PointInTimeUtcOn&lt;/code&gt; with &lt;code&gt;PointInTimeOn&lt;/code&gt;, and &lt;code&gt;SourceClusterResourceId&lt;/code&gt; with &lt;code&gt;CreationSourceClusterResourceId&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Configure compute on the pool using &lt;code&gt;HorizonDBPoolProperties.ComputeModel&lt;/code&gt; rather than the cluster's previous &lt;code&gt;ComputeModel&lt;/code&gt; property. Cluster creation and pool creation are separate operations.&lt;/li&gt;
+&lt;li&gt;Replace cluster &lt;code&gt;AuthConfig&lt;/code&gt; and administrator-login configuration with the cluster's &lt;code&gt;GetMicrosoftEntraAuthentication()&lt;/code&gt; and &lt;code&gt;GetHorizonDBPasswordAuthentication()&lt;/code&gt; singleton resources.&lt;/li&gt;
+&lt;li&gt;For &lt;code&gt;HorizonDBClusterData.Identity&lt;/code&gt;, &lt;code&gt;HorizonDBClusterPatch.Identity&lt;/code&gt;, and the corresponding model-factory arguments, replace &lt;code&gt;Azure.ResourceManager.Models.ManagedServiceIdentity&lt;/code&gt; with &lt;code&gt;HorizonDBClusterManagedServiceIdentity&lt;/code&gt;.
+&lt;ul&gt;
+&lt;li&gt;Replace the identity's &lt;code&gt;ManagedServiceIdentityType&lt;/code&gt; property with &lt;code&gt;Type&lt;/code&gt;, using &lt;code&gt;HorizonDBClusterIdentityType.UserAssigned&lt;/code&gt; or &lt;code&gt;HorizonDBClusterIdentityType.None&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;UserAssignedIdentities&lt;/code&gt; dictionary now uses full resource-ID strings as keys instead of &lt;code&gt;ResourceIdentifier&lt;/code&gt; keys. Convert existing keys with &lt;code&gt;ToString()&lt;/code&gt; when copying assignments.&lt;/li&gt;
+&lt;li&gt;Omitting the entire identity property preserves existing assignments. When &lt;code&gt;UserAssignedIdentities&lt;/code&gt; is supplied, PUT replaces the complete set and PATCH merges entries; a null PATCH entry removes that identity. Setting &lt;code&gt;Type&lt;/code&gt; to &lt;code&gt;None&lt;/code&gt; clears all assignments, but an identity referenced by a change data capture identity assignment cannot be removed until that referencing assignment is deleted.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Extensions-1.21.0-beta.3/src/OpenTelemetry.Extensions/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
+&lt;p&gt;Firewall-rule access is unchanged: continue using &lt;code&gt;HorizonDBPoolResource.GetHorizonDBFirewallRules()&lt;/code&gt;.&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166041"&gt;Azure.Template_1.0.3-beta.7166041&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.0.3-beta.7166041 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added &lt;code&gt;WidgetAnalyticsClientSettings&lt;/code&gt; to support creating a &lt;code&gt;WidgetAnalyticsClient&lt;/code&gt; from &lt;code&gt;IConfiguration&lt;/code&gt;, including configuration-based credential resolution and dependency injection registration.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1"&gt;Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0-beta.1 (2026-12-08)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded &lt;code&gt;Components&lt;/code&gt; API version to &lt;code&gt;2025-01-23-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ComponentAzureMonitorWorkspaceIngestionMode&lt;/code&gt; extensible enum (&lt;code&gt;NotOptedIn&lt;/code&gt;, &lt;code&gt;Enabled&lt;/code&gt;, &lt;code&gt;Disabled&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;AzureMonitorWorkspaceResourceId&lt;/code&gt;, &lt;code&gt;AzureMonitorWorkspaceIngestionMode&lt;/code&gt;, &lt;code&gt;DataCollectionRuleResourceId&lt;/code&gt;, &lt;code&gt;OtlpMetricsEndpoint&lt;/code&gt;, &lt;code&gt;OtlpLogsEndpoint&lt;/code&gt;, and &lt;code&gt;OtlpTracesEndpoint&lt;/code&gt; properties to &lt;code&gt;ApplicationInsightsComponentData&lt;/code&gt; and corresponding parameters to &lt;code&gt;ArmApplicationInsightsModelFactory.ApplicationInsightsComponentData&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Migrated the code generation to TypeSpec.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>MessagePack-CSharp/MessagePack-CSharp - Releases - 2026-12-10</title>
+    <id>https://github.com/MessagePack-CSharp/MessagePack-CSharp#2026-12-10</id>
+    <link href="https://github.com/MessagePack-CSharp/MessagePack-CSharp" />
+    <updated>2026-12-11T00:07:17Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.1.1"&gt;v4.1.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;4.1.1 fixes regressions in 4.1.0. If you are on 4.1.0, please update.&lt;/p&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Collections closed over a non-public type&lt;/strong&gt; (&lt;code&gt;Dictionary&amp;lt;string, InternalEnum&amp;gt;&lt;/code&gt;, &lt;code&gt;List&amp;lt;InternalDto&amp;gt;&lt;/code&gt;) on the runtime-type paths: &lt;code&gt;Serialize&amp;lt;object&amp;gt;&lt;/code&gt;, &lt;code&gt;Serialize(Type, ...)&lt;/code&gt; / &lt;code&gt;Deserialize(Type, ...)&lt;/code&gt;, Typeless and the SignalR hub protocol. 4.1.0 wrote such a dictionary as an array of pairs instead of a map, could not read the map back by type, and returned an array where a &lt;code&gt;List&amp;lt;T&amp;gt;&lt;/code&gt; or &lt;code&gt;HashSet&amp;lt;T&amp;gt;&lt;/code&gt; was asked for. 4.1.1 reads and writes what 4.0.0 does.&lt;/li&gt;
+&lt;li&gt;A generic &lt;code&gt;AllowPrivate&lt;/code&gt; type with a keyed &lt;code&gt;readonly&lt;/code&gt; field and no constructor parameter for it lost the field's value on deserialization. Such a type is served by the reflection tier again, as in 4.0.0 (warning MsgPack005).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;OmitWritingMembersPolicy.Null&lt;/code&gt; on a generic type with &lt;code&gt;where T : struct&lt;/code&gt; generated code that did not compile (CS0037).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;SuppressSourceGeneration&lt;/code&gt; types: two declarations the reflection tier serves were reported as errors. MsgPack009 for a constructor parameter that is the member's type made nullable (&lt;code&gt;int Count&lt;/code&gt;, &lt;code&gt;int? count&lt;/code&gt;), and MsgPack021 for an override chain whose nearest declaration is &lt;code&gt;[IgnoreMember]&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;RejectTrailingData&lt;/code&gt; no longer reaches &lt;code&gt;DeserializeAsync&lt;/code&gt; and &lt;code&gt;DeserializeMessagesAsync&lt;/code&gt; over a &lt;code&gt;Stream&lt;/code&gt; or a &lt;code&gt;PipeReader&lt;/code&gt; when a message processor is set. They behave like the synchronous &lt;code&gt;Stream&lt;/code&gt; overload, as documented.&lt;/li&gt;
+&lt;li&gt;Native AOT: a private enum nested in a generic &lt;code&gt;AllowPrivate&lt;/code&gt; type had no formatter, and the first &lt;code&gt;Serialize&lt;/code&gt; threw.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Notes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A generic &lt;code&gt;AllowPrivate&lt;/code&gt; type has to be &lt;code&gt;partial&lt;/code&gt;, like a non-generic one (MsgPack010). 4.0.0 warned and used the reflection tier; add &lt;code&gt;partial&lt;/code&gt; to the declaration.&lt;/li&gt;
+&lt;li&gt;A generic &lt;code&gt;AllowPrivate&lt;/code&gt; type with a keyed &lt;code&gt;readonly&lt;/code&gt; field (above) is not available under &lt;code&gt;DefaultAot&lt;/code&gt;. Add a constructor parameter for the field, or drop &lt;code&gt;readonly&lt;/code&gt;, and the formatter is generated.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;What's Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Bump CAPCOM.REDox.MessagePack from 1.0.1 to 1.0.3 by &lt;a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/dependabot/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dependabot"&gt;@dependabot&lt;/a&gt;[bot] in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6913482837" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2359" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2359/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2359"&gt;#2359&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump dotnet-coverage from 17.12.6 to 18.12.0 by &lt;a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/dependabot/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dependabot"&gt;@dependabot&lt;/a&gt;[bot] in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6913483531" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2360" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2360/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2360"&gt;#2360&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Package validation compares with 4.1.0 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6913871803" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2362" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2362/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2362"&gt;#2362&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;4.1.1: fix the regressions found in 4.1.0 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6914955771" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2363" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2363/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2363"&gt;#2363&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/Cysharp/MessagePack-CSharp/compare/v4.1.0...v4.1.1"&gt;&lt;tt&gt;v4.1.0...v4.1.1&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.1.0"&gt;v4.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;Behavior changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Types marked &lt;code&gt;SuppressSourceGeneration&lt;/code&gt; are now validated at build time, so declaration mistakes that used to fail at run time are reported as errors (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6861953791" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2343" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2343/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2343"&gt;#2343&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;When a base member has &lt;code&gt;[IgnoreMember]&lt;/code&gt; and its override has &lt;code&gt;[Key]&lt;/code&gt;, the nearest declaration decides: the member is now serialized (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6863671246" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2344" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2344/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2344"&gt;#2344&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Lazy sequences (&lt;code&gt;Select&lt;/code&gt;, iterator methods) in an &lt;code&gt;object&lt;/code&gt; slot are written as arrays instead of an empty map or an exception (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6866611252" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2352" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2352/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2352"&gt;#2352&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;New&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;MessagePackSerializerOptions.RejectTrailingData&lt;/code&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6864680839" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2347" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2347/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2347"&gt;#2347&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;[MessagePackObject(OmitWritingMembers = ...)]&lt;/code&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6865654988" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2348" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2348/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2348"&gt;#2348&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;What's Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Package validation compares with 4.0.0 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6789193929" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2332" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2332/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2332"&gt;#2332&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Dependabot looks at master by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6790122471" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2333" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2333/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2333"&gt;#2333&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump coverlet.collector from 6.0.4 to 10.1.1 by &lt;a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/dependabot/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dependabot"&gt;@dependabot&lt;/a&gt;[bot] in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6790255897" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2334" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2334/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2334"&gt;#2334&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump CsCheck from 4.8.0 to 5.0.2 by &lt;a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/dependabot/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dependabot"&gt;@dependabot&lt;/a&gt;[bot] in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6790261215" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2335" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2335/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2335"&gt;#2335&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump xunit.v3 from 4.0.0 to 4.0.3 by &lt;a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/dependabot/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dependabot"&gt;@dependabot&lt;/a&gt;[bot] in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6790584646" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2337" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2337/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2337"&gt;#2337&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Change support term by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6804293776" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2340" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2340/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2340"&gt;#2340&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Serialize a collection expression's synthesized list as its IReadOnlyList by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6860452833" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2341" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2341/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2341"&gt;#2341&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;MsgPack101: report a member inherited from another project at the inheriting type by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6861953189" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2342" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2342/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2342"&gt;#2342&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Validate the declaration of a type with SuppressSourceGeneration by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6861953791" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2343" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2343/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2343"&gt;#2343&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The nearest declaration of an override chain decides whether a member is serialized by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6863671246" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2344" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2344/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2344"&gt;#2344&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;MsgPack110: warn about [Key] on a [NonSerialized] field by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6864093381" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2345" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2345/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2345"&gt;#2345&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add MessagePackSerializerOptions.RejectTrailingData by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6864680839" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2347" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2347/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2347"&gt;#2347&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Set the Cysharp icon on every NuGet package by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6864596855" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2346" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2346/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2346"&gt;#2346&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add MessagePackObjectAttribute.OmitWritingMembers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6865654988" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2348" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2348/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2348"&gt;#2348&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;MsgPack110: warn about an int [Key] on a type written as a map by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6865715872" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2349" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2349/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2349"&gt;#2349&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Generate the formatter of a generic type with AllowPrivate by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6866196149" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2350" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2350/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2350"&gt;#2350&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Generate union formatters for generic roots and generic case types by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6866350276" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2351" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2351/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2351"&gt;#2351&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Serialize a lazy sequence in an object slot as its IEnumerable by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6866611252" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2352" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2352/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2352"&gt;#2352&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Diagnostics: missing, unlocated and misleading ones; README on passing a writer by ref by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6866898994" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2353" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2353/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2353"&gt;#2353&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;ci: GitHub Actions workflows by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/guitarrapc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/guitarrapc"&gt;@guitarrapc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6867238179" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2354" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2354/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2354"&gt;#2354&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;ci: Limit v4 releases to the default branch and clarify dry runs by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/guitarrapc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/guitarrapc"&gt;@guitarrapc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6868614767" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2355" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2355/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2355"&gt;#2355&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;ci: the release assets are in the workspace root by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6912931419" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2356" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2356/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2356"&gt;#2356&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Prepare 4.1.0: Unity package URL, Dependabot ignore list by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6913343415" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2358" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2358/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2358"&gt;#2358&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Unity: package.json is 4.1.0 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/neuecc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/neuecc"&gt;@neuecc&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6913524397" data-permission-text="Title is private" data-url="https://github.com/Cysharp/MessagePack-CSharp/issues/2361" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2361/hovercard" href="https://github.com/Cysharp/MessagePack-CSharp/pull/2361"&gt;#2361&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/Cysharp/MessagePack-CSharp/compare/v4.0.0...v4.1.0"&gt;&lt;tt&gt;v4.0.0...v4.1.0&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>Tyrrrz/CliFx - Releases - 2026-12-10</title>
+    <id>https://github.com/Tyrrrz/CliFx#2026-12-10</id>
+    <link href="https://github.com/Tyrrrz/CliFx" />
+    <updated>2026-12-11T00:07:24Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Tyrrrz/CliFx/releases/tag/3.1"&gt;3.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                
+&lt;h2&gt;What's Changed&lt;/h2&gt;
+&lt;h3&gt;Enhancements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Replace FluentAssertions with AwesomeAssertions by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Misiu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Misiu"&gt;@Misiu&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5921097143" data-permission-text="Title is private" data-url="https://github.com/Tyrrrz/CliFx/issues/198" data-hovercard-type="pull_request" data-hovercard-url="/Tyrrrz/CliFx/pull/198/hovercard" href="https://github.com/Tyrrrz/CliFx/pull/198"&gt;#198&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Switch to TUnit, MTP, local GitHub workflow by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tyrrrz/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tyrrrz"&gt;@Tyrrrz&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6771121567" data-permission-text="Title is private" data-url="https://github.com/Tyrrrz/CliFx/issues/201" data-hovercard-type="pull_request" data-hovercard-url="/Tyrrrz/CliFx/pull/201/hovercard" href="https://github.com/Tyrrrz/CliFx/pull/201"&gt;#201&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Support &lt;code&gt;--&lt;/code&gt; delimiter to force remaining arguments to be positional by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Tyrrrz/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Tyrrrz"&gt;@Tyrrrz&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6902854300" data-permission-text="Title is private" data-url="https://github.com/Tyrrrz/CliFx/issues/203" data-hovercard-type="pull_request" data-hovercard-url="/Tyrrrz/CliFx/pull/203/hovercard" href="https://github.com/Tyrrrz/CliFx/pull/203"&gt;#203&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;New Contributors&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Misiu/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Misiu"&gt;@Misiu&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5921097143" data-permission-text="Title is private" data-url="https://github.com/Tyrrrz/CliFx/issues/198" data-hovercard-type="pull_request" data-hovercard-url="/Tyrrrz/CliFx/pull/198/hovercard" href="https://github.com/Tyrrrz/CliFx/pull/198"&gt;#198&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/Tyrrrz/CliFx/compare/3.0.1...3.1"&gt;&lt;tt&gt;3.0.1...3.1&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
