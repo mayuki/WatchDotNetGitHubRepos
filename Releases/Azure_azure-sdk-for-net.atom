@@ -1,93 +1,64 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>Azure/azure-sdk-for-net - Releases</title>
   <link href="https://github.com/Azure/azure-sdk-for-net" />
-  <updated>2026-12-11T00:06:57Z</updated>
+  <updated>2026-12-12T00:06:40Z</updated>
   <id>https://github.com/Azure/azure-sdk-for-net</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-10</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-10</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-11</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-11</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-11T00:06:57Z</updated>
+    <updated>2026-12-12T00:06:40Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2"&gt;Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DesktopVirtualization_1.4.0-beta.2"&gt;Azure.ResourceManager.DesktopVirtualization_1.4.0-beta.2&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.0.0-beta.2 (2026-12-10)&lt;/h2&gt;
+                                &lt;h2&gt;1.4.0-beta.2 (2026-12-10)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Added support for API version &lt;code&gt;2026-11-03-preview&lt;/code&gt; and Agent Fabric resources, including members, associations, egress trust bundles, workload enrollment, sandboxes, and network security policies and policy groups.&lt;/li&gt;
-&lt;li&gt;Agent Fabric trust bundle cache validity is exposed as a &lt;code&gt;TimeSpan&lt;/code&gt;, preserving the service's integer-second representation.&lt;/li&gt;
+&lt;li&gt;Upgraded API version to &lt;code&gt;2026-09-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ShouldPutShortcutOnDesktop&lt;/code&gt; to &lt;code&gt;VirtualApplicationData&lt;/code&gt; and &lt;code&gt;VirtualApplicationPatch&lt;/code&gt; for configuring remote-application desktop shortcuts.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;DesktopVirtualizationDiffDiskPlacement.NvmeDisk&lt;/code&gt; for NVMe ephemeral OS disk placement.&lt;/li&gt;
+&lt;li&gt;Added continuation-token support to &lt;code&gt;GetRegistrationTokens&lt;/code&gt; and &lt;code&gt;GetSingleSessionHostRegistrationTokens&lt;/code&gt;, including their asynchronous counterparts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Replaced the preview &lt;code&gt;DesktopVirtualizationDiffDiskPlacement.ResourceDisk&lt;/code&gt; value with &lt;code&gt;TempDisk&lt;/code&gt;, matching the service's updated wire value.&lt;/li&gt;
+&lt;li&gt;Changed the preview &lt;code&gt;vmPath&lt;/code&gt; parameter on &lt;code&gt;SessionHostCollection.GetAll&lt;/code&gt; and &lt;code&gt;GetAllAsync&lt;/code&gt; from &lt;code&gt;string&lt;/code&gt; to &lt;code&gt;ResourceIdentifier&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Explicitly assigning &lt;code&gt;null&lt;/code&gt; to &lt;code&gt;HostPoolPatch.Identity&lt;/code&gt;, scaling schedule &lt;code&gt;CreateDelete&lt;/code&gt;, or the capacity properties of &lt;code&gt;DesktopVirtualizationCreateDeleteProperties&lt;/code&gt; now serializes JSON null instead of omitting the property. Unassigned properties remain omitted.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166685"&gt;Azure.Template_1.0.3-beta.7166685&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.0.3-beta.7166685 (2026-12-10)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Added &lt;code&gt;WidgetAnalyticsClientSettings&lt;/code&gt; to support creating a &lt;code&gt;WidgetAnalyticsClient&lt;/code&gt; from &lt;code&gt;IConfiguration&lt;/code&gt;, including configuration-based credential resolution and dependency injection registration.&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.HorizonDB_1.0.0-beta.3"&gt;Azure.ResourceManager.HorizonDB_1.0.0-beta.3&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Hci.Vm_1.0.0-beta.3"&gt;Azure.ResourceManager.Hci.Vm_1.0.0-beta.3&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;h2&gt;1.0.0-beta.3 (2026-12-10)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Upgraded Microsoft.HorizonDb from 2026-05-01-preview to 2026-10-01-preview&lt;/li&gt;
+&lt;li&gt;Upgraded API version to &lt;code&gt;2026-07-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added snapshot management support via &lt;code&gt;HciVmSnapshotResource&lt;/code&gt;, &lt;code&gt;HciVmSnapshotCollection&lt;/code&gt;, &lt;code&gt;HciVmSnapshotData&lt;/code&gt;, &lt;code&gt;HciVmSnapshotProperties&lt;/code&gt; (including &lt;code&gt;CreatedOn&lt;/code&gt; and &lt;code&gt;DiskSizeInBytes&lt;/code&gt;), &lt;code&gt;HciVmSnapshotPatch&lt;/code&gt;, &lt;code&gt;HciVmSnapshotStatus&lt;/code&gt;, &lt;code&gt;HciVmSnapshotProvisioningStatus&lt;/code&gt;, &lt;code&gt;HciVmDiskCreationSource&lt;/code&gt;, and &lt;code&gt;HciVmDiskCreateOption&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added NAT gateway inbound rule management via &lt;code&gt;HciVmInboundRuleResource&lt;/code&gt;, &lt;code&gt;HciVmInboundRuleCollection&lt;/code&gt;, &lt;code&gt;HciVmInboundRuleData&lt;/code&gt;, &lt;code&gt;HciVmInboundRuleProperties&lt;/code&gt;, &lt;code&gt;HciVmInboundRuleProtocol&lt;/code&gt;, &lt;code&gt;HciVmInboundRuleStatus&lt;/code&gt;, and &lt;code&gt;HciVmInboundRuleProvisioningStatus&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;PowerOff&lt;/code&gt; / &lt;code&gt;PowerOffAsync&lt;/code&gt; operations to &lt;code&gt;HciVmInstanceResource&lt;/code&gt; accepting &lt;code&gt;HciVmPowerOffContent&lt;/code&gt; (&lt;code&gt;ShouldSkipShutdown&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;OperationDetails&lt;/code&gt; (&lt;code&gt;HciVmInstanceOperationStepResult&lt;/code&gt;) to &lt;code&gt;HciVmInstanceStatus&lt;/code&gt;, &lt;code&gt;CreationData&lt;/code&gt; (&lt;code&gt;HciVmDiskCreationSource&lt;/code&gt;) to &lt;code&gt;HciVmVirtualHardDiskProperties&lt;/code&gt;, &lt;code&gt;IsEnabled&lt;/code&gt; to &lt;code&gt;HciVmInstanceHardwareProfileDynamicMemoryConfiguration&lt;/code&gt;, and &lt;code&gt;DynamicMemoryConfiguration&lt;/code&gt; to &lt;code&gt;HciVmInstanceHardwareProfilePatch&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Other Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Upgraded Azure.Core from 1.62.0 to 1.65.0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The 2026-10-01-preview service contract changes several APIs from beta.2. When migrating:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Replace &lt;code&gt;HorizonDBReplicaResource&lt;/code&gt;, &lt;code&gt;HorizonDBReplicaCollection&lt;/code&gt;, and &lt;code&gt;HorizonDBReplicaData&lt;/code&gt; with &lt;code&gt;HorizonDBNodeResource&lt;/code&gt;, &lt;code&gt;HorizonDBNodeCollection&lt;/code&gt;, and &lt;code&gt;HorizonDBNodeData&lt;/code&gt;. Use the pool's &lt;code&gt;GetHorizonDBNodes()&lt;/code&gt; accessor instead of &lt;code&gt;GetHorizonDBReplicas()&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;On &lt;code&gt;HorizonDBClusterProperties&lt;/code&gt;, replace &lt;code&gt;Version&lt;/code&gt; with the extensible &lt;code&gt;PostgreSqlVersion&lt;/code&gt; value, &lt;code&gt;CreateMode&lt;/code&gt; with &lt;code&gt;CreationMode&lt;/code&gt;, &lt;code&gt;PointInTimeUtcOn&lt;/code&gt; with &lt;code&gt;PointInTimeOn&lt;/code&gt;, and &lt;code&gt;SourceClusterResourceId&lt;/code&gt; with &lt;code&gt;CreationSourceClusterResourceId&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Configure compute on the pool using &lt;code&gt;HorizonDBPoolProperties.ComputeModel&lt;/code&gt; rather than the cluster's previous &lt;code&gt;ComputeModel&lt;/code&gt; property. Cluster creation and pool creation are separate operations.&lt;/li&gt;
-&lt;li&gt;Replace cluster &lt;code&gt;AuthConfig&lt;/code&gt; and administrator-login configuration with the cluster's &lt;code&gt;GetMicrosoftEntraAuthentication()&lt;/code&gt; and &lt;code&gt;GetHorizonDBPasswordAuthentication()&lt;/code&gt; singleton resources.&lt;/li&gt;
-&lt;li&gt;For &lt;code&gt;HorizonDBClusterData.Identity&lt;/code&gt;, &lt;code&gt;HorizonDBClusterPatch.Identity&lt;/code&gt;, and the corresponding model-factory arguments, replace &lt;code&gt;Azure.ResourceManager.Models.ManagedServiceIdentity&lt;/code&gt; with &lt;code&gt;HorizonDBClusterManagedServiceIdentity&lt;/code&gt;.
-&lt;ul&gt;
-&lt;li&gt;Replace the identity's &lt;code&gt;ManagedServiceIdentityType&lt;/code&gt; property with &lt;code&gt;Type&lt;/code&gt;, using &lt;code&gt;HorizonDBClusterIdentityType.UserAssigned&lt;/code&gt; or &lt;code&gt;HorizonDBClusterIdentityType.None&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;The &lt;code&gt;UserAssignedIdentities&lt;/code&gt; dictionary now uses full resource-ID strings as keys instead of &lt;code&gt;ResourceIdentifier&lt;/code&gt; keys. Convert existing keys with &lt;code&gt;ToString()&lt;/code&gt; when copying assignments.&lt;/li&gt;
-&lt;li&gt;Omitting the entire identity property preserves existing assignments. When &lt;code&gt;UserAssignedIdentities&lt;/code&gt; is supplied, PUT replaces the complete set and PATCH merges entries; a null PATCH entry removes that identity. Setting &lt;code&gt;Type&lt;/code&gt; to &lt;code&gt;None&lt;/code&gt; clears all assignments, but an identity referenced by a change data capture identity assignment cannot be removed until that referencing assignment is deleted.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Firewall-rule access is unchanged: continue using &lt;code&gt;HorizonDBPoolResource.GetHorizonDBFirewallRules()&lt;/code&gt;.&lt;/p&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166041"&gt;Azure.Template_1.0.3-beta.7166041&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.0.3-beta.7166041 (2026-12-10)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Added &lt;code&gt;WidgetAnalyticsClientSettings&lt;/code&gt; to support creating a &lt;code&gt;WidgetAnalyticsClient&lt;/code&gt; from &lt;code&gt;IConfiguration&lt;/code&gt;, including configuration-based credential resolution and dependency injection registration.&lt;/li&gt;
+&lt;li&gt;Replaced preview &lt;code&gt;HciVmNatGatewayProperties.InboundNatRules&lt;/code&gt;, &lt;code&gt;HciVmInboundNatRule&lt;/code&gt;, and &lt;code&gt;HciVmInboundNatRuleProperties&lt;/code&gt; with dedicated child resources (&lt;code&gt;HciVmInboundRuleResource&lt;/code&gt;, &lt;code&gt;HciVmInboundRuleCollection&lt;/code&gt;, &lt;code&gt;HciVmInboundRuleData&lt;/code&gt;, and &lt;code&gt;HciVmInboundRuleProperties&lt;/code&gt;), and renamed &lt;code&gt;HciVmInboundNatRuleProtocol&lt;/code&gt; to &lt;code&gt;HciVmInboundRuleProtocol&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;HciVmInstanceHardwareProfile.DynamicMemoryConfig&lt;/code&gt; to &lt;code&gt;DynamicMemoryConfiguration&lt;/code&gt; to align with &lt;code&gt;HciVmInstanceHardwareProfilePatch.DynamicMemoryConfiguration&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Updated &lt;code&gt;ArmHciVmModelFactory&lt;/code&gt; signatures for modified models.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1"&gt;Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.1"&gt;Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.2.0-beta.1 (2026-12-08)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Upgraded &lt;code&gt;Components&lt;/code&gt; API version to &lt;code&gt;2025-01-23-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;ComponentAzureMonitorWorkspaceIngestionMode&lt;/code&gt; extensible enum (&lt;code&gt;NotOptedIn&lt;/code&gt;, &lt;code&gt;Enabled&lt;/code&gt;, &lt;code&gt;Disabled&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;AzureMonitorWorkspaceResourceId&lt;/code&gt;, &lt;code&gt;AzureMonitorWorkspaceIngestionMode&lt;/code&gt;, &lt;code&gt;DataCollectionRuleResourceId&lt;/code&gt;, &lt;code&gt;OtlpMetricsEndpoint&lt;/code&gt;, &lt;code&gt;OtlpLogsEndpoint&lt;/code&gt;, and &lt;code&gt;OtlpTracesEndpoint&lt;/code&gt; properties to &lt;code&gt;ApplicationInsightsComponentData&lt;/code&gt; and corresponding parameters to &lt;code&gt;ArmApplicationInsightsModelFactory.ApplicationInsightsComponentData&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
+                                &lt;h2&gt;1.1.1 (2026-12-08)&lt;/h2&gt;
 &lt;h3&gt;Other Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Migrated the code generation to TypeSpec.&lt;/li&gt;
+&lt;li&gt;Updated &lt;code&gt;Microsoft.AspNetCore.WebUtilities&lt;/code&gt; dependency to 2.3.14.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
