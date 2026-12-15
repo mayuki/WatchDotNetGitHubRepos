@@ -1,6 +1,719 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-14T11:34:13Z</updated>
+  <updated>2026-12-15T17:38:13Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
+  <entry>
+    <title>aws/aws-sdk-net - Releases - 2026-12-14</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-14</id>
+    <link href="https://github.com/aws/aws-sdk-net" />
+    <updated>2026-12-15T17:37:41Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.23.0"&gt;4.1.23.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;4.1.23.0 (2026-12-14 19:16 UTC)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;CognitoIdentity (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;CognitoAWSCredentials now uses the credential refresh lifecycle in AWSSDK.Core: it refreshes in the background before the credentials expire, and keeps using the cached credentials after a transient refresh failure, trying again after the refresh backoff. NotAuthorizedException, ResourceNotFoundException and InvalidIdentityPoolConfigurationException are non-recoverable and are thrown immediately. A class that overrides only RefreshIdentity, as developer authenticated identities do, now has that override used by the asynchronous methods and the background refresh as well.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Continuum (4.1.2.0)
+&lt;ul&gt;
+&lt;li&gt;Adds support for Continuum for penetration testing in the Continuum SDK&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;CostExplorer (4.1.2.4)
+&lt;ul&gt;
+&lt;li&gt;Adds the SERVICE dimension and product attributes to Cost Category rules, for categorizing costs by service name and by Amazon Bedrock model, provider, inference type, and feature.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Deadline (4.1.2.0)
+&lt;ul&gt;
+&lt;li&gt;Adds support for multi-Region fleets. Service-managed fleets can launch workers in additional AWS Regions when Amazon EC2 capacity is unavailable, queues can store job attachments in those Regions, and usage statistics can be grouped by Region.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Detective (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;DSQL (4.1.2.1)
+&lt;ul&gt;
+&lt;li&gt;Update the documentation of the point-in-time recover feature.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;EKS (4.1.3.0)
+&lt;ul&gt;
+&lt;li&gt;Adds the PlatformVersionUpdate update type and the PreviousPlatformVersion update parameter to the Amazon EKS ListUpdates and DescribeUpdate APIs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;InspectorScan (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Adds optional scanDuplicates, truncated, and useVendorAdvisories parameters to the ScanSbom request.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Ivschat (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;KinesisAnalyticsV2 (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;LicenseManager (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;LicenseManagerLinuxSubscriptions (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Documentation update release for AWS service&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;NetworkFirewall (4.1.4.0)
+&lt;ul&gt;
+&lt;li&gt;Adds support for Logical Operators in Container Associations. Customer can now combine conditions with AND, OR and NOT to build more precise filters and rules.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;ObservabilityAdmin (4.1.3.0)
+&lt;ul&gt;
+&lt;li&gt;Added new TagFieldSpecifications field support in VPCFlowLogParameters for Observability Admin Telemetry Rule for account and organization level&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Omics (4.1.3.0)
+&lt;ul&gt;
+&lt;li&gt;Amazon HealthOmics adds support for task level VPC Configurations&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;PaymentCryptography (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Adds new TR-31 key usage 11 to CreateKey and ImportKey, for keys used to derive DK (ZKA) PIN, MAC and data session keys.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;PaymentCryptographyData (4.1.1.0)
+&lt;ul&gt;
+&lt;li&gt;Adds support for DK (ZKA) session key derivation to the GenerateMac, VerifyMac, EncryptData and DecryptData APIs, and DK (ZKA) PAC session key derivation to the TranslatePinData API.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Resiliencehubv2 (4.1.3.0)
+&lt;ul&gt;
+&lt;li&gt;Adding support for custom test templates and on-demand test reports in AWS Resilience Hub.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Route53 (4.1.4.0)
+&lt;ul&gt;
+&lt;li&gt;Add paginator for ListHostedZonesByVPC API&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;S3 (4.1.4.4)
+&lt;ul&gt;
+&lt;li&gt;Update the GetPart API reference, that objects in Archive Access tier or Deep Archive Access tier of the Intelligent Tiering storage class specifically are not supported.&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;BucketName&lt;/code&gt; being null on the entries of &lt;code&gt;ListVersionsResponse&lt;/code&gt;, &lt;code&gt;ListObjectsResponse&lt;/code&gt; and &lt;code&gt;ListObjectsV2Response&lt;/code&gt; when &lt;code&gt;&amp;lt;Name&amp;gt;&lt;/code&gt; comes after them in the response. &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6951324415" data-permission-text="Title is private" data-url="https://github.com/aws/aws-sdk-net/issues/4627" data-hovercard-type="issue" data-hovercard-url="/aws/aws-sdk-net/issues/4627/hovercard" href="https://github.com/aws/aws-sdk-net/issues/4627"&gt;#4627&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;SageMaker (4.1.9.0)
+&lt;ul&gt;
+&lt;li&gt;Add support for DetailedObservabilityConfig in SageMaker AI Training Jobs to publish detailed GPU (DCGM), host, network, and NCCL OpenTelemetry metrics from training instances to Amazon CloudWatch&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Signin (4.1.1.5)
+&lt;ul&gt;
+&lt;li&gt;AccessDeniedException now reports its OAuth2 error to the Login credential provider in AWSSDK.Core, which treats a refresh rejected with TOKEN_EXPIRED, USER_CREDENTIALS_CHANGED or INSUFFICIENT_PERMISSIONS as non-recoverable. It implements the new Amazon.Runtime.Internal.ICredentialRefreshErrorCode interface from AWSSDK.Core explicitly, so AccessDeniedException gains no public member.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;VPCLattice (4.1.2.0)
+&lt;ul&gt;
+&lt;li&gt;Amazon VPC Lattice now supports mutable max request duration on VPC Lattice Services&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Core 4.1.4.0
+&lt;ul&gt;
+&lt;li&gt;Supported AWS credential providers now continue using cached credentials after refresh failures and retry refresh with backoff. Requests rejected with &lt;code&gt;ExpiredToken&lt;/code&gt; or &lt;code&gt;ExpiredTokenException&lt;/code&gt; now invalidate cached credentials and are retried, with credentials resolved again for each retry attempt. This improves resilience to temporary credential source outages. Credential refresh also uses standard refresh windows. During an outage, requests may reach the service and return authentication errors instead of failing client-side during credential refresh. See &lt;a href="https://docs.aws.amazon.com/sdkref/latest/guide/feature-credential-refresh.html" rel="nofollow"&gt;https://docs.aws.amazon.com/sdkref/latest/guide/feature-credential-refresh.html&lt;/a&gt; for details and the full list of providers.&lt;/li&gt;
+&lt;li&gt;All service and extension packages updated to require new Core&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-14</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-14</id>
+    <link href="https://github.com/Azure/azure-sdk-for-net" />
+    <updated>2026-12-15T17:37:42Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ResourceHealth_1.2.0-beta.1"&gt;Azure.ResourceManager.ResourceHealth_1.2.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0-beta.1 (2026-12-14)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added support for API version &lt;code&gt;2026-07-01&lt;/code&gt; and Advisor recommendation operation links on Resource Health events.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Some positional-prefix calls to &lt;code&gt;ArmResourceHealthModelFactory.ResourceHealthEventData&lt;/code&gt; from version &lt;code&gt;1.1.0&lt;/code&gt; require named arguments because &lt;code&gt;advisorRecommendations&lt;/code&gt; now precedes &lt;code&gt;eventSource&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AppNetwork_1.0.0"&gt;Azure.ResourceManager.AppNetwork_1.0.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.0.0 (2026-12-08)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;First generally available (GA) release of &lt;code&gt;Azure.ResourceManager.AppNetwork&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Updated the default &lt;code&gt;Microsoft.AppLink&lt;/code&gt; API version from &lt;code&gt;2026-08-01-preview&lt;/code&gt; to &lt;code&gt;2026-11-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added the &lt;code&gt;ControlPlaneFqdn&lt;/code&gt; property to &lt;code&gt;AppLinkConnectivityProfile&lt;/code&gt; and the corresponding optional &lt;code&gt;controlPlaneFqdn&lt;/code&gt; parameter to &lt;code&gt;ArmAppNetworkModelFactory.AppLinkConnectivityProfile&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.21.0"&gt;Azure.ResourceManager.NetApp_1.21.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.21.0 (2026-12-24)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded to Microsoft.NetApp API version 2026-10-01.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>googleapis/google-cloud-dotnet - Releases - 2026-12-14</title>
+    <id>https://github.com/googleapis/google-cloud-dotnet#2026-12-14</id>
+    <link href="https://github.com/googleapis/google-cloud-dotnet" />
+    <updated>2026-12-15T17:37:59Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.UniversalLedger.V1-1.0.0-beta02"&gt;Google.Cloud.UniversalLedger.V1 version 1.0.0-beta02&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add support for post-quantum cryptography public keys&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.DesignCenter.V1-1.0.0-beta02"&gt;Google.Cloud.DesignCenter.V1 version 1.0.0-beta02&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add FetchCatalogTemplateRevisionAssessmentReport and FetchSharedTemplateRevisionAssessmentReport RPCs to DesignCenter v1&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Dataform.V1-1.5.0"&gt;Google.Cloud.Dataform.V1 version 1.5.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Expose &lt;code&gt;CompilationResultAction.PropertyGraph&lt;/code&gt; (&lt;code&gt;property_graph&lt;/code&gt;) and &lt;code&gt;InvocationConfig.LineageEmissionMode&lt;/code&gt; (&lt;code&gt;lineage_emission_mode&lt;/code&gt;, &lt;code&gt;effective_lineage_emission_mode&lt;/code&gt;) in the public API&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.DeviceStreaming.V1-1.2.0"&gt;Google.Cloud.DeviceStreaming.V1 version 1.2.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A new oauth_scope &lt;code&gt;https://www.googleapis.com/auth/cloud-platform.read-only&lt;/code&gt; is added to service &lt;code&gt;DirectAccessService&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;A new oauth_scope &lt;code&gt;https://www.googleapis.com/auth/developer-device-platform&lt;/code&gt; is added to service &lt;code&gt;DirectAccessService&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;A new oauth_scope &lt;code&gt;https://www.googleapis.com/auth/developer-device-platform.readonly&lt;/code&gt; is added to service &lt;code&gt;DirectAccessService&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Maps.Places.V1-1.0.0-beta22"&gt;Google.Maps.Places.V1 version 1.0.0-beta22&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add dark_icon_background_color field to Place&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.StorageInsights.V1-1.6.0"&gt;Google.Cloud.StorageInsights.V1 version 1.6.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add optional activity_data_retention_period_days field to DatasetConfig&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Documentation improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add trailing period to documentation.summary and update API comments&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.GSuiteAddOns.V1-2.7.0"&gt;Google.Cloud.GSuiteAddOns.V1 version 2.7.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add AgenticConfig to InteractiveFeatureConfig&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Bigtable.Admin.V2-4.2.0"&gt;Google.Cloud.Bigtable.Admin.V2 version 4.2.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;Bug fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Changed field behavior for an existing field &lt;code&gt;retention_period&lt;/code&gt; in message &lt;code&gt;.google.bigtable.admin.v2.Table.AutomatedBackupPolicy&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Documentation improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A comment for field &lt;code&gt;retention_period&lt;/code&gt; in message &lt;code&gt;.google.bigtable.admin.v2.Table.AutomatedBackupPolicy&lt;/code&gt; is changed&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Ads.AdManager.V1-1.0.0-beta16"&gt;Google.Ads.AdManager.V1 version 1.0.0-beta16&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added &lt;code&gt;AdProductService&lt;/code&gt; and &lt;code&gt;AdProduct&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;teamAssociations&lt;/code&gt; and &lt;code&gt;User.TeamAssociation&lt;/code&gt; to &lt;code&gt;User&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;slateHevcTranscodeEnabled&lt;/code&gt; to &lt;code&gt;LiveStream&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;hevcTranscodeStatus&lt;/code&gt; to &lt;code&gt;Slate&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;deactivationDetails&lt;/code&gt; field to &lt;code&gt;Site&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Deprecated &lt;code&gt;IMPRESSION_COUNTING_METHOD&lt;/code&gt; and &lt;code&gt;IMPRESSION_COUNTING_METHOD_NAME&lt;/code&gt; report dimensions&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;ProposalMarketplaceInfo.programmatic_buyer&lt;/code&gt; resource reference field.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ctvApplication&lt;/code&gt; to &lt;code&gt;AdUnit&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Deprecated tracked ads metrics in enum &lt;code&gt;Metric&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;allowOverbook&lt;/code&gt; field to &lt;code&gt;BatchApproveOrdersRequest&lt;/code&gt;, &lt;code&gt;BatchSubmitOrdersForApprovalRequest&lt;/code&gt;, &lt;code&gt;BatchResumeOrdersRequest&lt;/code&gt;, &lt;code&gt;BatchReserveLineItemsRequest&lt;/code&gt;, and &lt;code&gt;BatchResumeLineItemsRequest&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;audience_segment_categories&lt;/code&gt; resource reference field to &lt;code&gt;AudienceSegment&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;google.api.resource_reference&lt;/code&gt; annotations to &lt;code&gt;BatchActivateUsersRequest.names&lt;/code&gt;, &lt;code&gt;BatchDeactivateUsersRequest.names&lt;/code&gt;, &lt;code&gt;BatchDeactivateSitesRequest.names&lt;/code&gt;, &lt;code&gt;BatchSubmitSitesForApprovalRequest.names&lt;/code&gt;, &lt;code&gt;BatchActivateForecastAdjustmentsRequest.names&lt;/code&gt;, and &lt;code&gt;BatchDeactivateForecastAdjustmentsRequest.names&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added PricingRuleService&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;sourceUrl&lt;/code&gt; to &lt;code&gt;AudioCreativeDetails&lt;/code&gt; and &lt;code&gt;VideoCreativeDetails&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;creativeTemplate&lt;/code&gt;, &lt;code&gt;sslScanResult&lt;/code&gt;, &lt;code&gt;sslManualOverride&lt;/code&gt;, &lt;code&gt;nativeEligible&lt;/code&gt;, &lt;code&gt;safeFrameCompatible&lt;/code&gt;, and &lt;code&gt;creativeTemplateVariableValues&lt;/code&gt; to &lt;code&gt;TemplateCreativeDetails&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;CreativeTemplateVariableValue&lt;/code&gt; message&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;richMediaAdsCompanies&lt;/code&gt; to &lt;code&gt;ThirdPartyDataDeclaration&lt;/code&gt; to &lt;code&gt;Creative&lt;/code&gt;, and deprecated &lt;code&gt;ThirdPartyDataDeclaration.thirdPartyCompanies&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ProposalLineItems&lt;/code&gt; on &lt;code&gt;RunDeliveryForecast&lt;/code&gt; and &lt;code&gt;RunAvailabilityForecast&lt;/code&gt; in &lt;code&gt;ForecastService&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added the &lt;code&gt;RESPONSIVE&lt;/code&gt; value to &lt;code&gt;SmartSizeModeEnum.SmartSizeMode&lt;/code&gt; for ad units that automatically adjust their size to fit the space available&lt;/li&gt;
+&lt;li&gt;Added new reporting dimensions to YT Consolidated Reports&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ProposalLineItemService&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added several new fields to ReportDefinition for supporting more details on the performance of Ad Pod durations&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;BidderService&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;AdCategoryService&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;New required field &lt;code&gt;creative_template&lt;/code&gt; in &lt;code&gt;TemplateCreativeDetails&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bug fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed deprecated &lt;code&gt;auctionPriorityEnabled&lt;/code&gt; field from &lt;code&gt;PrivateAuctionDeal&lt;/code&gt; in favor of &lt;code&gt;dealPriority&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Remove deprecated &lt;code&gt;*AndOverbook*&lt;/code&gt; methods from &lt;code&gt;OrderService&lt;/code&gt; and &lt;code&gt;LineItemService&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Removed deprecated &lt;code&gt;thirdPartyCompanies&lt;/code&gt; field from &lt;code&gt;ThirdPartyDataDeclaration&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Removed deprecated resource ID fields &lt;code&gt;AdUnit.adUnitId&lt;/code&gt;, &lt;code&gt;Company.companyId&lt;/code&gt;, &lt;code&gt;CustomField.customFieldId&lt;/code&gt;, &lt;code&gt;CustomTargetingKey.customTargetingKeyId&lt;/code&gt;, &lt;code&gt;EntitySignalsMapping.entitySignalsMappingId&lt;/code&gt;, &lt;code&gt;Order.orderId&lt;/code&gt;, &lt;code&gt;Placement.placementId&lt;/code&gt;, &lt;code&gt;PrivateAuction.privateAuctionId&lt;/code&gt;, &lt;code&gt;PrivateAuctionDeal.privateAuctionDealId&lt;/code&gt;, &lt;code&gt;Role.roleId&lt;/code&gt;, &lt;code&gt;TaxonomyCategory.taxonomyCategoryId&lt;/code&gt;, and &lt;code&gt;User.userId&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Removed deprecated ID fields &lt;code&gt;audienceSegmentId&lt;/code&gt;, &lt;code&gt;contentBundleId&lt;/code&gt;, &lt;code&gt;customTargetingValueId&lt;/code&gt;, and &lt;code&gt;taxonomyCategoryIds&lt;/code&gt; from &lt;code&gt;EntitySignalsMapping&lt;/code&gt; in favor of &lt;code&gt;audienceSegment&lt;/code&gt;, &lt;code&gt;contentBundle&lt;/code&gt;, &lt;code&gt;customTargetingValue&lt;/code&gt;, and &lt;code&gt;taxonomyCategories&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Removed deprecated &lt;code&gt;Order.unlimitedEndTime&lt;/code&gt; field in favor of &lt;code&gt;Order.endTimeUnlimited&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Removed deprecated &lt;code&gt;ReportDefinition&lt;/code&gt; metric &lt;code&gt;AD_SERVER_UNFILTERED_IMPRESSIONS&lt;/code&gt; and dimensions &lt;code&gt;ADVERTISER_DOMAIN_NAME&lt;/code&gt;, &lt;code&gt;TOPICS_STATUS&lt;/code&gt;, and &lt;code&gt;TOPICS_STATUS_NAME&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Renamed sponsored product metrics in enum &lt;code&gt;Metric&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;overbookingAllowed&lt;/code&gt; to &lt;code&gt;allowOverbook&lt;/code&gt; on &lt;code&gt;BatchRequestBuyerAcceptProposalsRequest&lt;/code&gt;, &lt;code&gt;BatchReserveProposalsRequest&lt;/code&gt;, and &lt;code&gt;BatchReserveProposalLineItemsRequest&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Remove deprecated &lt;code&gt;AdBreakService&lt;/code&gt; and &lt;code&gt;LiveStreamEvent&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Removed unsupported &lt;code&gt;BatchRejectChildPublishers&lt;/code&gt; method&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Documentation improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Marked &lt;code&gt;CLOUD_MEDIA&lt;/code&gt; in &lt;code&gt;CdnSecurityPolicyType&lt;/code&gt; and &lt;code&gt;keyset&lt;/code&gt; and &lt;code&gt;signedRequestExpirationTtl&lt;/code&gt; in &lt;code&gt;CdnSecurityPolicy&lt;/code&gt; as deprecated&lt;/li&gt;
+&lt;li&gt;Removed ID fields from filterable fields&lt;/li&gt;
+&lt;li&gt;Deprecate &lt;code&gt;ProposalMarketplaceInfo.buyer_account_id&lt;/code&gt; in favor of &lt;code&gt;programmatic_buyer&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Updated documentation URLs&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ctvApplication&lt;/code&gt; to filterable fields in &lt;code&gt;ListAdUnitsRequest&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Fixed resource name format for ChildPublisher request messages&lt;/li&gt;
+&lt;li&gt;Clarify &lt;code&gt;ProposalMarketplaceInfo.draft_proposal&lt;/code&gt; discard-drafts comment&lt;/li&gt;
+&lt;li&gt;Deprecated &lt;code&gt;AudienceSegment.category_ids&lt;/code&gt; (use &lt;code&gt;audience_segment_categories&lt;/code&gt; instead) and updated filterable field documentation on &lt;code&gt;ListAudienceSegmentsRequest.filter&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Document the resource name format for &lt;code&gt;User&lt;/code&gt;, &lt;code&gt;Site&lt;/code&gt;, and &lt;code&gt;ForecastAdjustment&lt;/code&gt; batch action &lt;code&gt;names&lt;/code&gt; fields&lt;/li&gt;
+&lt;li&gt;Replace legacy DFP and DART branding in &lt;code&gt;Creative&lt;/code&gt; comments&lt;/li&gt;
+&lt;li&gt;Documented &lt;code&gt;displayName&lt;/code&gt; and &lt;code&gt;status&lt;/code&gt; as filterable fields in &lt;code&gt;ListPricingRules&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;A comment for field &lt;code&gt;filter&lt;/code&gt; in message &lt;code&gt;.google.ads.admanager.v1.ListCreativesRequest&lt;/code&gt; is changed&lt;/li&gt;
+&lt;li&gt;A comment for field &lt;code&gt;third_party_companies&lt;/code&gt; in message &lt;code&gt;.google.ads.admanager.v1.ThirdPartyDataDeclaration&lt;/code&gt; is changed&lt;/li&gt;
+&lt;li&gt;Documented format of report dimension &lt;code&gt;MONTH_YEAR&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>grpc/grpc - Releases - 2026-12-14</title>
+    <id>https://github.com/grpc/grpc#2026-12-14</id>
+    <link href="https://github.com/grpc/grpc" />
+    <updated>2026-12-15T17:37:59Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/grpc/grpc/releases/tag/v1.85.5"&gt;Release v1.85.5&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;This is release 1.85.5 (&lt;a href="https://github.com/grpc/grpc/blob/master/doc/g_stands_for.md"&gt;googol&lt;/a&gt;) of gRPC Core.&lt;/p&gt;
+&lt;p&gt;For gRPC documentation, see &lt;a href="https://grpc.io/" rel="nofollow"&gt;grpc.io&lt;/a&gt;. For previous releases, see &lt;a href="https://github.com/grpc/grpc/releases"&gt;Releases&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This release contains refinements, improvements, and bug fixes, with highlights listed below.&lt;/p&gt;
+&lt;h2&gt;Core&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[export] Normalize HeaderMatcher names to ASCII lowercase; restrict DNS exact SAN matching to DNS SANs. (&lt;a href="https://github.com/grpc/grpc/pull/44235" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/44235/hovercard"&gt;#44235&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Python&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[Python][AsyncIO] Clean up server callback references and string decoding. (&lt;a href="https://github.com/grpc/grpc/pull/44250" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/44250/hovercard"&gt;#44250&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/grpc/grpc/releases/tag/v1.86.1"&gt;Release v1.86.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;This is release 1.86.1 (&lt;a href="https://github.com/grpc/grpc/blob/master/doc/g_stands_for.md"&gt;gannet&lt;/a&gt;) of gRPC Core.&lt;/p&gt;
+&lt;p&gt;For gRPC documentation, see &lt;a href="https://grpc.io/" rel="nofollow"&gt;grpc.io&lt;/a&gt;. For previous releases, see &lt;a href="https://github.com/grpc/grpc/releases"&gt;Releases&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This release contains refinements, improvements, and bug fixes, with highlights listed below.&lt;/p&gt;
+&lt;h2&gt;Core&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[xds] Normalize HeaderMatcher names to ASCII lowercase; restrict DNS exact SAN matching to DNS SANs. (&lt;a href="https://github.com/grpc/grpc/pull/44233" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/44233/hovercard"&gt;#44233&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Security] Support Signature Algorithm Configuration. (&lt;a href="https://github.com/grpc/grpc/pull/44195" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/44195/hovercard"&gt;#44195&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;C++&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Add ML-DSA to kDefaultSignatureAlgorithms. (&lt;a href="https://github.com/grpc/grpc/pull/44208" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/44208/hovercard"&gt;#44208&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Python&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[Python][AsyncIO] Clean up server callback references and string decoding. (&lt;a href="https://github.com/grpc/grpc/pull/44251" data-hovercard-type="pull_request" data-hovercard-url="/grpc/grpc/pull/44251/hovercard"&gt;#44251&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>newrelic/newrelic-dotnet-agent - Releases - 2026-12-14</title>
+    <id>https://github.com/newrelic/newrelic-dotnet-agent#2026-12-14</id>
+    <link href="https://github.com/newrelic/newrelic-dotnet-agent" />
+    <updated>2026-12-15T17:38:06Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/releases/tag/v10.59.0"&gt;v10.59.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/compare/v10.58.0...v10.59.0"&gt;10.59.0&lt;/a&gt; (2026-12-11)&lt;/h2&gt;
+&lt;h3&gt;New features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add a setting to disable log context data &lt;code&gt;.context&lt;/code&gt; prefix (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3985" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3985/hovercard"&gt;#3985&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/760360a775eb17c39fea0d7485938b13d6f03056"&gt;760360a&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Add prefix_context_attrs setting for log context data (&lt;a class="issue-link js-issue-link notranslate" rel="noopener noreferrer nofollow" href="https://new-relic.atlassian.net/browse/NR-614870"&gt;NR-614870&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/760360a775eb17c39fea0d7485938b13d6f03056"&gt;760360a&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Log support diagnostics at agent startup (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/4004" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/4004/hovercard"&gt;#4004&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/3f72ae0054e49fd489d761973cc56865a2a51d20"&gt;3f72ae0&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Instrument Microsoft.Extensions.Telemetry ExtendedLogger for log forwarding (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3991" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3991/hovercard"&gt;#3991&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/9bb946b061f8554a4903bc4271c02fe40ac8b2e0"&gt;9bb946b&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Oracle connection string parsing improvements (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3983" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3983/hovercard"&gt;#3983&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/a32f01696554171b7c16e30ba0cbfca34ce3acca"&gt;a32f016&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Report Continuous Profiling cpu:nanoseconds values as measured per-thread CPU time instead of thread time. (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/4002" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/4002/hovercard"&gt;#4002&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/f0ab5f2aab743ac1270aaa4e3f859807a8742b15"&gt;f0ab5f2&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Share one attribute definition per dynamic attribute family (&lt;a class="issue-link js-issue-link notranslate" rel="noopener noreferrer nofollow" href="https://new-relic.atlassian.net/browse/NR-651452"&gt;NR-651452&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3982" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3982/hovercard"&gt;#3982&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/64245b88ea89a9e637b783354147cfdbd43551d7"&gt;64245b8&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Uppercase forwarded log levels with the invariant culture (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3990" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3990/hovercard"&gt;#3990&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/bb24da16df824d3dd25cd58748b0d60920fa352b"&gt;bb24da1&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>open-telemetry/opentelemetry-dotnet - Releases - 2026-12-14</title>
+    <id>https://github.com/open-telemetry/opentelemetry-dotnet#2026-12-14</id>
+    <link href="https://github.com/open-telemetry/opentelemetry-dotnet" />
+    <updated>2026-12-15T17:38:08Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/coreunstable-1.22.0-beta.1"&gt;coreunstable-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;The following changes are from the previous release &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/coreunstable-1.21.0-beta.1"&gt;1.21.0-beta.1&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.Prometheus.AspNetCore/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Exporter.Prometheus.AspNetCore v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed every scrape failing once a metric point has an attribute value whose&lt;br&gt;
+conversion to a string throws an exception. The value of such an attribute is&lt;br&gt;
+now treated as empty, and a warning event is written.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8141" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8141/hovercard"&gt;#8141&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed a metric tag, resource constant label or &lt;code&gt;target_info&lt;/code&gt; resource&lt;br&gt;
+attribute named &lt;code&gt;__name__&lt;/code&gt; being written as a label. Such a label is no&lt;br&gt;
+longer written.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8146" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8146/hovercard"&gt;#8146&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;A scrape response which exceeds &lt;code&gt;MaxScrapeResponseSizeBytes&lt;/code&gt;, or which has&lt;br&gt;
+metrics with tags that are too large to be serialized, now omits those&lt;br&gt;
+metrics and logs an error event, instead of failing with HTTP 500. The scrape&lt;br&gt;
+still fails when none of the metrics fit. Increase &lt;code&gt;MaxScrapeResponseSizeBytes&lt;/code&gt;&lt;br&gt;
+if metrics are omitted because the response is too large.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8139" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8139/hovercard"&gt;#8139&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed the response buffers of a scrape format being kept for the lifetime of&lt;br&gt;
+the exporter once a scrape has requested that format. Buffers which have not&lt;br&gt;
+been needed for 5 minutes are now released the next time a scrape collects&lt;br&gt;
+metrics.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8154" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8154/hovercard"&gt;#8154&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed the values of counter and histogram points being missing from a scrape&lt;br&gt;
+response when the points are written as the same series, such as when they&lt;br&gt;
+only differ by a tag with an empty or &lt;code&gt;null&lt;/code&gt; value. The values of such points&lt;br&gt;
+are now added together.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8156" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8156/hovercard"&gt;#8156&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The exporter can now cancel slow writes of an older scrape response when&lt;br&gt;
+another scrape is waiting for a response buffer.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8168" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8168/hovercard"&gt;#8168&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8244" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8244/hovercard"&gt;#8244&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/coreunstable-1.22.0-beta.1/src/OpenTelemetry.Exporter.Prometheus.AspNetCore/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.Prometheus.HttpListener/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Exporter.Prometheus.HttpListener v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed a client that does not read its responses being able to hold thread pool&lt;br&gt;
+threads, block shutdown or crash the process on Linux and macOS by keeping a&lt;br&gt;
+scrape connection open. Scrape connections are no longer kept alive, so&lt;br&gt;
+each scrape now uses a new connection.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8136" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8136/hovercard"&gt;#8136&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed the listener permanently stopping when &lt;code&gt;HttpListener&lt;/code&gt; fails to get a&lt;br&gt;
+request, for example after a burst of requests rejected by authentication&lt;br&gt;
+configured through &lt;code&gt;ConfigureHttpListener&lt;/code&gt;. The failure is now logged and the&lt;br&gt;
+listener keeps accepting requests.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8135" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8135/hovercard"&gt;#8135&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed every scrape failing once a metric point has an attribute value whose&lt;br&gt;
+conversion to a string throws an exception. The value of such an attribute is&lt;br&gt;
+now treated as empty, and a warning event is written.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8141" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8141/hovercard"&gt;#8141&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed a metric tag, resource constant label or &lt;code&gt;target_info&lt;/code&gt; resource&lt;br&gt;
+attribute named &lt;code&gt;__name__&lt;/code&gt; being written as a label. Such a label is no&lt;br&gt;
+longer written.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8146" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8146/hovercard"&gt;#8146&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;A scrape response which exceeds &lt;code&gt;MaxScrapeResponseSizeBytes&lt;/code&gt;, or which has&lt;br&gt;
+metrics with tags that are too large to be serialized, now omits those&lt;br&gt;
+metrics and logs an error event, instead of failing with HTTP 500. The scrape&lt;br&gt;
+still fails when none of the metrics fit. Increase &lt;code&gt;MaxScrapeResponseSizeBytes&lt;/code&gt;&lt;br&gt;
+if metrics are omitted because the response is too large.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8139" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8139/hovercard"&gt;#8139&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed the response buffers of a scrape format being kept for the lifetime of&lt;br&gt;
+the exporter once a scrape has requested that format. Buffers which have not&lt;br&gt;
+been needed for 5 minutes are now released the next time a scrape collects&lt;br&gt;
+metrics.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8154" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8154/hovercard"&gt;#8154&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed the values of counter and histogram points being missing from a scrape&lt;br&gt;
+response when the points are written as the same series, such as when they&lt;br&gt;
+only differ by a tag with an empty or &lt;code&gt;null&lt;/code&gt; value. The values of such points&lt;br&gt;
+are now added together.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8156" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8156/hovercard"&gt;#8156&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The exporter can now cancel slow writes of an older scrape response when&lt;br&gt;
+another scrape is waiting for a response buffer.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8168" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8168/hovercard"&gt;#8168&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8244" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8244/hovercard"&gt;#8244&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/coreunstable-1.22.0-beta.1/src/OpenTelemetry.Exporter.Prometheus.HttpListener/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Shims.OpenTracing/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Shims.OpenTracing v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8244" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8244/hovercard"&gt;#8244&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/coreunstable-1.22.0-beta.1/src/OpenTelemetry.Shims.OpenTracing/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/core-1.22.0"&gt;core-1.22.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;For highlights and announcements pertaining to this release see: &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/RELEASENOTES.md#1220"&gt;Release Notes &amp;gt; 1.22.0&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The following changes are from the previous release &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/core-1.22.0-rc.2"&gt;1.22.0-rc.2&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry/1.22.0" rel="nofollow"&gt;OpenTelemetry v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Api/1.22.0" rel="nofollow"&gt;OpenTelemetry.Api v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry.Api/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Api.ProviderBuilderExtensions/1.22.0" rel="nofollow"&gt;OpenTelemetry.Api.ProviderBuilderExtensions v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry.Api.ProviderBuilderExtensions/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.Console/1.22.0" rel="nofollow"&gt;OpenTelemetry.Exporter.Console v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry.Exporter.Console/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.InMemory/1.22.0" rel="nofollow"&gt;OpenTelemetry.Exporter.InMemory v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry.Exporter.InMemory/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.OpenTelemetryProtocol/1.22.0" rel="nofollow"&gt;OpenTelemetry.Exporter.OpenTelemetryProtocol v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions.Hosting/1.22.0" rel="nofollow"&gt;OpenTelemetry.Extensions.Hosting v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry.Extensions.Hosting/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions.Propagators/1.22.0" rel="nofollow"&gt;OpenTelemetry.Extensions.Propagators v1.22.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0/src/OpenTelemetry.Extensions.Propagators/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/core-1.22.0-rc.2"&gt;core-1.22.0-rc.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;The following changes are from the previous release &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/core-1.22.0-rc.1"&gt;1.22.0-rc.1&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed &lt;code&gt;BatchActivityExportProcessor&lt;/code&gt; and &lt;code&gt;SimpleActivityExportProcessor&lt;/code&gt;&lt;br&gt;
+counting non-sampled (&lt;code&gt;RECORD_ONLY&lt;/code&gt;) spans in the experimental&lt;br&gt;
+&lt;code&gt;otel.sdk.processor.span.processed&lt;/code&gt; metric.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8206" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8206/hovercard"&gt;#8206&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Api/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry.Api v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry.Api/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Api.ProviderBuilderExtensions/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry.Api.ProviderBuilderExtensions v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry.Api.ProviderBuilderExtensions/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.Console/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry.Exporter.Console v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry.Exporter.Console/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.InMemory/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry.Exporter.InMemory v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry.Exporter.InMemory/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Exporter.OpenTelemetryProtocol/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry.Exporter.OpenTelemetryProtocol v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;The experimental disk retry feature now rechecks directory permissions before&lt;br&gt;
+reading, leasing, writing or removing stored requests on .NET 10 and later&lt;br&gt;
+on non-Windows platforms. Leasing or claiming a file checks for an existing&lt;br&gt;
+destination before renaming and skips the copy fallback on permission errors.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8214" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8214/hovercard"&gt;#8214&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;On Linux, the experimental disk retry feature now verifies directory&lt;br&gt;
+ownership on .NET 10 and later when a user namespace can report the same user&lt;br&gt;
+ID for different owners. The check sets the directory's last access time to&lt;br&gt;
+its existing value. If that fails, including on a read-only file system, the&lt;br&gt;
+directory is rejected.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8214" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8214/hovercard"&gt;#8214&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;With experimental retry enabled, the OTLP/HTTP exporter retries&lt;br&gt;
+&lt;code&gt;408 Request Timeout&lt;/code&gt;. In-memory retry honors &lt;code&gt;Retry-After&lt;/code&gt; for all&lt;br&gt;
+retryable HTTP status codes.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8215" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8215/hovercard"&gt;#8215&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The OTLP/gRPC exporter preserves the gRPC status when a response contains&lt;br&gt;
+duplicate retry metadata. With experimental retry enabled, it uses&lt;br&gt;
+&lt;code&gt;RetryInfo&lt;/code&gt; from trailers-only responses to determine retry eligibility&lt;br&gt;
+and redacts malformed retry metadata in diagnostic warnings.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/pull/8215" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet/pull/8215/hovercard"&gt;#8215&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry.Exporter.OpenTelemetryProtocol/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions.Hosting/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry.Extensions.Hosting v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry.Extensions.Hosting/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions.Propagators/1.22.0-rc.2" rel="nofollow"&gt;OpenTelemetry.Extensions.Propagators v1.22.0-rc.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet/blob/core-1.22.0-rc.2/src/OpenTelemetry.Extensions.Propagators/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
 </feed>
