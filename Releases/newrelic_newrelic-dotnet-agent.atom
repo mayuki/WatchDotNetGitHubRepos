@@ -1,38 +1,6 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>newrelic/newrelic-dotnet-agent - Releases</title>
   <link href="https://github.com/newrelic/newrelic-dotnet-agent" />
-  <updated>2026-12-15T17:38:06Z</updated>
+  <updated>2026-12-16T10:35:21Z</updated>
   <id>https://github.com/newrelic/newrelic-dotnet-agent</id>
-  <entry>
-    <title>newrelic/newrelic-dotnet-agent - Releases - 2026-12-14</title>
-    <id>https://github.com/newrelic/newrelic-dotnet-agent#2026-12-14</id>
-    <link href="https://github.com/newrelic/newrelic-dotnet-agent" />
-    <updated>2026-12-15T17:38:06Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/releases/tag/v10.59.0"&gt;v10.59.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/compare/v10.58.0...v10.59.0"&gt;10.59.0&lt;/a&gt; (2026-12-11)&lt;/h2&gt;
-&lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add a setting to disable log context data &lt;code&gt;.context&lt;/code&gt; prefix (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3985" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3985/hovercard"&gt;#3985&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/760360a775eb17c39fea0d7485938b13d6f03056"&gt;760360a&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Add prefix_context_attrs setting for log context data (&lt;a class="issue-link js-issue-link notranslate" rel="noopener noreferrer nofollow" href="https://new-relic.atlassian.net/browse/NR-614870"&gt;NR-614870&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/760360a775eb17c39fea0d7485938b13d6f03056"&gt;760360a&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Log support diagnostics at agent startup (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/4004" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/4004/hovercard"&gt;#4004&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/3f72ae0054e49fd489d761973cc56865a2a51d20"&gt;3f72ae0&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Fixes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Instrument Microsoft.Extensions.Telemetry ExtendedLogger for log forwarding (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3991" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3991/hovercard"&gt;#3991&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/9bb946b061f8554a4903bc4271c02fe40ac8b2e0"&gt;9bb946b&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Oracle connection string parsing improvements (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3983" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3983/hovercard"&gt;#3983&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/a32f01696554171b7c16e30ba0cbfca34ce3acca"&gt;a32f016&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Report Continuous Profiling cpu:nanoseconds values as measured per-thread CPU time instead of thread time. (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/4002" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/4002/hovercard"&gt;#4002&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/f0ab5f2aab743ac1270aaa4e3f859807a8742b15"&gt;f0ab5f2&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Share one attribute definition per dynamic attribute family (&lt;a class="issue-link js-issue-link notranslate" rel="noopener noreferrer nofollow" href="https://new-relic.atlassian.net/browse/NR-651452"&gt;NR-651452&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3982" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3982/hovercard"&gt;#3982&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/64245b88ea89a9e637b783354147cfdbd43551d7"&gt;64245b8&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Uppercase forwarded log levels with the invariant culture (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/issues/3990" data-hovercard-type="pull_request" data-hovercard-url="/newrelic/newrelic-dotnet-agent/pull/3990/hovercard"&gt;#3990&lt;/a&gt;) (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/bb24da16df824d3dd25cd58748b0d60920fa352b"&gt;bb24da1&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
 </feed>
