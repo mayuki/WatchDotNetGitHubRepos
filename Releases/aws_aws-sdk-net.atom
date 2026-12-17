@@ -1,110 +1,89 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>aws/aws-sdk-net - Releases</title>
   <link href="https://github.com/aws/aws-sdk-net" />
-  <updated>2026-12-16T10:34:54Z</updated>
+  <updated>2026-12-17T03:54:13Z</updated>
   <id>https://github.com/aws/aws-sdk-net</id>
   <entry>
-    <title>aws/aws-sdk-net - Releases - 2026-12-15</title>
-    <id>https://github.com/aws/aws-sdk-net#2026-12-15</id>
+    <title>aws/aws-sdk-net - Releases - 2026-12-16</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-16</id>
     <link href="https://github.com/aws/aws-sdk-net" />
-    <updated>2026-12-16T10:34:54Z</updated>
+    <updated>2026-12-17T03:54:13Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.24.0"&gt;4.1.24.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.25.0"&gt;4.1.25.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h3&gt;4.1.24.0 (2026-12-15 19:11 UTC)&lt;/h3&gt;
+                                &lt;h3&gt;4.1.25.0 (2026-12-16 19:12 UTC)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;AppStream (4.1.100.0)
+&lt;li&gt;BedrockAgentCoreControl (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds WNO (Workspace Network Optimizer) Stack Level Setting to Workspaces Applications&lt;/li&gt;
+&lt;li&gt;You can now configure when AgentCore Identity refreshes access tokens for custom OAuth2 credential providers based on the configured refreshBeforeExpirySeconds value.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;BedrockAgentCore (4.1.100.0)
+&lt;li&gt;Billing (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds enableScopeDiscovery to the shared OAuth credential provider configuration. Scope discovery isn't supported for outbound authentication from a harness to a gateway.&lt;/li&gt;
+&lt;li&gt;Adds ServiceQuotaExceededException to TagResource, returned when a resource has too many tags. Updates the ListBillingViewSegments documentation to list the supported billing view types.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;BedrockAgentCoreControl (4.1.100.0)
+&lt;li&gt;CertificateManager (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds listingFailureMode to gateway MCP configurations to skip targets that fail during list operations. Adds enableScopeDiscovery to discover the OAuth scopes that an MCP server target requires.&lt;/li&gt;
+&lt;li&gt;AWS Certificate Manager now supports the Automatic Certificate Management Environment (ACME) protocol in the AWS China (Beijing) and AWS China (Ningxia) Regions.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;CODA (4.1.100.0)
+&lt;li&gt;CleanRooms (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Introducing AWS IAM CODA, a multi-account access service that lets service providers operate across customer accounts and AWS Organizations through customer-approved delegations.&lt;/li&gt;
+&lt;li&gt;This release adds support for the CR.8X worker type for PySpark jobs (32 vCPU).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;CODAAccess (4.1.100.0)
+&lt;li&gt;CloudWatchLogs (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Introducing AWS IAM CODA Access, which gives service providers scoped, short-term access to the customer accounts delegated to them, with CloudTrail audit visibility.&lt;/li&gt;
+&lt;li&gt;Adds OTLP endpoint support for CloudWatch Logs subscription filters which enables users to deliver Logs and Traces stored in CloudWatch to OTLP compatible endpoints&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Connect (4.1.100.0)
+&lt;li&gt;CodeBuild (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;This release adds ChannelsConfig to UpdateTrafficDistribution and GetTrafficDistribution, and CaseReferenceId, a unique identifier for a case, to the CaseEntry object in the Cases field of the Contact object returned by DescribeContact.&lt;/li&gt;
+&lt;li&gt;Adding Lambda MicroVM as a new compute Option in AWS CodeBuild&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;DevOpsAgent (4.1.100.0)
+&lt;li&gt;Deadline (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds notification policies. Set notificationPolicy on AssociateService or UpdateAssociation to turn off an integration's notifications or filter them by priority, triage outcome and source.&lt;/li&gt;
+&lt;li&gt;AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Customer can see idle worker costs shown separately from in-session costs in Usage Explorer.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Glue (4.1.100.0)
+&lt;li&gt;EC2 (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds NullCount and TailCount to DistributionData in AWS Glue Data Quality results. NullCount reports the number of null values in the column, and TailCount reports the number of values outside the listed categories of a categorical distribution.&lt;/li&gt;
+&lt;li&gt;Amazon EC2 adds support for setting the maximum number of inbound or outbound rules for each security group, overriding the account-level quota. Set the MaxRules parameter with CreateSecurityGroup or the new ModifySecurityGroupAttribute API, and use ResetSecurityGroupAttribute to remove it.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;MarketplaceAgreement (4.1.100.0)
+&lt;li&gt;ECS (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Support for PrincipalPurchaseAgreement type and Commitment term&lt;/li&gt;
+&lt;li&gt;Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon EBS data volume on each instance. Match storage performance to your containerized workloads, speeding up I-O-intensive apps while avoiding paying for performance you don't need.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;MarketplaceCatalog (4.1.100.0)
+&lt;li&gt;Lambda (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;This release enhances the ListEntities API to support  EntityId, Name, ReleaseDate, AvailabilityEndDate, BuyerAccounts, State, LastModifiedDate, TargetAgreementId, TargetAgreementIntent, AcceptanceStrategy  filters for the Principal Offer entity type.&lt;/li&gt;
+&lt;li&gt;AWS Lambda durable functions now supports stopping durable executions in bulk. The new StopDurableExecutionsByFunction API starts a background job that you can track with GetDurableExecutionJob and ListDurableExecutionJobs and cancel with CancelDurableExecutionJob.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;MarketplaceDiscovery (4.1.100.0)
+&lt;li&gt;PaymentCryptographyData (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Added GetPrincipalOffer and GetPrincipalOfferTerms APIs to retrieve principal offers and their terms, and BatchGetProduct and BatchGetOffer APIs for batch retrieval.ListPurchaseOptions now returns principal offers, GetOfferTerms added commitment terms, and ListFulfillmentOptions added access models.&lt;/li&gt;
+&lt;li&gt;Adds a stored PIN block comparison method to VerifyPinData, which verifies a PIN by comparing the incoming encrypted PIN block with a stored encrypted PIN block. Supports ISO Format 0, 3, and 4 PIN blocks, including mixed formats.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;ObservabilityAdmin (4.1.100.0)
+&lt;li&gt;Route53 (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Enablement for AWS Config Configuration Recorder via Observability Admin Telemetry Rule for account and organization level.&lt;/li&gt;
+&lt;li&gt;Amazon Route 53 now supports the South America (Chile) Region (sa-west-1) for latency records, geoproximity records, and private DNS for Amazon VPCs in that region.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;PinpointSMSVoiceV2 (4.1.100.0)
+&lt;li&gt;SageMaker (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Added the PartiallyApproved value to RegistrationVersionStatus, which indicates that some, but not all, carriers approved the registration. Added the Archived value to RegistrationStatus, which is used to mark a registration which has not had any activity for a long period of time.&lt;/li&gt;
+&lt;li&gt;Adds numeric performance targets to SageMaker AI recommendation jobs. In CreateAIRecommendationJob, set a target for latency, throughput or cost per million tokens and cap accelerators per instance type. Each recommendation reports whether it meets the target, its estimated cost and routing.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;RDS (4.1.100.0)
+&lt;li&gt;SimpleEmailV2 (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds the KmsKeyId parameter to RestoreDbInstanceFromDbSnapshot and RestoreDbInstanceToPointInTime RDS APIs. This will allow for applicable source snapshot resources to specify a different encryption context onto the restoring target instance, independent of the original encryption context and key.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SageMaker (4.1.100.0)
-&lt;ul&gt;
-&lt;li&gt;Adds EventBridgeConfiguration to the ApplicationConfig of SageMaker Partner AI Apps, so customers can choose the Amazon EventBridge event bus that a Comet app publishes alert events to.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SecurityHub (4.1.100.0)
-&lt;ul&gt;
-&lt;li&gt;This release adds the UpdateSecurityHubV2 operation to change a  Security Hub plan, and adds the SecurityHubPlan parameter to the EnableSecurityHubV2 and DescribeSecurityHubV2 operations.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SsmSap (4.1.100.0)
-&lt;ul&gt;
-&lt;li&gt;Deprecated the AppRegistryArn field in the GetApplication request and in the Application object. Use ApplicationId or ApplicationArn in requests, and Id or Arn in responses.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Core 4.1.100.0
-&lt;ul&gt;
-&lt;li&gt;Generate endpoint providers from the Smithy &lt;code&gt;endpointBdd&lt;/code&gt; trait, which resolve endpoints faster and with fewer allocations.&lt;/li&gt;
-&lt;li&gt;All service and extension packages updated to require new Core&lt;/li&gt;
+&lt;li&gt;Adds the GetHealth, GetRecommendation, UpdateRecommendation, ListRecommendationEvents and CreateDnsSetupUrl APIs, adds contact attribute schemas to the CreateContactList and UpdateContactList APIs, and adds contact attribute filters to the ListContacts API.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
