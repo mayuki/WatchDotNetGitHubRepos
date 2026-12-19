@@ -1,94 +1,53 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-18T03:12:25Z</updated>
+  <updated>2026-12-19T03:05:03Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
   <entry>
-    <title>aws/aws-sdk-net - Releases - 2026-12-17</title>
-    <id>https://github.com/aws/aws-sdk-net#2026-12-17</id>
+    <title>aws/aws-sdk-net - Releases - 2026-12-18</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-18</id>
     <link href="https://github.com/aws/aws-sdk-net" />
-    <updated>2026-12-18T03:11:58Z</updated>
+    <updated>2026-12-19T03:04:36Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.26.0"&gt;4.1.26.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.27.0"&gt;4.1.27.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h3&gt;4.1.26.0 (2026-12-17 19:12 UTC)&lt;/h3&gt;
+                                &lt;h3&gt;4.1.27.0 (2026-12-18 19:18 UTC)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;CloudFront (4.1.101.0)
+&lt;li&gt;CloudFormation (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;CloudFront now returns StatusReasonCode and StatusReason on the domains of a distribution tenant, which explain why a domain is active or inactive and which certificate, if any, CloudFront uses to serve it over HTTPS.&lt;/li&gt;
+&lt;li&gt;AWS CloudFormation ListStacks now returns AliasName in each StackSummary, so you can identify the alias associated with each stack directly from the list results.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;CloudWatchLogs (4.1.102.0)
+&lt;li&gt;CODA (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds OTLP endpoint support for CloudWatch Logs subscription filters which enables users to deliver Logs and Traces stored in CloudWatch to OTLP compatible endpoints.&lt;/li&gt;
+&lt;li&gt;This release removes the optional Message and StatusReason members from AWS IAM CODA delegation operations and responses. It also removes ExpiresAt from capability grant responses. Use the delegation's ExpiresAt instead.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;CodeDeploy (4.1.101.0)
+&lt;li&gt;Polly (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds support for queuing CodeDeploy deployments when a deployment group already has a deployment in progress.&lt;/li&gt;
+&lt;li&gt;Added support for the new voices - Gergely (hu-HU), Kieran (en-GB), Lubomir (sk-SK), Maitane (eu-ES), Nick (en-GB), Sadie (en-GB), Spencer (en-GB) and Tereixa (gl-ES). They are available as a Generative voices only.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;ConnectCases (4.1.101.0)
+&lt;li&gt;S3 (4.1.100.2)
 &lt;ul&gt;
-&lt;li&gt;This release lets you use names in place of IDs for fields, templates, layouts, and case rules, and reference IDs in place of case IDs. CreateCase and UpdateCase now accept top-level title, status, and customerId, GetCase can return all fields, and SLAs can have up to 50 target values.&lt;/li&gt;
+&lt;li&gt;Fixed a bug where GetPreSignedURL could generate a presigned URL with a zero or negative expiry when Expires is not at least one second in the future. An ArgumentException is now thrown instead.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Continuum (4.1.101.0)
+&lt;li&gt;SageMaker (4.1.102.0)
 &lt;ul&gt;
-&lt;li&gt;Minor model reformatting, no functional change&lt;/li&gt;
+&lt;li&gt;Adds ClusterConfig to ComputeSpec in CreateAIRecommendationJob, so recommendations can be benchmarked on an existing SageMaker HyperPod cluster.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;DevOpsAgent (4.1.101.0)
+&lt;li&gt;Core 4.1.100.2
 &lt;ul&gt;
-&lt;li&gt;AWS DevOps Agent is now AWS Ops Agent. This release updates the service name in the SDK and API documentation. Service identifiers, endpoints, and SDK client names are unchanged.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;DSQL (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;Added support for Amazon Aurora DSQL multi-Region clusters across three Regions, with no witness Region. Adds the multiRegionEnabled parameter to multiRegionProperties in CreateCluster and UpdateCluster.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;GameLift (4.1.100.1)
-&lt;ul&gt;
-&lt;li&gt;Amazon GameLift Servers now adds support for server SDK 5 and managed container fleets in the Amazon Web Services China Regions.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;IAMToolbox (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;AWS IAM adds the TestRequestAuthorizationPolicies operation to test the effect of IAM policy updates in Access Troubleshooter.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;IdentityManagement (4.1.100.1)
-&lt;ul&gt;
-&lt;li&gt;Documentation update - AcquireRole returns an existing role created from the same template, or creates one if none exists.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Invoicing (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;Add Jaggaer as an AWS-supported 3rd party procurement portal.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;S3 (4.1.100.1)
-&lt;ul&gt;
-&lt;li&gt;Fix &lt;code&gt;Amazon.S3.IO&lt;/code&gt; operations that could delete or relocate data when the destination is the source. &lt;code&gt;S3DirectoryInfo.MoveTo&lt;/code&gt; now throws &lt;code&gt;ArgumentException&lt;/code&gt; when the destination is the source directory or inside it. &lt;code&gt;S3FileInfo.Replace&lt;/code&gt; now throws &lt;code&gt;ArgumentException&lt;/code&gt; when the destination or backup file is the source file, including when the key is written with &lt;code&gt;/&lt;/code&gt; instead of &lt;code&gt;\&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SSOAdmin (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;AWS IAM Identity Center now returns DelegatedAdministrator information in the DescribeInstance response, providing the account ID of the delegated administrator registered for an organization instance.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Core 4.1.100.1
-&lt;ul&gt;
-&lt;li&gt;Fixed adaptive retry mode stalling requests after the system clock is set back. The client-side rate limiter now measures elapsed time with a monotonic clock (Stopwatch) instead of DateTime.UtcNow.&lt;/li&gt;
-&lt;li&gt;Improved the performance of building the request URL for REST requests: AWSSDKUtils.ResolveResourcePathV2 resolves and encodes the resource path in one pass instead of building intermediate segment lists and strings.&lt;/li&gt;
-&lt;li&gt;Reduced allocations and CPU time in SigV4 signing by hashing the canonical request and the string to sign without building strings for them when request metrics are disabled, and fixed the signing-key cache so that secret key, region and service combinations that are equal when joined with '/' no longer share a cached signing key.&lt;/li&gt;
-&lt;li&gt;Reduced CPU time and allocations for failed requests when tracing is not configured, by not building exception details (including the stack trace string) for the no-op trace span.&lt;/li&gt;
-&lt;li&gt;Reduced CPU time and allocations in SigV4 signing by building the canonical resource path in one pass in AWSSDKUtils.CanonicalizeResourcePathV2.&lt;/li&gt;
-&lt;li&gt;Reduced CPU time in SigV4 signing by using a vectorized search in AWSSDKUtils.CompressSpaces to check header values that need no changes.&lt;/li&gt;
+&lt;li&gt;Assume role profiles (&lt;code&gt;source_profile&lt;/code&gt; or &lt;code&gt;credential_source&lt;/code&gt;) that set &lt;code&gt;region&lt;/code&gt; now make the STS &lt;code&gt;AssumeRole&lt;/code&gt; call in that region. Previously the call was made in the region from &lt;code&gt;AWS_REGION&lt;/code&gt; or the default profile (us-east-1 if none was set), which could result in an unintended cross-region call.&lt;/li&gt;
+&lt;li&gt;Fix SigV4a signing (for example S3 Multi-Region Access Point requests) failing with &lt;code&gt;CryptographicException&lt;/code&gt; "Q.X and Q.Y are required fields" when the netstandard2.0 build of AWSSDK.Core runs on .NET Framework, such as AWS.Tools in Windows PowerShell 5.1.&lt;/li&gt;
+&lt;li&gt;Fixed GenericContainerCredentials retrying errors that occur while reading the container authorization token. A missing AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE or a token containing a newline sequence now fails immediately instead of being retried.&lt;/li&gt;
+&lt;li&gt;Fixed the profile-level &lt;code&gt;endpoint_url&lt;/code&gt; being ignored when the profile also sets &lt;code&gt;services&lt;/code&gt;. Services not listed in the &lt;code&gt;services&lt;/code&gt; section (including STS and SSO, when the profile uses them to resolve credentials) now use the profile's &lt;code&gt;endpoint_url&lt;/code&gt;, the same as profiles without a &lt;code&gt;services&lt;/code&gt; section.&lt;/li&gt;
+&lt;li&gt;All service and extension packages updated to require new Core&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
@@ -99,415 +58,156 @@
             </content>
   </entry>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-17</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-17</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-18</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-18</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-18T03:11:58Z</updated>
+    <updated>2026-12-19T03:04:37Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects.Agents_3.1.0"&gt;Azure.AI.Projects.Agents_3.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.1.0"&gt;Azure.AI.Projects_3.1.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;h2&gt;3.1.0 (2026-12-17)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Promoted core Realtime/cascaded Voice Agent definitions, persisted conversations/responses/items, heard/generated audio and recordings, audio/voice/avatar/soundscape configuration, tools, delegate subagents, and non-SIP telephony to GA in the service contract. These shared types and core client operations no longer require a blanket &lt;code&gt;AAIP001&lt;/code&gt; opt-in.&lt;/li&gt;
-&lt;li&gt;Added experimental Live voice agent definitions, native client/server event models, and &lt;code&gt;BetaVoiceAgentsLiveConversations&lt;/code&gt; for stored Live history and recordings.&lt;/li&gt;
-&lt;li&gt;Added typed &lt;code&gt;VoiceAgentLiveSessionResource&lt;/code&gt; snapshots, &lt;code&gt;VoiceAgentLiveDelegation&lt;/code&gt; configuration, and &lt;code&gt;VoiceAgentLiveDelegationItem&lt;/code&gt; metadata, including &lt;code&gt;foundry_managed_agent&lt;/code&gt; ownership with the pinned agent name and resolved version.&lt;/li&gt;
-&lt;li&gt;Added typed Realtime/Live definition dispatch and stored Live history pagination.&lt;/li&gt;
-&lt;li&gt;Added experimental Live Decision, delegation configuration, and transport event models aligned with OpenAI TypeSpec 1.34.1.&lt;/li&gt;
-&lt;li&gt;Live models, enums, value types, and model-factory methods require the &lt;code&gt;AAIP001&lt;/code&gt; experimental opt-in.&lt;/li&gt;
-&lt;li&gt;Added experimental inline voice subagents with handoff conditions, policies, and per-subagent voice configuration.&lt;/li&gt;
-&lt;li&gt;Added language-detection, digit-recognition, transfer, SMS, and DTMF system-tool configuration, including execution timeouts.&lt;/li&gt;
-&lt;li&gt;Added experimental SIP telephony binding models and allowed-caller configuration.&lt;/li&gt;
-&lt;li&gt;Added experimental telephony campaign configuration, schedules, operation-bound completion reads, pagination, and validation-error APIs.&lt;/li&gt;
-&lt;li&gt;Added the public &lt;code&gt;FoundryOpenAIError&lt;/code&gt; data model for typed campaign failure details while keeping exception-formatting helpers internal.&lt;/li&gt;
-&lt;li&gt;Restored skill and trace optimization models, including skill references, validation and execution results, trace windows, Application Insights connections, and skill candidate outputs.&lt;/li&gt;
-&lt;li&gt;Restored the experimental legacy Skills API, including skill-version operations on the &lt;code&gt;/skills&lt;/code&gt; routes with the preview &lt;code&gt;api-version&lt;/code&gt; query, plus MCP toolbox request-header bindings.&lt;/li&gt;
-&lt;li&gt;Exposed public discriminator properties and their extensible enum types (such as &lt;code&gt;ProjectsAgentKind&lt;/code&gt;, &lt;code&gt;TelemetryEndpointKind&lt;/code&gt;, &lt;code&gt;TelephonyTransferDestinationKind&lt;/code&gt;, &lt;code&gt;VersionIndicatorType&lt;/code&gt;, and &lt;code&gt;VoiceAgentTurnDetectionType&lt;/code&gt;) on polymorphic output models.&lt;/li&gt;
+&lt;li&gt;Added experimental &lt;code&gt;ProjectsLiveClient&lt;/code&gt;, &lt;code&gt;ProjectsLiveSessionClient&lt;/code&gt;, and &lt;code&gt;ProjectsLiveSessionClientOptions&lt;/code&gt; for native GPT Live Voice Agent sessions, including generated event streaming, raw audio, text guidance, Responses tool results, and confirmed native graceful shutdown.&lt;/li&gt;
+&lt;li&gt;Native Live connections require TLS-protected WebSocket endpoints and use the authentication token provider's options factory.&lt;/li&gt;
+&lt;li&gt;Added opt-in Voice Agent realtime tracing for connections, sessions, responses, tool milestones, audio usage, cancellation, and errors using the existing Foundry GenAI tracing settings. Added correlated, payload-free realtime diagnostic logs.&lt;/li&gt;
+&lt;li&gt;Included first-text/audio latency, reported audio formats and sample rates, session audio totals, consistent session lifecycle events, and bounded opt-in transcript/tool message content in Voice Agent telemetry.&lt;/li&gt;
+&lt;li&gt;Added rubric-based evaluator definitions and quality warnings for rubric generation.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;EvaluationDataGenerationJobOutputConfiguration&lt;/code&gt; and &lt;code&gt;EvaluationRuleActionType&lt;/code&gt; models from the current service contract.&lt;/li&gt;
+&lt;li&gt;Added detailed Agent Insights models for priorities, highlighted and linked traces, estimated cost and token usage, suspensions, proposed fixes, and recommended actions.&lt;/li&gt;
+&lt;li&gt;Restored evaluator diagnostics and health models, recurring evaluation schedules, trace and conversation evaluation data sources, and user-conversation simulation models.&lt;/li&gt;
+&lt;li&gt;Added rubric scoring configuration and safety-generation inputs, including allowed-behavior dimensions and generated weights.&lt;/li&gt;
+&lt;li&gt;Added stored-completions evaluation sources with the &lt;code&gt;ProjectsMetadata&lt;/code&gt; model.&lt;/li&gt;
+&lt;li&gt;Exposed public discriminator properties and their extensible enum types (&lt;code&gt;CredentialType&lt;/code&gt;, &lt;code&gt;DataGenerationJobKind&lt;/code&gt;, &lt;code&gt;DataGenerationJobOutputType&lt;/code&gt;, &lt;code&gt;DataGenerationJobScenario&lt;/code&gt;, &lt;code&gt;DataGenerationJobSourceType&lt;/code&gt;, &lt;code&gt;DatasetType&lt;/code&gt;, &lt;code&gt;EvaluatorGenerationJobSourceType&lt;/code&gt;, and &lt;code&gt;IndexType&lt;/code&gt;) on polymorphic output models.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Breaking Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;Renamed the following &lt;code&gt;DateTimeOffset&lt;/code&gt; properties from the &lt;code&gt;On&lt;/code&gt; suffix to the &lt;code&gt;At&lt;/code&gt; suffix, along with their corresponding &lt;code&gt;ProjectsAgentsModelFactory&lt;/code&gt; parameters where present (for example, &lt;code&gt;createdOn&lt;/code&gt; is now &lt;code&gt;createdAt&lt;/code&gt;):&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;Type&lt;/th&gt;
-&lt;th&gt;Previous&lt;/th&gt;
-&lt;th&gt;Replacement&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;AgentsSkill&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;SkillVersion&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallJob&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallJob&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;NextAttemptOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;NextAttemptAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallJob&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;UpdatedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;UpdatedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallJobCancellation&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;RequestedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;RequestedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallJobSchedule&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ExpiresOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ExpiresAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallLifecycleEvent&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ObservedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ObservedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallLifecycleEvent&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;OccurredOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;OccurredAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallRecord&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AgentSessionReadyOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AgentSessionReadyAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallRecord&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnsweredOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnsweredAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallRecord&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;EndedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;EndedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallRecord&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;MediaConnectedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;MediaConnectedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallRecord&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;StartedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;StartedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallSummary&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AgentSessionReadyOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AgentSessionReadyAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallSummary&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnsweredOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnsweredAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallSummary&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;EndedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;EndedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallSummary&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;MediaConnectedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;MediaConnectedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallSummary&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;StartedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;StartedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AdmittedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AdmittedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AgentSessionReadyOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AgentSessionReadyAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnswerRequestedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnswerRequestedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnsweredOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;AnsweredAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;EndedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;EndedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;FirstAgentAudioOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;FirstAgentAudioAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;FirstCallerAudioOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;FirstCallerAudioAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;MediaConnectedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;MediaConnectedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ReceivedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ReceivedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;TelephonyCallTiming&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ValidatedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;ValidatedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;VoiceConversation&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CompletedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CompletedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;VoiceConversation&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;VoiceResult&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CompletedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CompletedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;code&gt;VoiceResult&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedOn&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;CreatedAt&lt;/code&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Removed the &lt;code&gt;Obsolete&lt;/code&gt; attribute from experimental &lt;code&gt;BrowserAutomationPreviewToolboxTool&lt;/code&gt;. The legacy tool remains deprecated; use &lt;code&gt;BrowserAutomationToolboxTool&lt;/code&gt; instead.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Removed the &lt;code&gt;Obsolete&lt;/code&gt; attribute from experimental &lt;code&gt;WorkflowAgentDefinition&lt;/code&gt;, but it still remains deprecated.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Marked &lt;code&gt;MCPToolboxTool.ConnectorId&lt;/code&gt; and &lt;code&gt;VoiceAgentMcpTool.ToolConfigs&lt;/code&gt; as obsolete, matching their existing service deprecations.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;The preview &lt;code&gt;ProjectsAgentsModelFactory.VoiceAgentDefinition&lt;/code&gt; overload containing &lt;code&gt;postCall&lt;/code&gt; now requires all arguments to avoid ambiguous calls to the optional GA overload. For named-argument usage, create the GA definition and then set its preview &lt;code&gt;PostCall&lt;/code&gt; property. The full positional preview signature is retained.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;code&gt;AgentOptimizationJob.Status&lt;/code&gt; now uses the shared &lt;code&gt;AgentsJobStatus&lt;/code&gt;. The &lt;code&gt;AgentOptimizationJobStatus&lt;/code&gt; type and its named &lt;code&gt;Skipped&lt;/code&gt; value were removed; existing list filters continue to accept &lt;code&gt;AgentsJobStatus&lt;/code&gt;.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Realtime voice definitions now emit the required &lt;code&gt;sub_protocol&lt;/code&gt; discriminator with the value &lt;code&gt;realtime&lt;/code&gt;.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;code&gt;VoiceAgentSubagentConfiguration&lt;/code&gt; is now an abstract base class. Use &lt;code&gt;VoiceAgentDelegateSubagentConfiguration&lt;/code&gt; for referenced agents or &lt;code&gt;VoiceAgentInlineSubagentConfiguration&lt;/code&gt; for inline handoff graphs.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Telephony binding creation now accepts &lt;code&gt;TelephonyBinding&lt;/code&gt; provider-specific models instead of the removed create-content models. Binding status fields and the binding-list status filter were removed.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Telephony transfer and outbound addresses now use the &lt;code&gt;TelephonyAddress&lt;/code&gt; hierarchy with the &lt;code&gt;type&lt;/code&gt; discriminator. Use &lt;code&gt;PhoneNumber&lt;/code&gt;, &lt;code&gt;TeamsAddress&lt;/code&gt;, or &lt;code&gt;SipAddress&lt;/code&gt; instead of the removed destination models.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Outbound call-job creation now accepts &lt;code&gt;TelephonyCallJobCreate&lt;/code&gt;, including a typed source address, and uses the &lt;code&gt;telephony_call_jobs&lt;/code&gt; route.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;code&gt;VoiceRecordingChannelLayout.Left&lt;/code&gt; and &lt;code&gt;Right&lt;/code&gt; now use the extensible &lt;code&gt;VoiceAudioRole&lt;/code&gt; type instead of &lt;code&gt;string&lt;/code&gt;. Their wire values remain &lt;code&gt;user&lt;/code&gt; and &lt;code&gt;agent&lt;/code&gt;.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;code&gt;BetaVoiceAgentsTelephony&lt;/code&gt; and its accessor method &lt;code&gt;AgentAdministrationClient.GetBetaVoiceAgentTelephony&lt;/code&gt; were renamed to &lt;code&gt;VoiceAgentsTelephony&lt;/code&gt; and &lt;code&gt;AgentAdministrationClient.GetVoiceAgentTelephony&lt;/code&gt;.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;code&gt;BetaVoiceAgentsConversations&lt;/code&gt; and its accessor method &lt;code&gt;AgentAdministrationClient.GetBetaVoiceAgentEndpointConversations&lt;/code&gt; were renamed to &lt;code&gt;VoiceAgentsConversations&lt;/code&gt; and &lt;code&gt;AgentAdministrationClient.GetVoiceAgentEndpointConversations&lt;/code&gt;.&lt;/p&gt;
-&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;StartTime&lt;/code&gt; and &lt;code&gt;EndTime&lt;/code&gt; to &lt;code&gt;StartsAt&lt;/code&gt; and &lt;code&gt;EndsAt&lt;/code&gt; on &lt;code&gt;CronTrigger&lt;/code&gt; and &lt;code&gt;RecurrenceTrigger&lt;/code&gt;. On the corresponding &lt;code&gt;AzureAIProjectsModelFactory&lt;/code&gt; methods, use the named arguments &lt;code&gt;startsAt&lt;/code&gt; and &lt;code&gt;endsAt&lt;/code&gt; instead of &lt;code&gt;startTime&lt;/code&gt; and &lt;code&gt;endTime&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;ScheduleRun.TriggerTime&lt;/code&gt; to &lt;code&gt;TriggerAt&lt;/code&gt;. On &lt;code&gt;AzureAIProjectsModelFactory.ScheduleRun&lt;/code&gt;, use the named argument &lt;code&gt;triggerAt&lt;/code&gt; instead of &lt;code&gt;triggerTime&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;AttackStrategy.Url&lt;/code&gt; to &lt;code&gt;AttackStrategy.Uri&lt;/code&gt;. The serialized value remains &lt;code&gt;"url"&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed the &lt;code&gt;AgentTaxonomyInput(EvaluationTarget, IEnumerable&amp;lt;RiskCategory&amp;gt;)&lt;/code&gt; constructor. Use the parameterless constructor, set &lt;code&gt;Target&lt;/code&gt;, and add items to &lt;code&gt;RiskCategories&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed the &lt;code&gt;EvaluationTaxonomy(EvaluationTaxonomyInput)&lt;/code&gt; constructor. Use the parameterless constructor and set &lt;code&gt;TaxonomyInput&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed the four-parameter &lt;code&gt;AzureAIProjectsModelFactory.CodeBasedEvaluatorDefinition&lt;/code&gt; and three-parameter &lt;code&gt;AzureAIProjectsModelFactory.MemoryStoreDefaultOptions&lt;/code&gt; overloads. Use the remaining overloads, which accept the same arguments plus optional parameters. Recompile callers built against the removed overloads.&lt;/li&gt;
+&lt;li&gt;Realtime connection options no longer allow overriding the client-managed &lt;code&gt;Authorization&lt;/code&gt; header; these overrides throw &lt;code&gt;ArgumentException&lt;/code&gt;. Conditional Voice Agents preview opt-ins may be supplied explicitly through the &lt;code&gt;Foundry-Features&lt;/code&gt; header or &lt;code&gt;foundry_features&lt;/code&gt; query.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;EndpointEvaluatorSchemaVersion&lt;/code&gt;, &lt;code&gt;TracesPreviewEvalRunDataSource&lt;/code&gt;, and &lt;code&gt;UserConversationSimulationPreviewEvalRunDataSource&lt;/code&gt; now require the &lt;code&gt;AAIP001&lt;/code&gt; experimental opt-in.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;AgentInsightMonitors.GetInsights&lt;/code&gt; and &lt;code&gt;GetInsightsAsync&lt;/code&gt; now serialize category, severity, and status collections to the plural &lt;code&gt;categories&lt;/code&gt;, &lt;code&gt;severities&lt;/code&gt;, and &lt;code&gt;statuses&lt;/code&gt; query parameters.&lt;/li&gt;
+&lt;li&gt;Agent Insights monitor creation now accepts the agent name, model deployment, and optional settings directly instead of &lt;code&gt;AgentInsightMonitorCreate&lt;/code&gt;. Run creation now accepts evaluator and input arguments instead of &lt;code&gt;AgentInsightRunCreate&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Agent Insights monitors again expose typed &lt;code&gt;Priorities&lt;/code&gt; and &lt;code&gt;AgentSummary&lt;/code&gt; instead of &lt;code&gt;Overview&lt;/code&gt;; the overview request models were removed.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Bugs Fixed&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Removed blanket Voice Agents preview headers from GA generation, conversation/audio reads, and non-SIP telephony. Conditional operations now preserve explicit caller opt-ins; native GPT Live history and telephony campaigns retain their required preview header.&lt;/li&gt;
-&lt;li&gt;Applied consistent Voice Agents header handling to authenticated and settings-based client pipelines without overwriting caller-supplied feature headers.&lt;/li&gt;
-&lt;li&gt;Fixed required-versus-conditional preview metadata handling so GA base types can serialize preview variants without exposing a blanket experimental API. Native GPT Live, inline/handoff, SIP, campaigns, and post-call delivery remain preview; experimental OpenAI dependencies retain member-level &lt;code&gt;AAIP002&lt;/code&gt; attribution.&lt;/li&gt;
-&lt;li&gt;Fixed Live Decision input and stored-message payloads to expose public patch access and preserve message fields during wire serialization.&lt;/li&gt;
-&lt;li&gt;Fixed typed persisted Realtime response status and output-modality serialization to use the external OpenAI enum values rather than treating them as ModelReaderWriter models.&lt;/li&gt;
-&lt;li&gt;Fixed &lt;code&gt;PhoneNumber&lt;/code&gt;, &lt;code&gt;TeamsAddress&lt;/code&gt;, and &lt;code&gt;SipAddress&lt;/code&gt; serialization so inherited &lt;code&gt;value&lt;/code&gt; properties are written exactly once.&lt;/li&gt;
-&lt;li&gt;Fixed semantic VAD eagerness serialization and deserialization to preserve the external OpenAI string values.&lt;/li&gt;
-&lt;li&gt;Fixed the Realtime model factory to preserve newly added fields, including &lt;code&gt;Soundscape&lt;/code&gt; and &lt;code&gt;PostCall&lt;/code&gt;, without changing the order of its existing parameters.&lt;/li&gt;
-&lt;li&gt;Preserved the audio-output model factory's existing parameter order when introducing shared voice configuration.&lt;/li&gt;
-&lt;li&gt;Preserved typed deserialization of existing delegate configurations that omit &lt;code&gt;subagent_type&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Fixed telephony call-history pagination to preserve the original &lt;code&gt;before&lt;/code&gt; boundary, advance &lt;code&gt;after&lt;/code&gt;, and stop when &lt;code&gt;has_more&lt;/code&gt; is false.&lt;/li&gt;
-&lt;li&gt;Fixed Campaign pagination to honor terminal pages and keep forward and backward cursors mutually exclusive.&lt;/li&gt;
-&lt;li&gt;Fixed internal telephony call-job and call-history pagination through handwritten client overrides without changing generated code or the public API.&lt;/li&gt;
+&lt;li&gt;Stopped automatically opting GA Realtime sessions and Voice Agent REST operations into preview. Native GPT Live retains its required opt-in, while conditional Handoff, SIP, and post-call configurations require an explicit caller opt-in.&lt;/li&gt;
+&lt;li&gt;Preserved per-request feature headers on inherited Agents clients and initialized settings-based connection caching consistently.&lt;/li&gt;
+&lt;li&gt;Realtime WebSocket authentication now honors provider-created token options and explicitly rejects unsupported authentication flows.&lt;/li&gt;
+&lt;li&gt;Fixed synchronous Realtime event streaming and connection failures when explicitly setting the &lt;code&gt;realtime&lt;/code&gt; WebSocket subprotocol.&lt;/li&gt;
+&lt;li&gt;Native GPT Live usage events accept whole seconds sent with a decimal point, without rounding fractional values.&lt;/li&gt;
+&lt;li&gt;Preserved the Agent Insights collection-filter overloads during regeneration so calls that omit optional filters remain unambiguous.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Sample Updates&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Updated GA Voice Agent administration to omit preview opt-ins and native GPT Live definition creation to request preview explicitly.&lt;/li&gt;
-&lt;li&gt;Added Voice Agent REST administration, read-only telephony inspection, and campaign inspection samples, including typed address configuration without dispatching calls.&lt;/li&gt;
+&lt;li&gt;Updated existing Voice Agent examples to distinguish GA Realtime usage from explicitly opted-in native GPT Live definition creation.&lt;/li&gt;
+&lt;li&gt;Added native Live samples for connections, session controls, multi-turn text, audio streaming, function calling, and stored-conversation REST APIs, including synchronous/asynchronous typed/protocol overloads, typed delegation ownership and session updates, persistence finalization polling, speech-item validation, and coordinated audio cleanup and graceful shutdown.&lt;/li&gt;
+&lt;li&gt;Consolidated the Realtime WebSocket transport and saved-conversation samples into one end-to-end example with bounded requests, completed-response validation, and temporary-agent cleanup.&lt;/li&gt;
+&lt;li&gt;Added two focused Voice Agent samples: downloading audio retained after an interruption and delegating native GPT Live work to a Foundry-managed agent.&lt;/li&gt;
+&lt;li&gt;Added the &lt;code&gt;Sample23_RubricEvaluators&lt;/code&gt; sample, covering Likert, Boolean, and safety rubric evaluators, and updated &lt;code&gt;Sample22_EvaluatorGenerationJob&lt;/code&gt; with quality scoring and safety evaluator generation.&lt;/li&gt;
+&lt;li&gt;Added samples for recorded-audio evaluation and voice-agent simulation using built-in audio evaluators.&lt;/li&gt;
+&lt;li&gt;Added Realtime function-calling and recorded-speech audio samples.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Other Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Removed the Voice Agent pagination-validation and method-body rewrite customizations. Shared handwritten runtime paging helpers remain independent of generated constructor, variable, field, or model names.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;CronTrigger&lt;/code&gt;, &lt;code&gt;OneTimeTrigger&lt;/code&gt;, &lt;code&gt;RecurrenceTrigger&lt;/code&gt;, &lt;code&gt;ScheduleTrigger&lt;/code&gt;, &lt;code&gt;ScheduleProvisioningStatus&lt;/code&gt; does not require the &lt;code&gt;AAIP001&lt;/code&gt; warning suppression anymore.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Schedule&lt;/code&gt; and &lt;code&gt;ProvisioningStatus&lt;/code&gt; properties of &lt;code&gt;EvaluationRule&lt;/code&gt; are also going GA and does not require &lt;code&gt;AAIP001&lt;/code&gt; warning suppression.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;AgentInsightMonitors&lt;/code&gt; and the Agent Insights models no longer require the &lt;code&gt;AAIP001&lt;/code&gt; warning suppression, and requests no longer include the &lt;code&gt;AgentInsights=V1Preview&lt;/code&gt; feature header.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Extensions.OpenAI_3.1.0"&gt;Azure.AI.Extensions.OpenAI_3.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.4"&gt;Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.4&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;3.1.0 (2026-12-17)&lt;/h2&gt;
+                                &lt;h2&gt;1.10.4 (2026-12-18)&lt;/h2&gt;
+&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Improved validation of upstream requests.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebPubSub.AspNetCore_1.6.1"&gt;Microsoft.Azure.WebPubSub.AspNetCore_1.6.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.6.1 (2026-12-18)&lt;/h2&gt;
+&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Improved validation of upstream requests.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Messaging.WebPubSub_1.7.1"&gt;Azure.Messaging.WebPubSub_1.7.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.7.1 (2026-12-18)&lt;/h2&gt;
+&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added stricter validation for URL path parameters.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PostgreSql_1.5.0"&gt;Azure.ResourceManager.PostgreSql_1.5.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.5.0 (2026-12-15)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Exposed &lt;code&gt;MemoryOutputItem.Kind&lt;/code&gt; and its discriminator enum type &lt;code&gt;MemoryItemKind&lt;/code&gt; as public.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Marked &lt;code&gt;ToolConfigs&lt;/code&gt; as obsolete on &lt;code&gt;AzureAISearchTool&lt;/code&gt;, &lt;code&gt;AzureFunctionTool&lt;/code&gt;, &lt;code&gt;BingGroundingTool&lt;/code&gt;, &lt;code&gt;CaptureStructuredOutputsTool&lt;/code&gt;, and &lt;code&gt;OpenApiTool&lt;/code&gt;. Also marked &lt;code&gt;Name&lt;/code&gt; and &lt;code&gt;Description&lt;/code&gt; as obsolete on &lt;code&gt;AzureAISearchTool&lt;/code&gt;, &lt;code&gt;BingGroundingTool&lt;/code&gt;, and &lt;code&gt;CaptureStructuredOutputsTool&lt;/code&gt;, matching their existing service deprecations.&lt;/li&gt;
-&lt;li&gt;Removed the unrelated Voice Agents preview flag from default OpenAI-compatible requests.&lt;/li&gt;
+&lt;li&gt;Upgraded API version to &lt;code&gt;2026-10-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added FIPS mode, immutable backups, and storage auto-grow maximum size (&lt;code&gt;AutoGrowMaxSizeInMB&lt;/code&gt;) and increment settings.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Bugs Fixed&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Removed the &lt;code&gt;Obsolete&lt;/code&gt; attribute from experimental &lt;code&gt;BrowserAutomationPreviewTool&lt;/code&gt;. The legacy tool remains deprecated; use &lt;code&gt;BrowserAutomationTool&lt;/code&gt; instead.&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Elastic_1.2.0-beta.1"&gt;Azure.ResourceManager.Elastic_1.2.0-beta.1&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.2.0-beta.1 (2026-12-15)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Upgraded api-version to '2026-03-15-preview'.&lt;/li&gt;
-&lt;li&gt;Added optional &lt;code&gt;isSoftDelete&lt;/code&gt; parameter to &lt;code&gt;ElasticMonitorResource.Delete&lt;/code&gt; and &lt;code&gt;ElasticMonitorResource.DeleteAsync&lt;/code&gt; to support soft-deleting the Azure resource without deleting the Partner Cloud resource.&lt;/li&gt;
+&lt;li&gt;Preserved PostgreSQL version types and JSON string serialization when upgrading the service API.&lt;/li&gt;
+&lt;li&gt;Fixed recursive calls in &lt;code&gt;PostgreSqlFlexibleServerTuningOptionData&lt;/code&gt; and &lt;code&gt;PostgreSqlFlexibleServerDatabaseData&lt;/code&gt; model factory methods.&lt;/li&gt;
+&lt;li&gt;Fixed an &lt;code&gt;ArgumentNullException&lt;/code&gt; when converting null strings to nullable FIPS and immutable backup modes.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;p&gt;Changes from &lt;code&gt;1.5.0-beta.2&lt;/code&gt; preview APIs (no breaking changes from GA &lt;code&gt;1.4.2&lt;/code&gt;):&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Upgraded dependent Azure.Core to 1.65.0.&lt;/li&gt;
+&lt;li&gt;Prefixed &lt;code&gt;MaintenanceEvent&lt;/code&gt; and &lt;code&gt;MajorVersionUpgradePrecheck&lt;/code&gt; resources, collections, data types, and supporting models with &lt;code&gt;PostgreSqlFlexibleServer&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;DBMigrateNetworkStatus&lt;/code&gt; to &lt;code&gt;PostgreSqlFlexibleServerNetworkMigrationStatus&lt;/code&gt; and &lt;code&gt;DBNetworkMigrationState&lt;/code&gt; to &lt;code&gt;PostgreSqlFlexibleServerNetworkMigrationState&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;CreateOn&lt;/code&gt; to &lt;code&gt;CreatedOn&lt;/code&gt; on &lt;code&gt;PostgreSqlFlexibleServerMajorVersionUpgradePrecheckProperties&lt;/code&gt; and &lt;code&gt;PostgreSqlFlexibleServerStartMajorVersionUpgradePrecheckResult&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;ErrorInfo&lt;/code&gt; to &lt;code&gt;Errors&lt;/code&gt; on &lt;code&gt;PostgreSqlFlexibleServerMajorVersionUpgradePrecheckResult&lt;/code&gt; and renamed its element type to &lt;code&gt;PostgreSqlFlexibleServerMajorVersionUpgradePrecheckError&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Changed &lt;code&gt;PostgreSqlFlexibleServerMaintenanceEventProperties.EstimatedDowntime&lt;/code&gt; from &lt;code&gt;string&lt;/code&gt; to &lt;code&gt;TimeSpan?&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CostManagement.PriceEstimation_1.0.0-beta.1"&gt;Azure.ResourceManager.CostManagement.PriceEstimation_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.EventGrid_1.2.0-beta.4"&gt;Azure.ResourceManager.EventGrid_1.2.0-beta.4&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.0.0-beta.1 (2026-12-11)&lt;/h2&gt;
+                                &lt;h2&gt;1.2.0-beta.4 (2026-12-16)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Initial preview of the Azure Cost Management Price Estimation management client library, supporting service API version &lt;code&gt;2026-10-01-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Estimate recurring monthly costs and separate upfront charges for proposed resource configurations without deploying or purchasing resources. Results include cost breakdowns, applied defaults, assumptions, and pricing gaps.&lt;/li&gt;
+&lt;li&gt;Upgraded API version to &lt;code&gt;2026-06-15-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added namespace auto-scale support via &lt;code&gt;EventGridNamespaceAutoScaleConfiguration&lt;/code&gt;, &lt;code&gt;EventGridNamespaceAutoScalePatch&lt;/code&gt;, and the &lt;code&gt;AutoScaleConfiguration&lt;/code&gt; property on &lt;code&gt;EventGridNamespaceData&lt;/code&gt; and &lt;code&gt;EventGridNamespacePatch&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added namespace IP address type support via &lt;code&gt;EventGridNamespaceIPAddressType&lt;/code&gt; and the &lt;code&gt;IPAddressType&lt;/code&gt; property on &lt;code&gt;EventGridNamespaceData&lt;/code&gt; and &lt;code&gt;EventGridNamespacePatch&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;TlsVersion.One3&lt;/code&gt; for TLS 1.3 support.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Advisor_1.0.0-beta.7"&gt;Azure.ResourceManager.Advisor_1.0.0-beta.7&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AIGateway_1.0.0-beta.1"&gt;Azure.ResourceManager.AIGateway_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.0.0-beta.7 (2026-12-12)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.1 (2026-12-17)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Upgraded API version to &lt;code&gt;2026-08-01-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added service group recommendation operations (&lt;code&gt;AdvisorServiceGroupRecommendationResource&lt;/code&gt;, &lt;code&gt;AdvisorServiceGroupRecommendationCollection&lt;/code&gt;, &lt;code&gt;RecommendationListMode&lt;/code&gt;, and &lt;code&gt;ArmClient&lt;/code&gt; extension methods &lt;code&gt;GetAdvisorServiceGroupRecommendations&lt;/code&gt;, &lt;code&gt;GetAdvisorServiceGroupRecommendation&lt;/code&gt;, &lt;code&gt;GetAdvisorServiceGroupRecommendationAsync&lt;/code&gt;, and &lt;code&gt;GetAdvisorServiceGroupRecommendationResource&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;Added subscription-scoped recommendation operations (&lt;code&gt;SubscriptionResource.GetAdvisorRecommendations&lt;/code&gt;, &lt;code&gt;GetAdvisorRecommendationsAsync&lt;/code&gt;, &lt;code&gt;UpdateAdvisorRecommendation&lt;/code&gt;, and &lt;code&gt;UpdateAdvisorRecommendationAsync&lt;/code&gt;), including &lt;code&gt;RecommendationListMode&lt;/code&gt; support when listing subscription recommendations.&lt;/li&gt;
-&lt;li&gt;Added an optional &lt;code&gt;filter&lt;/code&gt; parameter to &lt;code&gt;AdvisorMetadataEntityCollection.GetAll&lt;/code&gt; and &lt;code&gt;GetAllAsync&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added new properties on &lt;code&gt;AdvisorRecommendationData&lt;/code&gt; (&lt;code&gt;Criticality&lt;/code&gt;, &lt;code&gt;CriticalityScore&lt;/code&gt;, &lt;code&gt;ScoreChangedOn&lt;/code&gt;, &lt;code&gt;ServiceGroupId&lt;/code&gt;, &lt;code&gt;Savings&lt;/code&gt;, &lt;code&gt;RecommendationStatus&lt;/code&gt;, &lt;code&gt;CompletionType&lt;/code&gt;, &lt;code&gt;RecommendationDismissReason&lt;/code&gt;, &lt;code&gt;PostponementEndsOn&lt;/code&gt;, &lt;code&gt;LastRefreshedOn&lt;/code&gt;, &lt;code&gt;CreatedOn&lt;/code&gt;, &lt;code&gt;TrackedPriority&lt;/code&gt;, and &lt;code&gt;SuppressionId&lt;/code&gt;) and supporting models (&lt;code&gt;ResourceRecommendationSavings&lt;/code&gt;, &lt;code&gt;ResourceRecommendationSavingsDetails&lt;/code&gt;, &lt;code&gt;RecommendationStatus&lt;/code&gt;, and &lt;code&gt;RecommendationDismissReason&lt;/code&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Removed preview triage resources, collections, extension methods, and related models (&lt;code&gt;AdvisorTriageResource&lt;/code&gt;, &lt;code&gt;AdvisorTriageCollection&lt;/code&gt;, &lt;code&gt;AdvisorTriageData&lt;/code&gt;, &lt;code&gt;AdvisorTriageRecommendationResource&lt;/code&gt;, &lt;code&gt;AdvisorTriageRecommendationCollection&lt;/code&gt;, &lt;code&gt;AdvisorTriageRecommendationData&lt;/code&gt;, &lt;code&gt;RecommendationRejectContent&lt;/code&gt;, &lt;code&gt;RecommendationPriorityName&lt;/code&gt;, &lt;code&gt;RecommendationStatusName&lt;/code&gt;, &lt;code&gt;RejectingRecommendationReason&lt;/code&gt;, and &lt;code&gt;AdvisorResiliencyReviewResource.GetAdvisorTriageRecommendation*&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;Removed &lt;code&gt;ResiliencyReviewStatus.Triaged&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Removed &lt;code&gt;AdvisorRecommendationResource.Update&lt;/code&gt; and &lt;code&gt;UpdateAsync&lt;/code&gt; (use &lt;code&gt;SubscriptionResource.UpdateAdvisorRecommendation&lt;/code&gt; / &lt;code&gt;UpdateAdvisorRecommendationAsync&lt;/code&gt; for subscription-scoped recommendations, or &lt;code&gt;AdvisorServiceGroupRecommendationResource.Update&lt;/code&gt; / &lt;code&gt;UpdateAsync&lt;/code&gt; for service group recommendations).&lt;/li&gt;
-&lt;li&gt;Replaced &lt;code&gt;AdvisorRecommendationData.SuppressionIds&lt;/code&gt; (&lt;code&gt;IList&amp;lt;Guid&amp;gt;&lt;/code&gt;) with &lt;code&gt;SuppressionId&lt;/code&gt; (&lt;code&gt;string&lt;/code&gt;), and removed &lt;code&gt;AdvisorRecommendationData.IsTracked&lt;/code&gt; and &lt;code&gt;TrackedProperties&lt;/code&gt; (along with &lt;code&gt;TrackedRecommendationProperties&lt;/code&gt;, &lt;code&gt;RecommendationState&lt;/code&gt;, and &lt;code&gt;RecommendationStateChangeReason&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;Replaced &lt;code&gt;AdvisorRecommendationPatch.AdvisorRecommendationPatchTrackedProperties&lt;/code&gt; (dropping the settable tracked &lt;code&gt;Priority&lt;/code&gt; property) with flattened &lt;code&gt;RecommendationStatus&lt;/code&gt;, &lt;code&gt;RecommendationDismissReason&lt;/code&gt;, and &lt;code&gt;PostponementEndsOn&lt;/code&gt; properties.&lt;/li&gt;
-&lt;li&gt;Updated &lt;code&gt;AdvisorMetadataEntityCollection.GetAll&lt;/code&gt; and &lt;code&gt;GetAllAsync&lt;/code&gt; signatures by inserting an optional &lt;code&gt;string filter = null&lt;/code&gt; parameter before &lt;code&gt;CancellationToken&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Updated &lt;code&gt;ArmAdvisorModelFactory&lt;/code&gt; methods to reflect the added, removed, and updated models.&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.22.0-beta.1"&gt;Azure.ResourceManager.NetApp_1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.22.0-beta.1 (2026-12-24)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Upgraded the default service API version from &lt;code&gt;2026-10-01&lt;/code&gt; to &lt;code&gt;2026-10-15-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;NetAppElastic*&lt;/code&gt; and &lt;code&gt;NetAppActiveDirectoryConfig*&lt;/code&gt; resources and collections now call the service with &lt;code&gt;2026-10-15-preview&lt;/code&gt;; in &lt;code&gt;1.21.0-beta.1&lt;/code&gt; and &lt;code&gt;1.21.0&lt;/code&gt; they threw &lt;code&gt;NotSupportedException&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;NetAppExternalClusterResource&lt;/code&gt;, &lt;code&gt;NetAppExternalSvmResource&lt;/code&gt;, &lt;code&gt;NetAppClusterPeerResource&lt;/code&gt;, &lt;code&gt;NetAppSvmPeerResource&lt;/code&gt;, &lt;code&gt;NetAppExternalCacheResource&lt;/code&gt;, and &lt;code&gt;NetAppExternalCacheConnectionResource&lt;/code&gt;, along with their collections and supporting models (including &lt;code&gt;NetAppExternalCacheConnectionSetupInformation&lt;/code&gt;, &lt;code&gt;NetAppExternalClusterPatchProperties&lt;/code&gt;, &lt;code&gt;NetAppKeyVaultClusterPeerPassphraseProperties&lt;/code&gt;, and &lt;code&gt;NetAppKeyVaultClusterPeerPassphrasePatchProperties&lt;/code&gt;), for external ONTAP clusters, storage virtual machines, peering, and external caching.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;NetAppApplicationType.Custom&lt;/code&gt; and &lt;code&gt;WorkloadApplicationType&lt;/code&gt; (&lt;code&gt;NetAppVolumeWorkloadApplicationType&lt;/code&gt;) to &lt;code&gt;NetAppVolumeData&lt;/code&gt; and &lt;code&gt;NetAppVolumeGroupVolume&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;GeoNamespaceOriginVolume&lt;/code&gt; (&lt;code&gt;NetAppOriginVolumeState&lt;/code&gt;) and &lt;code&gt;AsyncDirectoryDelete&lt;/code&gt; (&lt;code&gt;AsyncDirectoryDelete&lt;/code&gt;) to &lt;code&gt;NetAppVolumeData&lt;/code&gt;, &lt;code&gt;NetAppVolumePatch&lt;/code&gt;, and &lt;code&gt;NetAppVolumeGroupVolume&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;UserAssignedIdentity&lt;/code&gt; to &lt;code&gt;CertificateKeyVaultDetails&lt;/code&gt; and &lt;code&gt;CredentialsKeyVaultDetails&lt;/code&gt; for user-assigned managed identity access to Key Vault-backed bucket certificates and credentials.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Renamed preview types shipped in &lt;code&gt;1.21.0-beta.1&lt;/code&gt; to align with Azure SDK naming conventions:
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;ExternalSvmCollection&lt;/code&gt;, &lt;code&gt;ExternalSvmData&lt;/code&gt;, &lt;code&gt;ExternalSvmPatch&lt;/code&gt;, &lt;code&gt;ExternalSvmProperties&lt;/code&gt;, and &lt;code&gt;ExternalSvmResource&lt;/code&gt; → &lt;code&gt;NetAppExternalSvmCollection&lt;/code&gt;, &lt;code&gt;NetAppExternalSvmData&lt;/code&gt;, &lt;code&gt;NetAppExternalSvmPatch&lt;/code&gt;, &lt;code&gt;NetAppExternalSvmProperties&lt;/code&gt;, and &lt;code&gt;NetAppExternalSvmResource&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;SvmPeerCollection&lt;/code&gt;, &lt;code&gt;SvmPeerData&lt;/code&gt;, &lt;code&gt;SvmPeerProperties&lt;/code&gt;, &lt;code&gt;SvmPeerResource&lt;/code&gt;, &lt;code&gt;SvmPeerStatus&lt;/code&gt;, and &lt;code&gt;SvmPeerType&lt;/code&gt; → &lt;code&gt;NetAppSvmPeerCollection&lt;/code&gt;, &lt;code&gt;NetAppSvmPeerData&lt;/code&gt;, &lt;code&gt;NetAppSvmPeerProperties&lt;/code&gt;, &lt;code&gt;NetAppSvmPeerResource&lt;/code&gt;, &lt;code&gt;NetAppSvmPeerStatus&lt;/code&gt;, and &lt;code&gt;NetAppSvmPeerType&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;OriginVolume&lt;/code&gt; → &lt;code&gt;NetAppOriginVolumeState&lt;/code&gt; (updating &lt;code&gt;GeoNamespaceOriginVolume&lt;/code&gt; on &lt;code&gt;NetAppVolumeData&lt;/code&gt;, &lt;code&gt;NetAppVolumePatch&lt;/code&gt;, and &lt;code&gt;NetAppVolumeGroupVolume&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;NetAppExternalCacheConnectionSetupInfo&lt;/code&gt; → &lt;code&gt;NetAppExternalCacheConnectionSetupInformation&lt;/code&gt; (updating &lt;code&gt;SetupInformation&lt;/code&gt; on &lt;code&gt;NetAppExternalCacheConnectionProperties&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;NetAppExternalClusterUpdateProperties&lt;/code&gt; → &lt;code&gt;NetAppExternalClusterPatchProperties&lt;/code&gt; (updating &lt;code&gt;Properties&lt;/code&gt; on &lt;code&gt;NetAppExternalClusterPatch&lt;/code&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Renamed preview resource accessors and extension methods shipped in &lt;code&gt;1.21.0-beta.1&lt;/code&gt; to match the renamed types:
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;GetExternalSvms&lt;/code&gt;, &lt;code&gt;GetExternalSvm&lt;/code&gt;, and &lt;code&gt;GetExternalSvmAsync&lt;/code&gt; on &lt;code&gt;NetAppExternalClusterResource&lt;/code&gt; → &lt;code&gt;GetNetAppExternalSvms&lt;/code&gt;, &lt;code&gt;GetNetAppExternalSvm&lt;/code&gt;, and &lt;code&gt;GetNetAppExternalSvmAsync&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;GetSvmPeers&lt;/code&gt;, &lt;code&gt;GetSvmPeer&lt;/code&gt;, and &lt;code&gt;GetSvmPeerAsync&lt;/code&gt; on &lt;code&gt;NetAppClusterPeerResource&lt;/code&gt; → &lt;code&gt;GetNetAppSvmPeers&lt;/code&gt;, &lt;code&gt;GetNetAppSvmPeer&lt;/code&gt;, and &lt;code&gt;GetNetAppSvmPeerAsync&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;GetExternalSvmResource&lt;/code&gt; and &lt;code&gt;GetSvmPeerResource&lt;/code&gt; on &lt;code&gt;NetAppExtensions&lt;/code&gt; and &lt;code&gt;MockableNetAppArmClient&lt;/code&gt; → &lt;code&gt;GetNetAppExternalSvmResource&lt;/code&gt; and &lt;code&gt;GetNetAppSvmPeerResource&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Updated the corresponding &lt;code&gt;ArmNetAppModelFactory&lt;/code&gt; factory methods to match the renamed types and parameters.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Renamed &lt;code&gt;UserAssignedIdentityResourceId&lt;/code&gt; to &lt;code&gt;UserAssignedIdentity&lt;/code&gt; on &lt;code&gt;NetAppKeyVaultClusterPeerPassphraseProperties&lt;/code&gt; and &lt;code&gt;NetAppKeyVaultClusterPeerPassphrasePatchProperties&lt;/code&gt; (and their &lt;code&gt;ArmNetAppModelFactory&lt;/code&gt; factory methods).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed &lt;code&gt;LargeVolumeType.ExtraLargeVolume7Dot2PiB&lt;/code&gt; to serialize and deserialize with the service wire value &lt;code&gt;"PremExtraLargeVolume7Dot2PiB"&lt;/code&gt; instead of &lt;code&gt;"ExtraLargeVolume7Dot2PiB"&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Fixed request serialization and response deserialization for &lt;code&gt;LdapServerType&lt;/code&gt; and &lt;code&gt;BreakthroughMode&lt;/code&gt; on volume and volume-group models.&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/System.ClientModel_1.18.0"&gt;System.ClientModel_1.18.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.18.0 (2026-12-16)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;The configuration and dependency injection APIs are now generally available and no longer require suppressing the &lt;code&gt;SCME0002&lt;/code&gt; experimental diagnostic. This includes &lt;code&gt;ClientSettings&lt;/code&gt;, &lt;code&gt;CredentialSettings&lt;/code&gt;, &lt;code&gt;IClientBuilder&lt;/code&gt;, &lt;code&gt;ConfigurationExtensions.GetClientSettings&amp;lt;T&amp;gt;(IConfiguration, string)&lt;/code&gt;, &lt;code&gt;ConfigurationExtensions.AddClient&lt;/code&gt;, &lt;code&gt;ConfigurationExtensions.AddKeyedClient&lt;/code&gt;, &lt;code&gt;AuthenticationPolicy.Create&lt;/code&gt;, and the &lt;code&gt;ClientPipelineOptions(IConfigurationSection)&lt;/code&gt; constructor. &lt;code&gt;CredentialResolver&lt;/code&gt;, &lt;code&gt;AddCredentialResolver&amp;lt;T&amp;gt;&lt;/code&gt;, &lt;code&gt;GetCredentialSettings&lt;/code&gt;, the &lt;code&gt;GetClientSettings&amp;lt;T&amp;gt;&lt;/code&gt; overloads that accept a resolver chain, and &lt;code&gt;IClientBuilder.ConfigureCredential&lt;/code&gt; remain experimental (&lt;code&gt;SCME0002&lt;/code&gt;), as do &lt;code&gt;ClientSettings.PostConfigure&lt;/code&gt;, &lt;code&gt;ClientSettings.CredentialProvider&lt;/code&gt;, &lt;code&gt;CredentialSettings.TokenProvider&lt;/code&gt;, and &lt;code&gt;CredentialSettings.AdditionalProperties&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added model proxy support to &lt;code&gt;ModelReaderWriter&lt;/code&gt;: derive from &lt;code&gt;PersistableModelProxy&amp;lt;T&amp;gt;&lt;/code&gt; and implement its JSON &lt;code&gt;Write&lt;/code&gt; and &lt;code&gt;Create&lt;/code&gt; methods to read and write &lt;code&gt;T&lt;/code&gt; and the types derived from it in place of the models' own serialization, and add proxies with &lt;code&gt;ModelReaderWriterOptions.AddProxy&lt;/code&gt; before using the options. A proxy handles every such model by default; override its &lt;code&gt;CanHandle&lt;/code&gt; methods to select models and payloads. &lt;code&gt;ResolveProxy&lt;/code&gt; and &lt;code&gt;ProxiedModel&lt;/code&gt; let serializers apply proxies to nested models. &lt;code&gt;ClientPipelineOptions.AddProxy&lt;/code&gt; adds proxies for clients constructed with the options until the options are frozen, and clients apply them with &lt;code&gt;ClientPipelineOptions.TryCreateModelReaderWriterOptions&lt;/code&gt;. These APIs are marked experimental (&lt;code&gt;SCME0007&lt;/code&gt;) and are subject to change or removal in future updates.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Removed the experimental &lt;code&gt;IClientBuilder.PostConfigure&lt;/code&gt; method (&lt;code&gt;SCME0002&lt;/code&gt;). Use the &lt;code&gt;configureSettings&lt;/code&gt; callback on &lt;code&gt;AddClient&lt;/code&gt; or &lt;code&gt;AddKeyedClient&lt;/code&gt; to modify settings, or &lt;code&gt;IClientBuilder.ConfigureCredential&lt;/code&gt; to override credential configuration.&lt;/li&gt;
-&lt;li&gt;Moving &lt;code&gt;SCME0002&lt;/code&gt; annotations from configuration types to individual members can require extending narrowly scoped suppressions. For example, calls to inherited &lt;code&gt;ClientSettings.CredentialProvider&lt;/code&gt; and &lt;code&gt;ClientSettings.PostConfigure&lt;/code&gt; now produce the diagnostic even when the derived type's declaration suppresses it. These members remain experimental; their signatures and runtime behavior are unchanged.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed &lt;code&gt;PipelineRequestHeaders.Add&lt;/code&gt; and &lt;code&gt;PipelineRequestHeaders.Set&lt;/code&gt; to reject header values containing carriage return (&lt;code&gt;\r&lt;/code&gt;), line feed (&lt;code&gt;\n&lt;/code&gt;), or NUL (&lt;code&gt;\0&lt;/code&gt;) characters to prevent header injection. These methods now throw &lt;code&gt;ArgumentException&lt;/code&gt; for such values.&lt;/li&gt;
+&lt;li&gt;Initial beta release of the Azure AI Gateway management client library (&lt;code&gt;Azure.ResourceManager.AIGateway&lt;/code&gt;) targeting API version &lt;code&gt;2026-09-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added resource management operations through &lt;code&gt;AIGatewayExtensions&lt;/code&gt;, &lt;code&gt;ApiManagementAIGatewayCollection&lt;/code&gt;, and &lt;code&gt;ApiManagementAIGatewayResource&lt;/code&gt; for creating, retrieving, updating, deleting, checking existence, and listing AI Gateway resources by resource group and subscription.&lt;/li&gt;
+&lt;li&gt;Added models &lt;code&gt;ApiManagementAIGatewayData&lt;/code&gt;, &lt;code&gt;ApiManagementAIGatewayProperties&lt;/code&gt;, &lt;code&gt;ApiManagementAIGatewayProvisioningState&lt;/code&gt;, &lt;code&gt;ApiManagementAIGatewaySku&lt;/code&gt;, &lt;code&gt;ApiManagementAIGatewaySkuTier&lt;/code&gt;, &lt;code&gt;ApiManagementAIGatewayPatch&lt;/code&gt;, &lt;code&gt;ApiManagementAIGatewaySkuPatch&lt;/code&gt;, and &lt;code&gt;ArmAIGatewayModelFactory&lt;/code&gt; for mocking.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
@@ -516,185 +216,35 @@
             </content>
   </entry>
   <entry>
-    <title>googleapis/google-cloud-dotnet - Releases - 2026-12-17</title>
-    <id>https://github.com/googleapis/google-cloud-dotnet#2026-12-17</id>
-    <link href="https://github.com/googleapis/google-cloud-dotnet" />
-    <updated>2026-12-18T03:12:13Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.AuditManager.V1-1.6.0"&gt;Google.Cloud.AuditManager.V1 version 1.6.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add DownloadCertifications RPC to download compliance certification packages&lt;/li&gt;
-&lt;li&gt;Add DownloadCertificationsRequest and DownloadCertificationsResponse messages&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Shopping.Merchant.Accounts.V1-1.6.0"&gt;Google.Shopping.Merchant.Accounts.V1 version 1.6.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add LoyaltyProgramService and LoyaltyProgram resource to Merchant API Accounts v1&lt;/li&gt;
-&lt;li&gt;Add home_page_uri field to Account&lt;/li&gt;
-&lt;li&gt;Add WAITING state to Handshake.ApprovalState&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Document UnclaimHomepage inheritance and exemption rules in HomepageService&lt;/li&gt;
-&lt;li&gt;Clarify RegisterGcp prerequisites and UnregisterGcp permissions in DeveloperRegistrationService&lt;/li&gt;
-&lt;li&gt;Document EnableProgram eligibility errors and add loyalty, ucp-integration, and youtube-affiliate links in ProgramsService&lt;/li&gt;
-&lt;li&gt;Document rate_groups requirement on InsertShippingSettings in ShippingSettingsService&lt;/li&gt;
-&lt;li&gt;Update AccountService account_aggregation description and service overview documentation&lt;/li&gt;
-&lt;li&gt;Add developer guide links and documentation clarifications across Accounts v1 services and resources&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.GeminiDataAnalytics.V1Beta-1.0.0-beta15"&gt;Google.Cloud.GeminiDataAnalytics.V1Beta version 1.0.0-beta15&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add PublishInfo message and DataAgent.publish_info field to configure external publish channels&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Clarify BigQuery Agent Analytics validation, update_mask behavior, datasource schema selection, and usage tracking&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Run.V2-2.22.0"&gt;Google.Cloud.Run.V2 version 2.22.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Expose container_statuses in Revision&lt;/li&gt;
-&lt;li&gt;Add CpuScaling and automatic scaling fields to WorkerPoolScaling&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Mark Condition status fields as output only&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.ConfidentialComputing.V1Alpha1-1.0.0-alpha07"&gt;Google.Cloud.ConfidentialComputing.V1Alpha1 version 1.0.0-alpha07&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add BMSAI attestation fields to &lt;code&gt;VerifyConfidentialGkeRequest&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Update comments for &lt;code&gt;tee_attestation&lt;/code&gt; and &lt;code&gt;platform_type&lt;/code&gt; in &lt;code&gt;VerifyConfidentialGkeRequest&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.ConfidentialComputing.V1-1.14.0"&gt;Google.Cloud.ConfidentialComputing.V1 version 1.14.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add BMSAI attestation fields to &lt;code&gt;VerifyConfidentialGkeRequest&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Update comments for &lt;code&gt;tee_attestation&lt;/code&gt; and &lt;code&gt;platform_type&lt;/code&gt; in &lt;code&gt;VerifyConfidentialGkeRequest&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.Compute.V1-4.4.0"&gt;Google.Cloud.Compute.V1 version 4.4.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Update Compute Engine v1 API artifacts to revision 20261210&lt;/li&gt;
-&lt;li&gt;Add GENERAL_PURPOSE_E4A value to Commitment.Type&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Documentation improvements&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Update documentation in proto definitions&lt;/li&gt;
-&lt;li&gt;Update Compute Engine v1 API artifacts to revision 20261106&lt;/li&gt;
-&lt;li&gt;Update BackendServiceHAPolicy documentation in compute.proto&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Cloud.AIPlatform.V1-3.81.0"&gt;Google.Cloud.AIPlatform.V1 version 3.81.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Add conflict check fields to SemanticGovernancePolicyService v1&lt;/li&gt;
-&lt;li&gt;Add SemanticGovernancePolicyFinding&lt;/li&gt;
-&lt;li&gt;Add SemanticGovernancePolicyAnalysis&lt;/li&gt;
-&lt;li&gt;Add Detector API and AnalyzedSession.SeveritySummary.detector_display_names to AgentAnomalyDetectionService v1&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/googleapis/google-cloud-dotnet/releases/tag/Google.Ads.AdManager.V1-1.0.0"&gt;Google.Ads.AdManager.V1 version 1.0.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;New features&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Release stable version&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
-  <entry>
-    <title>microsoft/CsWin32 - Releases - 2026-12-17</title>
-    <id>https://github.com/microsoft/CsWin32#2026-12-17</id>
+    <title>microsoft/CsWin32 - Releases - 2026-12-18</title>
+    <id>https://github.com/microsoft/CsWin32#2026-12-18</id>
     <link href="https://github.com/microsoft/CsWin32" />
-    <updated>2026-12-18T03:12:17Z</updated>
+    <updated>2026-12-19T03:04:55Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/microsoft/CsWin32/releases/tag/v0.3.374"&gt;v0.3.374&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/microsoft/CsWin32/releases/tag/v0.3.382"&gt;v0.3.382&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;h2&gt;Changes:&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6803982267" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1883" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1883/hovercard" href="https://github.com/microsoft/CsWin32/pull/1883"&gt;#1883&lt;/a&gt;: Make community builds public by default and isolate internal CI&lt;/li&gt;
-&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6859068018" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1884" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1884/hovercard" href="https://github.com/microsoft/CsWin32/pull/1884"&gt;#1884&lt;/a&gt;: Remove Moq dependency from build-task tests&lt;/li&gt;
-&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6413881025" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1880" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1880/hovercard" href="https://github.com/microsoft/CsWin32/pull/1880"&gt;#1880&lt;/a&gt;: Support app-named NativeMethods files for file-based apps&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7107089868" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1902" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1902/hovercard" href="https://github.com/microsoft/CsWin32/pull/1902"&gt;#1902&lt;/a&gt;: Prevent concurrent generator tests from exhausting official Linux agents&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7070896845" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1894" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1894/hovercard" href="https://github.com/microsoft/CsWin32/pull/1894"&gt;#1894&lt;/a&gt;: Honor producer-specific invalid handle values&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7084058686" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1898" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1898/hovercard" href="https://github.com/microsoft/CsWin32/pull/1898"&gt;#1898&lt;/a&gt;: Skip missing references during design-time generation&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7084718846" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1899" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1899/hovercard" href="https://github.com/microsoft/CsWin32/pull/1899"&gt;#1899&lt;/a&gt;: Allow borrowed SafeHandle values in scoped locals and structs&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7081772758" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1897" data-hovercard-type="issue" data-hovercard-url="/microsoft/CsWin32/issues/1897/hovercard" href="https://github.com/microsoft/CsWin32/issues/1897"&gt;#1897&lt;/a&gt;: How, exactly, do I avoid PInvoke017?&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7070890591" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1892" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1892/hovercard" href="https://github.com/microsoft/CsWin32/pull/1892"&gt;#1892&lt;/a&gt;: Preserve pointer indirection for callback tables&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7012103847" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1888" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1888/hovercard" href="https://github.com/microsoft/CsWin32/pull/1888"&gt;#1888&lt;/a&gt;: Resolve [FreeWith]/[RAIIFree] release methods defined in other winmds&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5753988199" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1844" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1844/hovercard" href="https://github.com/microsoft/CsWin32/pull/1844"&gt;#1844&lt;/a&gt;: Generate SafeHandle for RAIIFree-annotated parameters, and make getting the Value from a SafeHandle easier (but still safe)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6907931994" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1886" data-hovercard-type="issue" data-hovercard-url="/microsoft/CsWin32/issues/1886/hovercard" href="https://github.com/microsoft/CsWin32/issues/1886"&gt;#1886&lt;/a&gt;: [FreeWith]/[RAIIFree] release method in another winmd fails generation (regression in 0.3.366)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7070893947" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1893" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1893/hovercard" href="https://github.com/microsoft/CsWin32/pull/1893"&gt;#1893&lt;/a&gt;: Cover producer-only GDI handle ownership&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;This list of changes was &lt;a href="https://devdiv.visualstudio.com/DevDiv/_build/results?buildId=16360507&amp;amp;view=logs" rel="nofollow"&gt;auto generated&lt;/a&gt;.&lt;/p&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
-  <entry>
-    <title>newrelic/newrelic-dotnet-agent - Releases - 2026-12-17</title>
-    <id>https://github.com/newrelic/newrelic-dotnet-agent#2026-12-17</id>
-    <link href="https://github.com/newrelic/newrelic-dotnet-agent" />
-    <updated>2026-12-18T03:12:19Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/releases/tag/v10.59.1"&gt;v10.59.1&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/compare/v10.59.0...v10.59.1"&gt;10.59.1&lt;/a&gt; (2026-12-17)&lt;/h2&gt;
-&lt;h3&gt;Security&lt;/h3&gt;
+&lt;details&gt;&lt;summary&gt;&lt;b&gt;See More&lt;/b&gt;&lt;/summary&gt;
 &lt;ul&gt;
-&lt;li&gt;Updated default configuration for HTTP request header collection (allowAllHeaders): To help prevent the unintended capture of sensitive data or personally identifiable information (PII) in HTTP request headers, the default value for allowAllHeaders in the shipped newrelic.config file has been changed from true to false. (&lt;a href="https://github.com/newrelic/newrelic-dotnet-agent/commit/be5f92c2e318d0c7b8995620887f55cc1723acb1"&gt;be5f92c&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7044866109" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1890" data-hovercard-type="issue" data-hovercard-url="/microsoft/CsWin32/issues/1890/hovercard" href="https://github.com/microsoft/CsWin32/issues/1890"&gt;#1890&lt;/a&gt;: Cover producer-only GDI ownership when HRGN is released through DeleteObject(HGDIOBJ)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7070886674" data-permission-text="Title is private" data-url="https://github.com/microsoft/CsWin32/issues/1891" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/CsWin32/pull/1891/hovercard" href="https://github.com/microsoft/CsWin32/pull/1891"&gt;#1891&lt;/a&gt;: Handle optional COM accessor return metadata rows&lt;/li&gt;
 &lt;/ul&gt;
+&lt;p&gt;This list of changes was &lt;a href="https://devdiv.visualstudio.com/DevDiv/_build/results?buildId=16372097&amp;amp;view=logs" rel="nofollow"&gt;auto generated&lt;/a&gt;.&lt;/p&gt;&lt;/details&gt;&lt;p&gt;&lt;/p&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
@@ -702,32 +252,231 @@
             </content>
   </entry>
   <entry>
-    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-17</title>
-    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-17</id>
+    <title>open-telemetry/opentelemetry-dotnet-contrib - Releases - 2026-12-18</title>
+    <id>https://github.com/open-telemetry/opentelemetry-dotnet-contrib#2026-12-18</id>
     <link href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib" />
-    <updated>2026-12-18T03:12:21Z</updated>
+    <updated>2026-12-19T03:04:59Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.StackExchangeRedis-1.22.0-beta.1"&gt;Instrumentation.StackExchangeRedis-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.GrpcCore-1.0.0-beta.22"&gt;Instrumentation.GrpcCore-1.0.0-beta.22&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.StackExchangeRedis/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Instrumentation.StackExchangeRedis v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.GrpcCore/1.0.0-beta.22" rel="nofollow"&gt;OpenTelemetry.Instrumentation.GrpcCore v1.0.0-beta.22&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Isolated new inbound RPCs from ambient activity and baggage, including&lt;br&gt;
+ThreadLocal baggage across awaits. With no valid incoming trace context, a&lt;br&gt;
+span created at the inbound boundary starts a new trace. The propagation&lt;br&gt;
+activity source includes the gRPC schema URL.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6340" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6340/hovercard"&gt;#6340&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Replaced caller-supplied propagation fields when creating a client span and&lt;br&gt;
+fixed propagation through repeated metadata and reused headers. Existing&lt;br&gt;
+propagation metadata takes precedence when a client span is dropped or the&lt;br&gt;
+GrpcCore source has no listeners.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6340" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6340/hovercard"&gt;#6340&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed async client calls leaving their span as the current &lt;code&gt;Activity&lt;/code&gt; when the&lt;br&gt;
+caller's activity had already stopped, which could make later calls children&lt;br&gt;
+of the previous call. Disposed calls that fail before handoff, recorded final&lt;br&gt;
+client and server statuses, kept canceled responses canceled, and forwarded&lt;br&gt;
+cancellable stream writes on supported runtimes. Finished client spans when a&lt;br&gt;
+disposed call's response never settles and kept late request events off those&lt;br&gt;
+spans. Preserved RPC outcomes when message sizing or activity completion&lt;br&gt;
+observers fail.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6340" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6340/hovercard"&gt;#6340&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.GrpcCore-1.0.0-beta.22/src/OpenTelemetry.Instrumentation.GrpcCore/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Extensions.Enrichment.AspNetCore-1.22.0-beta.1"&gt;Extensions.Enrichment.AspNetCore-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions.Enrichment.AspNetCore/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Extensions.Enrichment.AspNetCore v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Extensions.Enrichment.AspNetCore-1.22.0-beta.1/src/OpenTelemetry.Extensions.Enrichment.AspNetCore/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Extensions.Enrichment.Http-1.22.0-beta.1"&gt;Extensions.Enrichment.Http-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Extensions.Enrichment.Http/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Extensions.Enrichment.Http v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;No notable changes.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Extensions.Enrichment.Http-1.22.0-beta.1/src/OpenTelemetry.Extensions.Enrichment.Http/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Resources.OperatingSystem-1.22.0-beta.1"&gt;Resources.OperatingSystem-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Resources.OperatingSystem/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Resources.OperatingSystem v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6228" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6228/hovercard"&gt;#6228&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Resources.OperatingSystem-1.22.0-beta.1/src/OpenTelemetry.Resources.OperatingSystem/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Resources.Gcp-1.0.0-alpha.11"&gt;Resources.Gcp-1.0.0-alpha.11&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Resources.Gcp/1.0.0-alpha.11" rel="nofollow"&gt;OpenTelemetry.Resources.Gcp v1.0.0-alpha.11&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Add the &lt;code&gt;cloud.resource_id&lt;/code&gt; resource attribute when running on Google Cloud&lt;br&gt;
+Run services and jobs.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6103" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6103/hovercard"&gt;#6103&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Raised the minimum &lt;code&gt;System.Text.Json&lt;/code&gt; version to &lt;code&gt;10.0.16&lt;/code&gt; to address&lt;br&gt;
+&lt;a href="https://github.com/advisories/GHSA-jhxf-6qff-p2jg"&gt;CVE-2026-128145&lt;/a&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6220" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6220/hovercard"&gt;#6220&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6228" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6228/hovercard"&gt;#6228&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Fix Google Kubernetes Engine (GKE) location detection to use&lt;br&gt;
+&lt;code&gt;cluster-location&lt;/code&gt; metadata instead of the full node zone path: regional&lt;br&gt;
+clusters emit &lt;code&gt;cloud.region&lt;/code&gt; only, and zonal clusters emit the short&lt;br&gt;
+&lt;code&gt;cloud.availability_zone&lt;/code&gt; and derived &lt;code&gt;cloud.region&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6235" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6235/hovercard"&gt;#6235&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Resources.Gcp-1.0.0-alpha.11/src/OpenTelemetry.Resources.Gcp/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Resources.Azure-1.22.0-beta.1"&gt;Resources.Azure-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Resources.Azure/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Resources.Azure v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
 (&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6228" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6228/hovercard"&gt;#6228&lt;/a&gt;)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Raise the minimum &lt;code&gt;StackExchange.Redis&lt;/code&gt; version to &lt;code&gt;2.13.26&lt;/code&gt;. Applications&lt;br&gt;
-using &lt;code&gt;StackExchange.Redis&lt;/code&gt; 3.x need &lt;code&gt;3.5.15&lt;/code&gt; or later for the security fix.&lt;br&gt;
-Mitigates &lt;a href="https://github.com/seredis/StackExchange.Redis/security/advisories/GHSA-xwcw-j975-4rq6"&gt;GHSA-xwcw-j975-4rq6&lt;/a&gt;.&lt;br&gt;
-(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6255" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6255/hovercard"&gt;#6255&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;The Azure VM detector no longer emits an empty &lt;code&gt;cloud.resource_id&lt;/code&gt; resource&lt;br&gt;
+attribute when the instance metadata does not contain a resource ID.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6258" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6258/hovercard"&gt;#6258&lt;/a&gt;)&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.StackExchangeRedis-1.22.0-beta.1/src/OpenTelemetry.Instrumentation.StackExchangeRedis/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Resources.Azure-1.22.0-beta.1/src/OpenTelemetry.Resources.Azure/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Resources.Container-1.22.0-beta.1"&gt;Resources.Container-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Resources.Container/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Resources.Container v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Fixed &lt;code&gt;container.id&lt;/code&gt; not being reported on Amazon ECS on Fargate, where&lt;br&gt;
+the container id in the cgroup path is &lt;code&gt;&amp;lt;task id&amp;gt;-&amp;lt;number&amp;gt;&lt;/code&gt; instead of 64&lt;br&gt;
+hexadecimal characters.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6202" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6202/hovercard"&gt;#6202&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6228" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6228/hovercard"&gt;#6228&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Resources.Container-1.22.0-beta.1/src/OpenTelemetry.Resources.Container/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.Wcf-1.22.0-beta.1"&gt;Instrumentation.Wcf-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.Wcf/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Instrumentation.Wcf v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Extracted shared client and server span attribute generation and reused RPC&lt;br&gt;
+method metadata.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6172" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6172/hovercard"&gt;#6172&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6228" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6228/hovercard"&gt;#6228&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Isolated outgoing WCF request completion and callbacks from unrelated&lt;br&gt;
+activity and baggage contexts.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6232" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6232/hovercard"&gt;#6232&lt;/a&gt;)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.Wcf-1.22.0-beta.1/src/OpenTelemetry.Instrumentation.Wcf/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.ServiceFabricRemoting-1.22.0-beta.1"&gt;Instrumentation.ServiceFabricRemoting-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.ServiceFabricRemoting/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Instrumentation.ServiceFabricRemoting v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6228" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6228/hovercard"&gt;#6228&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.ServiceFabricRemoting-1.22.0-beta.1/src/OpenTelemetry.Instrumentation.ServiceFabricRemoting/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/releases/tag/Instrumentation.Quartz-1.22.0-beta.1"&gt;Instrumentation.Quartz-1.22.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;NuGet: &lt;a href="https://www.nuget.org/packages/OpenTelemetry.Instrumentation.Quartz/1.22.0-beta.1" rel="nofollow"&gt;OpenTelemetry.Instrumentation.Quartz v1.22.0-beta.1&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated OpenTelemetry core component version(s) to &lt;code&gt;1.22.0&lt;/code&gt;.&lt;br&gt;
+(&lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6228" data-hovercard-type="pull_request" data-hovercard-url="/open-telemetry/opentelemetry-dotnet-contrib/pull/6228/hovercard"&gt;#6228&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;See &lt;a href="https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/Instrumentation.Quartz-1.22.0-beta.1/src/OpenTelemetry.Instrumentation.Quartz/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt; for details.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
@@ -737,60 +486,158 @@ Mitigates &lt;a href="https://github.com/seredis/StackExchange.Redis/security/ad
             </content>
   </entry>
   <entry>
-    <title>StackExchange/StackExchange.Redis - Releases - 2026-12-17</title>
-    <id>https://github.com/StackExchange/StackExchange.Redis#2026-12-17</id>
+    <title>StackExchange/StackExchange.Redis - Releases - 2026-12-18</title>
+    <id>https://github.com/StackExchange/StackExchange.Redis#2026-12-18</id>
     <link href="https://github.com/StackExchange/StackExchange.Redis" />
-    <updated>2026-12-18T03:12:22Z</updated>
+    <updated>2026-12-19T03:05:01Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/4.0.237-alpha"&gt;4.0.237-alpha&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/4.0.0-rc1"&gt;4.0.0-rc1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;The first release candidate of StackExchange.Redis 4.0. This is a pre-release: please try it, and &lt;a href="https://github.com/seredis/StackExchange.Redis/issues"&gt;report what you find&lt;/a&gt;. The current stable release is &lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/3.6.0"&gt;3.6.0&lt;/a&gt;; 3.x continues on the &lt;code&gt;v3&lt;/code&gt; branch.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Upgrading needs no code changes.&lt;/strong&gt; Update the package reference and rebuild. &lt;code&gt;IDatabase&lt;/code&gt;, &lt;code&gt;IServer&lt;/code&gt;, &lt;code&gt;ISubscriber&lt;/code&gt;, &lt;code&gt;IBatch&lt;/code&gt; and &lt;code&gt;ITransaction&lt;/code&gt; all work as before, are not deprecated, and now run on the new core. The target frameworks are unchanged. See &lt;strong&gt;&lt;a href="https://seredis.dev/Upgrading" rel="nofollow"&gt;Upgrading to 4.0&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;What's new&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;A new core.&lt;/strong&gt; 4.0 is built on RESPite, a lower-level RESP library that is also published as its own package. Commands are formatted on your thread, straight into pooled buffers, and replies are parsed on your continuation. The IO loop only moves bytes, so one large or slow reply no longer holds up everyone else's.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://seredis.dev/Groups" rel="nofollow"&gt;Command groups&lt;/a&gt;:&lt;/strong&gt; &lt;code&gt;db.Strings&lt;/code&gt;, &lt;code&gt;db.Hashes&lt;/code&gt;, &lt;code&gt;db.SortedSets&lt;/code&gt; and so on, on the &lt;code&gt;IDatabase&lt;/code&gt; you already have. It's a second way to call every command, and there are three reasons to use it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;performance:&lt;/strong&gt; collection replies can be leased from the receive buffer instead of copied into fresh arrays, which used about 2,100x less memory on a thousand-entry &lt;code&gt;XRANGE&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;discoverability:&lt;/strong&gt; a group lists its own twenty-odd commands, not a 600-member interface;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;cancellation:&lt;/strong&gt; every call takes a &lt;code&gt;CancellationToken&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The old and new spellings mix freely on the same connection. &lt;a href="https://seredis.dev/LegacyApi" rel="nofollow"&gt;The original &lt;code&gt;IDatabase&lt;/code&gt; API&lt;/a&gt; maps every member to its group.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://seredis.dev/ClientSideCaching" rel="nofollow"&gt;Client-side caching&lt;/a&gt;:&lt;/strong&gt; opt-in, via &lt;code&gt;ConfigurationOptions.ClientCache&lt;/code&gt;, and RESP3. The library drives &lt;code&gt;CLIENT TRACKING&lt;/code&gt; itself, and invalidation can't race the send.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://seredis.dev/Transactions" rel="nofollow"&gt;Batches and transactions&lt;/a&gt; on the groups:&lt;/strong&gt; &lt;code&gt;db.BeginBatch()&lt;/code&gt; and &lt;code&gt;db.BeginTransaction()&lt;/code&gt;, with explicit &lt;code&gt;ExecuteAsync&lt;/code&gt;, cancellation, and discard-on-dispose.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Synchronous calls without the thread pool:&lt;/strong&gt; &lt;code&gt;Blocking()&lt;/code&gt; contexts send and wait on the calling thread. See &lt;a href="https://seredis.dev/SyncOverAsync" rel="nofollow"&gt;Sync over async&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://seredis.dev/Extending" rel="nofollow"&gt;Extending the client&lt;/a&gt;:&lt;/strong&gt; libraries can add commands, or whole groups, as extension members. They get the same formatting, cluster routing, key prefixing and caching as the built-in commands, with a source generator for command declarations (&lt;code&gt;[Resp]&lt;/code&gt;). This replaces &lt;code&gt;Execute(string, object[])&lt;/code&gt;. See also &lt;a href="https://seredis.dev/Execute" rel="nofollow"&gt;Ad-hoc commands&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://seredis.dev/FeatureFlags" rel="nofollow"&gt;Feature flags&lt;/a&gt;&lt;/strong&gt; can be set from the environment (&lt;code&gt;SEREDIS_*&lt;/code&gt;). On Windows, plain TCP connections use a fixed 1MiB receive buffer by default (&lt;code&gt;LargeReceiveBuffer&lt;/code&gt;), which avoids a stall under load.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;New analyzer rules:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/rules/SER310" rel="nofollow"&gt;SER310&lt;/a&gt;: a redis call that can't honour the cancellation token in scope;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/rules/SER311" rel="nofollow"&gt;SER311&lt;/a&gt;: literal text in a RESP command that is discarded rather than sent (this was SER309 in the alphas);&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/rules/SER351" rel="nofollow"&gt;SER351&lt;/a&gt;: a &lt;code&gt;[Resp]&lt;/code&gt; declaration that can't be implemented.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;What to check when you upgrade&lt;/h2&gt;
+&lt;p&gt;These are behaviour differences, not code changes, and most code meets none of them. The full list, with who would notice each one, is in &lt;a href="https://seredis.dev/Upgrading#what-to-check-when-you-upgrade" rel="nofollow"&gt;Upgrading to 4.0&lt;/a&gt;. The ones most likely to matter:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;ACLs:&lt;/strong&gt; where the server supports it, some deprecated commands are sent in their modern spelling:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;GETSET&lt;/code&gt; as &lt;code&gt;SET ... GET&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;RPOPLPUSH&lt;/code&gt; as &lt;code&gt;LMOVE&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;read-only &lt;code&gt;BITFIELD&lt;/code&gt; as &lt;code&gt;BITFIELD_RO&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The role check sends &lt;code&gt;ROLE&lt;/code&gt; instead of &lt;code&gt;INFO replication&lt;/code&gt;, and scripts use &lt;code&gt;SCRIPT LOAD&lt;/code&gt; with &lt;code&gt;EVALSHA&lt;/code&gt;. An ACL or command map that allows only the old command will now refuse.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Fire-and-forget&lt;/strong&gt; is no longer implicitly ordered ahead of a later command sent another way, such as on another database or through &lt;code&gt;IServer&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Connections open when they are needed,&lt;/strong&gt; so there are fewer of them straight after connect.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Exception details:&lt;/strong&gt; timeout messages carry different fields, and a server-side close reports &lt;code&gt;ConnectionFailureType.SocketClosed&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;code&gt;RedisKey&lt;/code&gt; and &lt;code&gt;RedisValue&lt;/code&gt; hash codes&lt;/strong&gt; changed.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;code&gt;RespReaderExtensions.ReadLease&lt;/code&gt;&lt;/strong&gt; is no longer an extension method, so &lt;code&gt;reader.ReadLease()&lt;/code&gt; now returns a &lt;code&gt;ReadOnlyLease&amp;lt;byte&amp;gt;&lt;/code&gt;. This is a source break only for code that reads replies with &lt;code&gt;RespReader&lt;/code&gt; directly. Compiled code is unaffected.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Experimental APIs&lt;/h2&gt;
+&lt;p&gt;A few surfaces stay behind &lt;code&gt;[Experimental]&lt;/code&gt; diagnostics, each with its own page:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/exp/SER004" rel="nofollow"&gt;SER004&lt;/a&gt;: RESPite buffer pooling and frame scanning;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/exp/SER005" rel="nofollow"&gt;SER005&lt;/a&gt;: the unit-test harness;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/exp/SER009" rel="nofollow"&gt;SER009&lt;/a&gt;: tunnel transports;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/exp/SER101" rel="nofollow"&gt;SER101&lt;/a&gt;: hand-written RESP fragments;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seredis.dev/exp/SER102" rel="nofollow"&gt;SER102&lt;/a&gt;: borrowed values.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The &lt;code&gt;4.0.N-alpha&lt;/code&gt; packages are unlisted and deprecated: SemVer sorts them above this RC.&lt;/p&gt;
+&lt;h2&gt;The changes&lt;/h2&gt;
+&lt;p&gt;The whole of 4.0 landed on &lt;code&gt;main&lt;/code&gt; as one squash commit, from &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5723827401" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3262" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3262/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3262"&gt;#3262&lt;/a&gt;. The PR description summarises it and links the PRs that built it. The individual commits remain on the &lt;a href="https://github.com/seredis/StackExchange.Redis/commits/v4"&gt;&lt;code&gt;v4&lt;/code&gt; branch&lt;/a&gt;. Everything in 3.6.0 is included.&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/3.6.0"&gt;3.6.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
                                 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Security:&lt;/strong&gt; this alpha has the fix for &lt;a href="https://github.com/seredis/StackExchange.Redis/security/advisories/GHSA-xwcw-j975-4rq6"&gt;GHSA-xwcw-j975-4rq6&lt;/a&gt;. Please update from earlier 4.0 alphas. It also adds &lt;code&gt;ConfigurationOptions.MaxReplySize&lt;/code&gt; (default 2 GiB); a reply over the limit fails the connection instead of being buffered (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057539194" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3476" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3476/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3476"&gt;#3476&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Breaking since 4.0.196-alpha:&lt;/strong&gt; the command-group types are now named &lt;code&gt;Redis*&lt;/code&gt; (&lt;code&gt;RespHashes&lt;/code&gt; is now &lt;code&gt;RedisHashes&lt;/code&gt;, etc). This only affects code that names those types; &lt;code&gt;db.Hashes&lt;/code&gt; and friends are unchanged (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056087486" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3472" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3472/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3472"&gt;#3472&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Windows:&lt;/strong&gt; plain TCP connections no longer stall (about 15ms at a time) when many reply bytes are in flight (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6979573057" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3459" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3459/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3459"&gt;#3459&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A connection could stop sending for good (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7078492967" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3494" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3494/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3494"&gt;#3494&lt;/a&gt;).&lt;/strong&gt; Every command on it then timed out, with nothing arriving from the server, until the connection was replaced. This affects 3.0.7 onwards, and is fixed here.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;CommandFlags.PreferAny&lt;/code&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6748977752" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3390" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3390/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3390"&gt;#3390&lt;/a&gt;):&lt;/strong&gt; spread reads across the primary and its replicas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;High integrity now works with sentinel (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3803848424" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/2992" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/2992/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/2992"&gt;#2992&lt;/a&gt;).&lt;/strong&gt; With &lt;code&gt;highIntegrity=true&lt;/code&gt;, connecting through sentinel previously failed to find the primary.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2&gt;What's Changed&lt;/h2&gt;
+&lt;h2&gt;Upgrade notes&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;v4 ledger: D3 closed (4.0.196-alpha), D8 decided - Twemproxy must work by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6802865344" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3427" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3427/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3427"&gt;#3427&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: Proxy.Twemproxy - refuse transactions and cross-slot commands, as v3 did by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6809281156" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3428" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3428/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3428"&gt;#3428&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: CommandMap.Twemproxy is an include list (twemproxy 0.5.0's parser) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6809543318" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3430" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3430/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3430"&gt;#3430&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4 ledger: Proxy.Twemproxy done (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6809281156" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3428" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3428/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3428"&gt;#3428&lt;/a&gt;, &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6809543318" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3430" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3430/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3430"&gt;#3430&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6809715403" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3431" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3431/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3431"&gt;#3431&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: RespCacheChurnTests diagnoses its own CI stall by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6810117982" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3432" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3432/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3432"&gt;#3432&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: an abandoned connect lets go of its socket and its connection by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6810223646" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3434" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3434/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3434"&gt;#3434&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;docs: Proxy.Twemproxy with a fork that supports more commands by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6810307210" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3437" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3437/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3437"&gt;#3437&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: a renamed MULTI/EXEC/UNWATCH is sent under its new name by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6810301811" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3436" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3436/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3436"&gt;#3436&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: absorb &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6809341127" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3429" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3429/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3429"&gt;#3429&lt;/a&gt; (SslHost reports the inferred host again) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6815583433" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3438" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3438/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3438"&gt;#3438&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;MaintenanceOptInServerTests: send notifications over RESP3 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6815895291" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3440" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3440/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3440"&gt;#3440&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;CancellationTests: cancel through the API's token, not Task.WaitAsync by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6815860588" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3439" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3439/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3439"&gt;#3439&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Re-pin the per-subcommand retry categories by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6816117893" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3441" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3441/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3441"&gt;#3441&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;RESPite: a close racing a send no longer orphans the request by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6816951547" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3442" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3442/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3442"&gt;#3442&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Ordinary closures are not InternalErrors; re-pin the contract by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6817118899" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3443" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3443/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3443"&gt;#3443&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;CI: run RESPite.Tests on .NET Framework; fix the net481 CopyTo it was hiding by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6824495467" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3444" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3444/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3444"&gt;#3444&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Copy a multi-segment raw reply once, not twice by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6844783838" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3446" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3446/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3446"&gt;#3446&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: absorb &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6927279520" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3449" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3449/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3449"&gt;#3449&lt;/a&gt; (package pins, System.Text.Json 10.0.16) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6978330380" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3457" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3457/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3457"&gt;#3457&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: a MOVING's named successor is dialled again by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6978332244" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3458" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3458/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3458"&gt;#3458&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: fix the Windows plain-TCP stall with a larger receive buffer (LargeReceiveBuffer); feature flags take integers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6979573057" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3459" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3459/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3459"&gt;#3459&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: tunnels are told the handoff target (port of &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6980011211" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3460" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3460/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3460"&gt;#3460&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6981384067" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3461" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3461/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3461"&gt;#3461&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: build with the .NET 11 SDK (stable); no net11.0 target yet by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6985150670" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3463" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3463/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3463"&gt;#3463&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;notes: a grouped review of the unshipped v4 API, for the GA freeze by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6985117268" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3462" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3462/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3462"&gt;#3462&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4 ledger: .NET 11 is not a 4.0 decision by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6985922733" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3464" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3464/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3464"&gt;#3464&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: client cache - a flush racing a fill no longer leaves an entry no invalidation reaches by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7025658604" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3466" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3466/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3466"&gt;#3466&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: name the command-group types Redis* (RespHashes -&amp;gt; RedisHashes, ...) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056087486" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3472" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3472/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3472"&gt;#3472&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: arrays - say plainly how Length and Count differ by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057271697" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3473" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3473/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3473"&gt;#3473&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: MaxReplySize and RESP length hardening (&lt;a title="GHSA-xwcw-j975-4rq6" href="https://github.com/seredis/StackExchange.Redis/security/advisories/GHSA-xwcw-j975-4rq6"&gt;GHSA-xwcw-j975-4rq6&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057539194" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3476" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3476/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3476"&gt;#3476&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: pin unsubscribe after a role change (port of &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6988427846" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3465" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3465/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3465"&gt;#3465&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057576140" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3477" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3477/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3477"&gt;#3477&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: don't log ServerCounters as an object graph (port of &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7044328225" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3468" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3468/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3468"&gt;#3468&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057602982" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3478" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3478/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3478"&gt;#3478&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: transport-owning tunnels get the handoff target and report their remote endpoint (port of &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6978012338" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3455" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3455/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3455"&gt;#3455&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057789121" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3479" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3479/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3479"&gt;#3479&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: ship the 3.5.15 API surface (port of &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057452326" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3474" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3474/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3474"&gt;#3474&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7059143464" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3481" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3481/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3481"&gt;#3481&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: CI: install Redis with the new package signing key by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7072484138" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3483" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3483/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3483"&gt;#3483&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: ConnectFailTimeoutTests - keep connecting forbidden until the expected failure by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7072658935" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3484" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3484/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3484"&gt;#3484&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;v4: OrdinaryClosureTests - the final ping waits out the last kill by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7058768722" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3480" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3480/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3480"&gt;#3480&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;RedisValue&lt;/code&gt; comparison (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5557805928" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3253" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3253/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3253"&gt;#3253&lt;/a&gt;):&lt;/strong&gt; equality, hashing and ordering now treat numeric text the same way however the value is stored (string, bytes, or number). So &lt;code&gt;"5."&lt;/code&gt;, &lt;code&gt;"+5"&lt;/code&gt; and &lt;code&gt;"1e2"&lt;/code&gt; equal &lt;code&gt;5&lt;/code&gt;, &lt;code&gt;5&lt;/code&gt; and &lt;code&gt;100&lt;/code&gt;, but text such as &lt;code&gt;"1,000"&lt;/code&gt;, &lt;code&gt;"(5)"&lt;/code&gt; or &lt;code&gt;" 5 "&lt;/code&gt; now compares as text, and no longer equals &lt;code&gt;1000&lt;/code&gt; or &lt;code&gt;5&lt;/code&gt;. Hash codes for such strings change accordingly. Explicit conversions such as &lt;code&gt;(long)value&lt;/code&gt; are unchanged and still accept those forms. To compare the raw bytes, use &lt;code&gt;RedisValue.EqualityComparer.Binary&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New analyzer rule &lt;code&gt;SER309&lt;/code&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7073935457" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3486" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3486/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3486"&gt;#3486&lt;/a&gt;):&lt;/strong&gt; warns when the configuration text, which can include the password, is logged, formatted or printed, for example &lt;code&gt;ConfigurationOptions.ToString()&lt;/code&gt; in a log message. It's a warning, so it fails the build under &lt;code&gt;TreatWarningsAsErrors&lt;/code&gt;. The &lt;a href="https://seredis.dev/rules/SER309" rel="nofollow"&gt;help page&lt;/a&gt; covers the alternatives and how to suppress it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Transactions on a cluster (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7102372359" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3507" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3507/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3507"&gt;#3507&lt;/a&gt;):&lt;/strong&gt; when a slot moves while a transaction is queued, the server refuses &lt;code&gt;EXEC&lt;/code&gt; with &lt;code&gt;EXECABORT&lt;/code&gt;. That exception's message now includes the &lt;code&gt;MOVED&lt;/code&gt; reply, and its &lt;code&gt;InnerException&lt;/code&gt; is the &lt;code&gt;MOVED&lt;/code&gt; error (&lt;code&gt;RedisErrorKind.Moved&lt;/code&gt;). The built-in retry policy now retries such a transaction, since none of it was applied.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;CommandFlags.PreferAny&lt;/code&gt;&lt;/strong&gt; can't be combined with &lt;code&gt;DemandMaster&lt;/code&gt;, &lt;code&gt;PreferReplica&lt;/code&gt; or &lt;code&gt;DemandReplica&lt;/code&gt;; doing so throws &lt;code&gt;ArgumentException&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;VectorSetRange&lt;/code&gt; / &lt;code&gt;VectorSetRangeAsync&lt;/code&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4028768554" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3026" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/3026/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/3026"&gt;#3026&lt;/a&gt;):&lt;/strong&gt; never return null. &lt;code&gt;VectorSetRangeAsync&lt;/code&gt; is now declared &lt;code&gt;Task&amp;lt;Lease&amp;lt;RedisValue&amp;gt;&amp;gt;&lt;/code&gt; (annotation only, so compiled callers are unaffected), and &lt;code&gt;CommandFlags.FireAndForget&lt;/code&gt; gives an empty lease rather than null.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;High integrity&lt;/strong&gt; is not applied to connections that can't send &lt;code&gt;ECHO&lt;/code&gt;: sentinel connections, and any whose command map disables &lt;code&gt;ECHO&lt;/code&gt;. When connecting through sentinel, the connection to the primary is still checked.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/seredis/StackExchange.Redis/compare/4.0.196-alpha...4.0.237-alpha"&gt;&lt;tt&gt;4.0.196-alpha...4.0.237-alpha&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Add CommandFlags.PreferAny so reads can use the primary and replicas by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ShmueLior/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ShmueLior"&gt;@ShmueLior&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6748977752" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3390" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3390/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3390"&gt;#3390&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Let event subscribers attribute group-forwarded events to their member (&lt;code&gt;ConnectionGroupMember.IsSenderOf&lt;/code&gt;, &lt;code&gt;FindMember&lt;/code&gt;) (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5535913498" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3249" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/3249/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/3249"&gt;#3249&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5679071269" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3258" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3258/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3258"&gt;#3258&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fixes&lt;/h2&gt;
+&lt;h3&gt;Connection lifecycle&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;CycleBuffer: never offer an empty first page, which stopped a connection sending by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7078492967" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3494" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3494/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3494"&gt;#3494&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Backlog: take the backlog lock when abandoning it (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="1654879926" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/2430" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/2430/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/2430"&gt;#2430&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7102236840" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3506" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3506/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3506"&gt;#3506&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;High integrity: skip connections that cannot send ECHO, such as sentinel (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3803848424" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/2992" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/2992/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/2992"&gt;#2992&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7104085175" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3513" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3513/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3513"&gt;#3513&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Commands and values&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Make RedisValue numeric comparison consistent across storage types (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5485483560" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3233" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/3233/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/3233"&gt;#3233&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/banlor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/banlor"&gt;@banlor&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5557805928" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3253" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3253/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3253"&gt;#3253&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Retry a transaction refused with EXECABORT because a slot moved (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="650990079" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/1520" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/1520/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/1520"&gt;#1520&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7102372359" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3507" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3507/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3507"&gt;#3507&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;VectorSetRange(Async): never null (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4028768554" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3026" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/3026/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/3026"&gt;#3026&lt;/a&gt;) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7103857911" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3512" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3512/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3512"&gt;#3512&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Security and diagnostics&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;SER309: warn when configuration text may include the password; add canary tests by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7073935457" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3486" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3486/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3486"&gt;#3486&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Stop false CodeQL password alerts via the Azure role instance id by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7074726249" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3488" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3488/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3488"&gt;#3488&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Docs&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Docs site: collapsible sidebar and page navigation by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/amaechijude/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/amaechijude"&gt;@amaechijude&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7052269767" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3471" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3471/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3471"&gt;#3471&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Notes: what in-box OpenTelemetry support would involve (exploration, not a plan) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5487879568" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3241" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3241/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3241"&gt;#3241&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;CI and engineering&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;CI: install Redis with the new package signing key by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7072482900" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3482" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3482/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3482"&gt;#3482&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Ship the 3.5.15 API surface by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057452326" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3474" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3474/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3474"&gt;#3474&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Test follow-up to &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7103857911" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3512" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3512/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3512"&gt;#3512&lt;/a&gt; by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7104315816" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3515" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3515/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3515"&gt;#3515&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump to 3.6, and promote the 3.6 public API to shipped by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mgravell/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mgravell"&gt;@mgravell&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7103461355" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3510" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3510/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3510"&gt;#3510&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;New Contributors&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/amaechijude/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/amaechijude"&gt;@amaechijude&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7052269767" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3471" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3471/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3471"&gt;#3471&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/banlor/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/banlor"&gt;@banlor&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5557805928" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3253" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3253/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3253"&gt;#3253&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/seredis/StackExchange.Redis/compare/3.5.15...3.6.0"&gt;&lt;tt&gt;3.5.15...3.6.0&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
