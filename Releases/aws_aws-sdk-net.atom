@@ -1,60 +1,6 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>aws/aws-sdk-net - Releases</title>
   <link href="https://github.com/aws/aws-sdk-net" />
-  <updated>2026-12-19T03:04:36Z</updated>
+  <updated>2026-12-20T02:50:32Z</updated>
   <id>https://github.com/aws/aws-sdk-net</id>
-  <entry>
-    <title>aws/aws-sdk-net - Releases - 2026-12-18</title>
-    <id>https://github.com/aws/aws-sdk-net#2026-12-18</id>
-    <link href="https://github.com/aws/aws-sdk-net" />
-    <updated>2026-12-19T03:04:36Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.27.0"&gt;4.1.27.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;4.1.27.0 (2026-12-18 19:18 UTC)&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;CloudFormation (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;AWS CloudFormation ListStacks now returns AliasName in each StackSummary, so you can identify the alias associated with each stack directly from the list results.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;CODA (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;This release removes the optional Message and StatusReason members from AWS IAM CODA delegation operations and responses. It also removes ExpiresAt from capability grant responses. Use the delegation's ExpiresAt instead.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Polly (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;Added support for the new voices - Gergely (hu-HU), Kieran (en-GB), Lubomir (sk-SK), Maitane (eu-ES), Nick (en-GB), Sadie (en-GB), Spencer (en-GB) and Tereixa (gl-ES). They are available as a Generative voices only.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;S3 (4.1.100.2)
-&lt;ul&gt;
-&lt;li&gt;Fixed a bug where GetPreSignedURL could generate a presigned URL with a zero or negative expiry when Expires is not at least one second in the future. An ArgumentException is now thrown instead.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SageMaker (4.1.102.0)
-&lt;ul&gt;
-&lt;li&gt;Adds ClusterConfig to ComputeSpec in CreateAIRecommendationJob, so recommendations can be benchmarked on an existing SageMaker HyperPod cluster.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Core 4.1.100.2
-&lt;ul&gt;
-&lt;li&gt;Assume role profiles (&lt;code&gt;source_profile&lt;/code&gt; or &lt;code&gt;credential_source&lt;/code&gt;) that set &lt;code&gt;region&lt;/code&gt; now make the STS &lt;code&gt;AssumeRole&lt;/code&gt; call in that region. Previously the call was made in the region from &lt;code&gt;AWS_REGION&lt;/code&gt; or the default profile (us-east-1 if none was set), which could result in an unintended cross-region call.&lt;/li&gt;
-&lt;li&gt;Fix SigV4a signing (for example S3 Multi-Region Access Point requests) failing with &lt;code&gt;CryptographicException&lt;/code&gt; "Q.X and Q.Y are required fields" when the netstandard2.0 build of AWSSDK.Core runs on .NET Framework, such as AWS.Tools in Windows PowerShell 5.1.&lt;/li&gt;
-&lt;li&gt;Fixed GenericContainerCredentials retrying errors that occur while reading the container authorization token. A missing AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE or a token containing a newline sequence now fails immediately instead of being retried.&lt;/li&gt;
-&lt;li&gt;Fixed the profile-level &lt;code&gt;endpoint_url&lt;/code&gt; being ignored when the profile also sets &lt;code&gt;services&lt;/code&gt;. Services not listed in the &lt;code&gt;services&lt;/code&gt; section (including STS and SSO, when the profile uses them to resolve credentials) now use the profile's &lt;code&gt;endpoint_url&lt;/code&gt;, the same as profiles without a &lt;code&gt;services&lt;/code&gt; section.&lt;/li&gt;
-&lt;li&gt;All service and extension packages updated to require new Core&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
 </feed>
