@@ -1,31 +1,37 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>dotnet/efcore - Issues &amp; Pull Requests</title>
   <link href="https://github.com/dotnet/efcore" />
-  <updated>2026-12-20T02:50:05Z</updated>
+  <updated>2026-12-21T03:06:23Z</updated>
   <id>https://github.com/dotnet/efcore</id>
   <entry>
-    <title>dotnet/efcore - Issues &amp; Pull Requests - 2026-12-19</title>
-    <id>https://github.com/dotnet/efcore#2026-12-19</id>
+    <title>dotnet/efcore - Issues &amp; Pull Requests - 2026-12-20</title>
+    <id>https://github.com/dotnet/efcore#2026-12-20</id>
     <link href="https://github.com/dotnet/efcore" />
-    <updated>2026-12-20T02:50:05Z</updated>
+    <updated>2026-12-21T03:06:23Z</updated>
     <content type="html">&lt;section&gt;
   &lt;h2&gt;Issues&lt;/h2&gt;
   &lt;h3&gt;Created&lt;/h3&gt;
   &lt;ul&gt;
     &lt;li&gt;
       &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/issues/40071"&gt;SQL Server scaffolding ignores bound defaults (`CREATE DEFAULT` / `sp_bindefault`); column not configured as `ValueGeneratedOnAdd` #40071&lt;/a&gt;
+        &lt;a href="https://github.com/dotnet/efcore/issues/40075"&gt;SQLite: SaveChanges reports success but the row is lost when INSERT ... RETURNING cannot commit in rollback-journal mode (regression from 10.0) #40075&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/issues/40074"&gt;GroupBy: an aggregate over a collection navigation before an aggregate over a reference navigation fails to translate (regression in 11.0) #40074&lt;/a&gt;
       &lt;/div&gt;
       &lt;div&gt;&lt;/div&gt;
     &lt;/li&gt;
   &lt;/ul&gt;
 &lt;/section&gt;&lt;section&gt;
   &lt;h2&gt;PullRequests&lt;/h2&gt;
-  &lt;h3&gt;Created&lt;/h3&gt;
+  &lt;h3&gt;Updated&lt;/h3&gt;
   &lt;ul&gt;
     &lt;li&gt;
       &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/40073"&gt;Fix Select chained with another Select that returns an enumerable fails #40073&lt;/a&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/40008"&gt;Fix SQLite table rebuild bookkeeping for column names and renames #40008&lt;/a&gt;
       &lt;/div&gt;
       &lt;div&gt;community-contribution&lt;/div&gt;
     &lt;/li&gt;
@@ -37,66 +43,15 @@
     &lt;/li&gt;
     &lt;li&gt;
       &lt;div&gt;
+        &lt;a href="https://github.com/dotnet/efcore/pull/40047"&gt;Account for filtered unique indexes in FirstWithoutOrderByAndFilterWarning #40047&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div&gt;community-contribution&lt;/div&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;div&gt;
         &lt;a href="https://github.com/dotnet/efcore/pull/40070"&gt;Fix NullReferenceException when SetValues is used with a DTO containing a complex type #40070&lt;/a&gt;
       &lt;/div&gt;
       &lt;div&gt;community-contribution&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-  &lt;h3&gt;Updated&lt;/h3&gt;
-  &lt;ul&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39844"&gt;Translate composed projections over null-guarded DTOs #39844&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;community-contribution&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39593"&gt;Throw when same-named DbParameters are hard-coded in FromSql/SqlQuery SQL #39593&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;breaking-change, community-contribution&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/40068"&gt;Make internal APIs pubternal where they aren't private details #40068&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;community-contribution&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39928"&gt;Allow CLR properties named like the default temporal period properties #39928&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39914"&gt;Allow composing a converter to a collection with the JSON collection converter #39914&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39561"&gt;Translate primitive collections projected through set operations #39561&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;community-contribution&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39568"&gt;Add an `outputDir` setting to `.config/dotnet-ef.json` as the default `--output-dir` #39568&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;community-contribution&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/40048"&gt;Support dictionary initializers in precompiled queries #40048&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;community-contribution&lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div&gt;
-        &lt;a href="https://github.com/dotnet/efcore/pull/39974"&gt;Make ownerless owned-entity projection warning configurable #39974&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;div&gt;area-harness&lt;/div&gt;
     &lt;/li&gt;
   &lt;/ul&gt;
 &lt;/section&gt;</content>
