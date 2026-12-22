@@ -1,6 +1,466 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-21T03:07:18Z</updated>
+  <updated>2026-12-22T04:52:09Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
+  <entry>
+    <title>aws/aws-sdk-net - Releases - 2026-12-21</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-21</id>
+    <link href="https://github.com/aws/aws-sdk-net" />
+    <updated>2026-12-22T04:51:42Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.28.0"&gt;4.1.28.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h3&gt;4.1.28.0 (2026-12-21 19:09 UTC)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ConnectHealth (4.1.101.0)
+&lt;ul&gt;
+&lt;li&gt;Amazon Connect Health adds baseSectionsToInclude to CustomTemplate. A custom note template can now keep some or all standard sections of its base template and only give instructions for sections it rewrites or adds.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Continuum (4.1.102.0)
+&lt;ul&gt;
+&lt;li&gt;Adds optional accessToken to GitHubConfiguration in CreateIntegration for GitHub fine-grained access tokens. Adds optional sourceRepository to GetCodeFinding, ListCodeFindings, GetCodeIssue and ListCodeIssues. Enables tagging for Continuum environments and collectors.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Omics (4.1.101.0)
+&lt;ul&gt;
+&lt;li&gt;Adds the resourceDigestsUri field to GetRun, a presigned URL to a file that lists the digest of every input of a run started with parametersUri. Adds the parametersUri field to the per-run settings of StartRunBatch, so each run in a batch can read its parameters from a file in Amazon S3.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Route53Resolver (4.1.100.2)
+&lt;ul&gt;
+&lt;li&gt;Documentation updates for Route 53 Resolver on Outposts and DNS Firewall AutoAllowlist.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;SecurityHub (4.1.101.0)
+&lt;ul&gt;
+&lt;li&gt;Introducing AWS Security Hub Extended Auto Deployment, which lets you set up an Extended plan partner product and deploy its security capabilities to the accounts in your organization from Security Hub, with deployment status in one place.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;SecurityIR (4.1.101.0)
+&lt;ul&gt;
+&lt;li&gt;Update public SDK docs to remove internal comments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;WorkSpaces (4.1.101.0)
+&lt;ul&gt;
+&lt;li&gt;Adds SelectedSnapshotTimestamp to RestoreWorkspace and RebuildWorkspaces, so customers can restore or rebuild a WorkSpace from a specific snapshot. DescribeWorkspaceSnapshots now returns when each snapshot expires and how it differs from the current WorkSpace.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Core 4.1.100.3
+&lt;ul&gt;
+&lt;li&gt;Fixed concurrent Login credential refreshes for the same session failing with ObjectDisposedException, or calling Sign-In at the same time, after another refresh of an expired token failed.&lt;/li&gt;
+&lt;li&gt;Fixed SdkCache.Clear(cacheType), used by DynamoDB's Table.ClearTableCache, throwing InvalidOperationException when a matching cache had expired or was removed by a concurrent SdkCache.Clear().&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-21</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-21</id>
+    <link href="https://github.com/Azure/azure-sdk-for-net" />
+    <updated>2026-12-22T04:51:42Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.IotOperations_1.3.0"&gt;Azure.ResourceManager.IotOperations_1.3.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.3.0 (2026-12-17)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;p&gt;Upgraded to api-version 2026-10-01:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Added &lt;code&gt;IotOperationsInstanceData.SkuName&lt;/code&gt; and &lt;code&gt;IotOperationsInstanceSkuName&lt;/code&gt; to support configuring instance billing SKUs.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;DataflowGraphDestinationNodeSettings.OutputSchemaSettings&lt;/code&gt;, &lt;code&gt;DataflowGraphDestinationSchemaSettings&lt;/code&gt;, and &lt;code&gt;DataflowGraphDestinationSchemaSerializationFormat&lt;/code&gt; for configuring dataflow graph destination output schemas.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;CertManagerIssuerRef(CertManagerIssuerKind, string)&lt;/code&gt; constructor overload so &lt;code&gt;Group&lt;/code&gt; is optional.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerInstance_1.4.1"&gt;Azure.ResourceManager.ContainerInstance_1.4.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.4.1 (2026-12-12)&lt;/h2&gt;
+&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed JSON wire serialization of &lt;code&gt;ContainerInstanceAzureFileVolume.UserAssignedIdentityClientId&lt;/code&gt; to use &lt;code&gt;"userManagedIdentityClientId"&lt;/code&gt; per the &lt;code&gt;2026-07-01&lt;/code&gt; API specification while keeping the &lt;code&gt;UserAssignedIdentityClientId&lt;/code&gt; public property name backward-compatible.&lt;/li&gt;
+&lt;li&gt;Preserved the 1.4.0 optional parameter default values on the &lt;code&gt;[EditorBrowsable(EditorBrowsableState.Never)]&lt;/code&gt; &lt;code&gt;ArmContainerInstanceModelFactory&lt;/code&gt; compatibility overloads (&lt;code&gt;ContainerGroupData&lt;/code&gt;, &lt;code&gt;ContainerGroupProfileData&lt;/code&gt;, &lt;code&gt;NGroupData&lt;/code&gt;, and &lt;code&gt;NGroupPatch&lt;/code&gt;), and fixed the &lt;code&gt;ContainerGroupData&lt;/code&gt; compatibility overload to forward &lt;code&gt;containerGroupProvisioningState&lt;/code&gt; to &lt;code&gt;ProvisioningState&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ArmContainerInstanceModelFactory.ContainerGroupData&lt;/code&gt; (including the &lt;code&gt;[EditorBrowsable(EditorBrowsableState.Never)]&lt;/code&gt; &lt;code&gt;osType&lt;/code&gt; overload), &lt;code&gt;ContainerInstanceContainer&lt;/code&gt;, and &lt;code&gt;InitContainerDefinitionContent&lt;/code&gt; to populate every supplied value; several arguments were previously ignored.&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;SetTags&lt;/code&gt; and &lt;code&gt;SetTagsAsync&lt;/code&gt; on &lt;code&gt;ContainerGroupResource&lt;/code&gt;, &lt;code&gt;NGroupResource&lt;/code&gt;, &lt;code&gt;ContainerGroupProfileResource&lt;/code&gt;, and &lt;code&gt;ContainerGroupSandboxResource&lt;/code&gt; to replace tags with a single PUT instead of deleting the tag resource first.&lt;/li&gt;
+&lt;li&gt;Fixed subscription-scope &lt;code&gt;GetContainerGroups&lt;/code&gt;, &lt;code&gt;GetNGroups&lt;/code&gt;, &lt;code&gt;GetContainerGroupProfiles&lt;/code&gt;, and &lt;code&gt;GetContainerGroupSandboxes&lt;/code&gt; operations to honor &lt;code&gt;ArmClientOptions.SetApiVersion&lt;/code&gt; overrides instead of always sending &lt;code&gt;2026-07-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fixed async paging to honor cancellation tokens passed via &lt;code&gt;WithCancellation&lt;/code&gt; and updated &lt;code&gt;AsPages&lt;/code&gt; to accept relative continuation tokens.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Compute.BulkActions_1.2.0"&gt;Azure.ResourceManager.Compute.BulkActions_1.2.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0 (2026-12-16)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;p&gt;The following capabilities are new since the &lt;code&gt;1.1.0&lt;/code&gt; GA release and were introduced across the &lt;code&gt;1.2.0-beta.*&lt;/code&gt; releases:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Added support for bulk virtual machine creation through &lt;code&gt;LocationBasedBulkCreateResource&lt;/code&gt; and &lt;code&gt;LocationBasedBulkCreateCustomResource&lt;/code&gt;. Bulk creation supports shared VM configuration; custom bulk creation also supports explicit VM names or generated name prefixes and per-VM overrides.&lt;/li&gt;
+&lt;li&gt;Added availability-zone placement policies, included and excluded zones, and extended-location targeting, with per-VM placement overrides for custom bulk creation.&lt;/li&gt;
+&lt;li&gt;Added Spot VM configuration through &lt;code&gt;BulkActionVMProperties.Priority&lt;/code&gt;, &lt;code&gt;BillingMaxPrice&lt;/code&gt;, and &lt;code&gt;EvictionPolicy&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added get and list operations for bulk-create resources, long-running operation polling, pageable per-VM operation status, and resolved VM details for custom bulk creation.&lt;/li&gt;
+&lt;li&gt;Added capacity and placement recommendations for bulk start operations through &lt;code&gt;BulkActionExecutionParameterDetail.CapacityRecommendationSettings&lt;/code&gt;, of type &lt;code&gt;BulkActionCapacityRecommendationSettings&lt;/code&gt;. When a VM fails to start due to an allocation failure, recommendations are returned in &lt;code&gt;ComputeBulkOperationDetails.CapacityRecommendation&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added optional VM guest-agent health verification after a start operation through &lt;code&gt;BulkActionExecutionParameterDetail.ShouldVerifyVmAgentHealth&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;BulkActionExecutionParameterDetail.AdditionalCreateParameters&lt;/code&gt; for supplying additional create configuration.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;p&gt;The following changes affect preview APIs available in the &lt;code&gt;1.2.0-beta.*&lt;/code&gt; releases:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed scheduled-action and occurrence APIs and their associated models from this release.&lt;/li&gt;
+&lt;li&gt;Removed &lt;code&gt;BulkReimageOperation&lt;/code&gt;, &lt;code&gt;BulkListOperationErrors&lt;/code&gt;, and &lt;code&gt;BulkAcknowledgeOperationErrors&lt;/code&gt;, their asynchronous counterparts, and their associated models from this release.&lt;/li&gt;
+&lt;li&gt;Removed delete and cancel operations from &lt;code&gt;LocationBasedBulkCreateResource&lt;/code&gt; and &lt;code&gt;LocationBasedBulkCreateCustomResource&lt;/code&gt;, and removed &lt;code&gt;Tags&lt;/code&gt; from &lt;code&gt;LocationBasedBulkCreateData&lt;/code&gt; and &lt;code&gt;LocationBasedBulkCreateCustomData&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed the single-argument constructors and the &lt;code&gt;Resources&lt;/code&gt; setters from &lt;code&gt;ExecuteStartContent&lt;/code&gt;, &lt;code&gt;ExecuteDeallocateContent&lt;/code&gt;, &lt;code&gt;ExecuteHibernateContent&lt;/code&gt;, and &lt;code&gt;ExecuteDeleteContent&lt;/code&gt;. Supply both &lt;code&gt;executionParameters&lt;/code&gt; and &lt;code&gt;resources&lt;/code&gt; when constructing these models.&lt;/li&gt;
+&lt;li&gt;Removed the &lt;code&gt;ResourcesWithContext&lt;/code&gt; properties from the execute-content models and the &lt;code&gt;ResourceWithContext&lt;/code&gt; and &lt;code&gt;ResourcesWithContext&lt;/code&gt; models. Use &lt;code&gt;UserRequestResources&lt;/code&gt; through the execute-content models' &lt;code&gt;Resources&lt;/code&gt; property instead.&lt;/li&gt;
+&lt;li&gt;Updated the corresponding &lt;code&gt;ArmComputeBulkActionsModelFactory&lt;/code&gt; methods to reflect the removed models and properties.&lt;/li&gt;
+&lt;li&gt;Replaced BulkActions-specific image, security, additional capabilities, Windows configuration, and network profile models with shared Compute models. The shared Windows configuration uses closed enums for WinRM protocol and unattended settings.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;BulkActionVMProperties&lt;/code&gt; now uses Compute's &lt;code&gt;VirtualMachineStorageProfile&lt;/code&gt;, &lt;code&gt;VirtualMachineOSDisk&lt;/code&gt;, &lt;code&gt;VirtualMachineDataDisk&lt;/code&gt;, &lt;code&gt;VirtualMachineOSProfile&lt;/code&gt;, and &lt;code&gt;CapacityReservationProfile&lt;/code&gt;. Use &lt;code&gt;CapacityReservation.CapacityReservationGroupId&lt;/code&gt; and &lt;code&gt;OSProfile.RequireGuestProvisionSignal&lt;/code&gt; in place of the previous flattened or renamed properties. Disk caching and OS type now use Compute's closed &lt;code&gt;CachingType&lt;/code&gt; and &lt;code&gt;SupportedOperatingSystemType&lt;/code&gt; enums.&lt;/li&gt;
+&lt;li&gt;Bulk-create requests also use the shared Compute priority and eviction enums, scheduled events profile, and existing NIC reference. Set &lt;code&gt;VirtualMachineNetworkInterfaceReference.Primary&lt;/code&gt; directly instead of &lt;code&gt;NetworkInterfaceReference.Properties.IsPrimary&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed local bulk-create enum types to use singular names.&lt;/li&gt;
+&lt;li&gt;Bulk-create security profiles now use Compute's &lt;code&gt;Azure.ResourceManager.Compute.Models.UefiSettings&lt;/code&gt;. Set &lt;code&gt;IsVirtualTpmEnabled&lt;/code&gt; on that type instead of &lt;code&gt;IsVTpmEnabled&lt;/code&gt; on the former BulkActions model.&lt;/li&gt;
+&lt;li&gt;Renamed bulk-create per-VM operation-status methods to &lt;code&gt;GetVirtualMachineOperationStatuses&lt;/code&gt; and &lt;code&gt;GetVirtualMachineOperationStatusesAsync&lt;/code&gt;. The separate subscription extensions &lt;code&gt;GetAsyncOperationStatus&lt;/code&gt;, &lt;code&gt;GetBulkCreateAsyncOperationStatus&lt;/code&gt;, and their &lt;code&gt;Async&lt;/code&gt; variants are now internal. Use the &lt;code&gt;ArmOperation&lt;/code&gt; returned by create or update to track completion.&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;Placement&lt;/code&gt; property on &lt;code&gt;LocationBasedBulkCreateData&lt;/code&gt;, &lt;code&gt;LocationBasedBulkCreateCustomData&lt;/code&gt;, and &lt;code&gt;BulkCreateCustomOverride&lt;/code&gt; now uses Compute's &lt;code&gt;VirtualMachinePlacement&lt;/code&gt; instead of &lt;code&gt;BulkActionsVirtualMachinePlacement&lt;/code&gt;. &lt;code&gt;ZonePlacementPolicy&lt;/code&gt; is a &lt;code&gt;string&lt;/code&gt; instead of &lt;code&gt;ZonePlacementPolicyType&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;Identity&lt;/code&gt; property on bulk-create request data and per-VM overrides now uses &lt;code&gt;Azure.ResourceManager.Models.ManagedServiceIdentity&lt;/code&gt; instead of &lt;code&gt;VirtualMachineIdentity&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Several properties now use SDK types instead of strings. For example, &lt;code&gt;CapacityReservation.CapacityReservationGroupId&lt;/code&gt; uses &lt;code&gt;ResourceIdentifier&lt;/code&gt;, &lt;code&gt;WinRMListener.CertificateUri&lt;/code&gt; uses &lt;code&gt;Uri&lt;/code&gt;, capacity recommendation &lt;code&gt;DesiredLocations&lt;/code&gt; uses &lt;code&gt;IList&amp;lt;AzureLocation&amp;gt;&lt;/code&gt;, and &lt;code&gt;CapacityRecommendationPlacementScore.Region&lt;/code&gt; uses &lt;code&gt;AzureLocation?&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated the client to target the stable service API version &lt;code&gt;2026-10-16&lt;/code&gt; instead of &lt;code&gt;2026-10-06-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Bulk-create requests send &lt;code&gt;SystemAssigned, UserAssigned&lt;/code&gt; for combined managed identities so that VMs receive both identities.&lt;/li&gt;
+&lt;li&gt;BulkActions leaves VM-profile validation to the service. A property or enum value exposed on a shared Compute type is not necessarily supported by the BulkActions API.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerRegistry_1.5.0"&gt;Azure.ResourceManager.ContainerRegistry_1.5.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.5.0 (2026-12-15)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated the default API version to &lt;code&gt;2026-11-01&lt;/code&gt; for the stable release.&lt;/li&gt;
+&lt;li&gt;Added stable support for regional registry endpoints and IPv4/IPv6 dual-stack connectivity.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed &lt;code&gt;ConnectedRegistryData.Mode&lt;/code&gt; so values assigned on request models are serialized to &lt;code&gt;properties.mode&lt;/code&gt; and values returned by the service are deserialized into &lt;code&gt;Mode&lt;/code&gt; (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;CheckContainerRegistryNameAvailability&lt;/code&gt; to honor &lt;code&gt;ArmClientOptions.SetApiVersion(ContainerRegistryResource.ResourceType, ...)&lt;/code&gt; again (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ContainerRegistryImportSource.RegistryAddress&lt;/code&gt; to accept and serialize bare hostnames such as &lt;code&gt;"mcr.microsoft.com"&lt;/code&gt; and preserve absolute addresses as written. Assigning a bare hostname threw &lt;code&gt;UriFormatException&lt;/code&gt; in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; and &lt;code&gt;1.5.0-beta.4&lt;/code&gt;, and serializing it threw &lt;code&gt;InvalidOperationException&lt;/code&gt; in &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ContainerRegistryPrivateLinkResourceData.RequiredZoneNames&lt;/code&gt; and &lt;code&gt;RequiredMembers&lt;/code&gt; to return an empty list instead of throwing &lt;code&gt;NullReferenceException&lt;/code&gt; or returning &lt;code&gt;null&lt;/code&gt; when &lt;code&gt;properties&lt;/code&gt; is omitted or all optional factory arguments are null (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ContainerRegistryWebhookCreateOrUpdateContent&lt;/code&gt; serialization throwing &lt;code&gt;NullReferenceException&lt;/code&gt; when &lt;code&gt;ServiceUri&lt;/code&gt; is not set (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed preview-only archive, archive-version, import/export-pipeline, and pipeline-run APIs. Applications using these features must continue using &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed preview-only cache-rule managed identities and additional authentication models, including Google Artifact Registry, AWS Elastic Container Registry, and Microsoft Entra federated identity credential authentication. Applications using these features must continue using &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed preview-only connected-registry managed identities, synchronization results and triggers, authentication-type settings, and disk-capacity properties. The stable API retains token-based synchronization.&lt;/li&gt;
+&lt;li&gt;Removed preview-only soft-delete policy, metadata-search, and writable-cache repository settings. Applications using these settings must continue using &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;The default &lt;code&gt;2026-11-01&lt;/code&gt; API version does not define the four domain-name-label-scope members shipped in &lt;code&gt;1.4.0&lt;/code&gt; (&lt;code&gt;ContainerRegistryData.AutoGeneratedDomainNameLabelScope&lt;/code&gt;, &lt;code&gt;ContainerRegistryNameAvailabilityContent.ResourceGroupName&lt;/code&gt;, &lt;code&gt;ContainerRegistryNameAvailabilityContent.AutoGeneratedDomainNameLabelScope&lt;/code&gt;, and &lt;code&gt;ContainerRegistryNameAvailableResult.AvailableLoginServerName&lt;/code&gt;). These members remain available for compatibility; if you still need domain-name-label scope, configure &lt;code&gt;ArmClientOptions.SetApiVersion(ContainerRegistryResource.ResourceType, "2025-11-01")&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CosmosDB_1.6.0"&gt;Azure.ResourceManager.CosmosDB_1.6.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.6.0 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded the default API version to &lt;code&gt;2026-07-15&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;BackupRetentionLockExpiresOn&lt;/code&gt; to account backup policies.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;IsPerPartitionAutomaticFailoverEnabled&lt;/code&gt; to account data, create/update content, and patches.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;CosmosDBThroughputBucket&lt;/code&gt; and &lt;code&gt;ThroughputBuckets&lt;/code&gt; to throughput settings.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed APIs introduced only in preview releases that are not available in the stable &lt;code&gt;2026-07-15&lt;/code&gt; API version.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.HybridCompute_1.2.0"&gt;Azure.ResourceManager.HybridCompute_1.2.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded api-version from &lt;code&gt;2026-07-15&lt;/code&gt; to &lt;code&gt;2026-09-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;VmApplicationResource&lt;/code&gt;, &lt;code&gt;VmApplicationCollection&lt;/code&gt;, and &lt;code&gt;VmApplicationData&lt;/code&gt; to manage VM applications on hybrid machines, accessible via &lt;code&gt;HybridComputeMachineResource.GetVmApplications()&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ShouldTreatFailureAsDeploymentFailure&lt;/code&gt; to &lt;code&gt;VmApplicationProperties&lt;/code&gt; and &lt;code&gt;VmApplicationUpdateProperties&lt;/code&gt; to control whether an application operation failure causes the deployment to fail.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ClientPublicKey&lt;/code&gt; property to &lt;code&gt;HybridComputeMachinePatch&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;TpmTransition&lt;/code&gt; value to &lt;code&gt;HybridComputeIdentityKeyStore&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.MachineLearning_1.4.0"&gt;Azure.ResourceManager.MachineLearning_1.4.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.4.0 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded API version from &lt;code&gt;2026-07-01&lt;/code&gt; to &lt;code&gt;2026-09-01&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded dependent &lt;code&gt;Azure.Core&lt;/code&gt; to &lt;code&gt;1.65.0&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.FrontDoor_1.5.0"&gt;Azure.ResourceManager.FrontDoor_1.5.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.5.0 (2026-12-12)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded API version to &lt;code&gt;2026-04-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;DisplayName&lt;/code&gt;, &lt;code&gt;Status&lt;/code&gt;, and &lt;code&gt;ManagedRuleSetStatus&lt;/code&gt; to &lt;code&gt;ManagedRuleSetDefinition&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ParanoiaLevel&lt;/code&gt; and &lt;code&gt;FrontDoorParanoiaLevel&lt;/code&gt; to &lt;code&gt;ManagedRuleDefinition&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;Asn&lt;/code&gt; and &lt;code&gt;JA4&lt;/code&gt; values to &lt;code&gt;FrontDoorWebApplicationFirewallPolicyGroupByVariableName&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Regenerated the SDK from TypeSpec after simplifying Front Door C# customizations while preserving the existing public API surface and serialization behavior.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Confluent_1.3.0-beta.4"&gt;Azure.ResourceManager.Confluent_1.3.0-beta.4&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.3.0-beta.4 (2026-12-17)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded the service API version to &lt;code&gt;2026-12-10-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ConfluentOfferDetail.SaasResourceId&lt;/code&gt; (&lt;code&gt;ResourceIdentifier&lt;/code&gt;) and the corresponding &lt;code&gt;ArmConfluentModelFactory.ConfluentOfferDetail&lt;/code&gt; parameter for the ARM SaaS resource ID.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Dell.Storage_1.1.0-beta.1"&gt;Azure.ResourceManager.Dell.Storage_1.1.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.1.0-beta.1 (2026-12-16)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated the default service API version for &lt;code&gt;Dell.Storage&lt;/code&gt; to &lt;code&gt;2026-03-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;DellFileSystemResource.GetLatestLinkedSaas&lt;/code&gt; and &lt;code&gt;DellFileSystemResource.GetLatestLinkedSaasAsync&lt;/code&gt; operations along with the &lt;code&gt;DellFileSystemLatestLinkedSaasResult&lt;/code&gt; model (&lt;code&gt;SaasResourceId&lt;/code&gt; and &lt;code&gt;IsHiddenSaas&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Added a parameterless constructor and the &lt;code&gt;SaasResourceId&lt;/code&gt; (&lt;code&gt;ResourceIdentifier&lt;/code&gt;) property to &lt;code&gt;DellFileSystemMarketplaceDetails&lt;/code&gt;, making &lt;code&gt;PlanId&lt;/code&gt;, &lt;code&gt;OfferId&lt;/code&gt;, and &lt;code&gt;PlanName&lt;/code&gt; optional while preserving the existing constructor overload.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ArmDellStorageModelFactory.DellFileSystemLatestLinkedSaasResult&lt;/code&gt; and updated &lt;code&gt;ArmDellStorageModelFactory.DellFileSystemMarketplaceDetails&lt;/code&gt; to support &lt;code&gt;saasResourceId&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>DataDog/dd-trace-dotnet - Releases - 2026-12-21</title>
+    <id>https://github.com/DataDog/dd-trace-dotnet#2026-12-21</id>
+    <link href="https://github.com/DataDog/dd-trace-dotnet" />
+    <updated>2026-12-22T04:51:44Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/DataDog/dd-trace-dotnet/releases/tag/v3.61.0"&gt;3.61.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;Summary&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[Tracer] Activity integration improvements&lt;/li&gt;
+&lt;li&gt;[CI Visibility] Fixes for code-coverage rewriter&lt;/li&gt;
+&lt;li&gt;[ASM] Add API Security normalized route tag&lt;/li&gt;
+&lt;li&gt;[Continuous Profiler] Various performance improvements and bug fixes&lt;/li&gt;
+&lt;li&gt;[Debugger] Various performance improvements and bug fixes&lt;/li&gt;
+&lt;li&gt;[Serverless] Update Datadog.Serverless.Compat to 1.13.0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Changes&lt;/h2&gt;
+&lt;h3&gt;Tracer&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fix manual-only &lt;code&gt;TracerSettings&lt;/code&gt; fallback defaults (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6609735768" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9819" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9819/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9819"&gt;#9819&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Require explicit opt-in for OTLP APM RED metrics computation (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6232196996" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9628" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9628/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9628"&gt;#9628&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Remove some &lt;code&gt;Activity&lt;/code&gt; duck-type boxing (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6698432555" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9848" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9848/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9848"&gt;#9848&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Optimise OTel ResourceAttributeProcessor  (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6794620179" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9910" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9910/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9910"&gt;#9910&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;Activity&lt;/code&gt; telemetry for missed Stops and ID formats (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6845323839" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9939" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9939/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9939"&gt;#9939&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;CI Visibility&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[CI Visibility] Stop coverage rewrites from chaining path-lock waits (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6999303353" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10014" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10014/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10014"&gt;#10014&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[CI Visibility] Drop per-test coverage after an uninstrumented assembly loads (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6999308891" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10015" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10015/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10015"&gt;#10015&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;ASM&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[ASM] Add the API Security normalized route tag for ASP.NET Core (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6083808809" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9552" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9552/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9552"&gt;#9552&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[IAST] Bound hardcoded secrets buffer and catch analyzer exceptions (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6894113896" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9972" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9972/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9972"&gt;#9972&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[IAST] Trim weak hash/cipher algorithm config entries (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6921530057" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9988" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9988/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9988"&gt;#9988&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[IAST] Resolve stack source info only for vulnerabilities kept by deduplication (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6927187284" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9990" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9990/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9990"&gt;#9990&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Continuous Profiler&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[Profiler] Disable signal-based profiling for .NET Finalizer on .NET 8 Linux ARM64 (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6741940063" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9867" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9867/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9867"&gt;#9867&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Stop queuing allocation samples when only live heap profiling is enabled (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6751400578" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9879" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9879/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9879"&gt;#9879&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Fix duplicate export heartbeat metric and null metadata check in GetInfoJson (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6772728794" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9897" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9897/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9897"&gt;#9897&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Refactor SsiManagerTest with fixture, bounded polling, and idiomatic assertions (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6775064803" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9901" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9901/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9901"&gt;#9901&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Remove sleep races and Sample::ValuesCount pollution in collector and provider tests (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6776865280" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9903" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9903/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9903"&gt;#9903&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Do not count failed allocations in the allocation profile (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6796277355" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9912" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9912/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9912"&gt;#9912&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Deduplicate ReferenceChainTest setup with a shared fixture (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6802727580" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9922" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9922/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9922"&gt;#9922&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Consolidate configuration tests with ScopedEnvVar and TEST_P tables (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6802837591" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9923" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9923/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9923"&gt;#9923&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Limit the clang-tidy report to the profiler code (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6850776165" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9948" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9948/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9948"&gt;#9948&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Initialize the members that are read before they are set (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6855639624" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9953" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9953/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9953"&gt;#9953&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Fix overflows found by static analysis and remove the operational metrics (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6855757180" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9954" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9954/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9954"&gt;#9954&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Prevent duplicate Windows x64 thread resumes (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6916434889" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9981" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9981/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9981"&gt;#9981&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Release leftover Windows x64 suspend before resampling (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6918276348" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9983" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9983/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9983"&gt;#9983&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Reserve the laptop for reference-chain measurements (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6965652327" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10003" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10003/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10003"&gt;#10003&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Exercise .NET 11 runtime async in profiler samples (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6969434357" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10004" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10004/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10004"&gt;#10004&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Separate forced reference-chain walks from live admission (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6980547879" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10006" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10006/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10006"&gt;#10006&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Compare reference trees and verify per-root paths with an independent oracle (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6980642267" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10007" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10007/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10007"&gt;#10007&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Wait for _pLoopThread publication before sampling (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7009775147" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10020" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10020/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10020"&gt;#10020&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Fix the Windows StackSamplerLoop test after the constructor change (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7051495774" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10033" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10033/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10033"&gt;#10033&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Profiler] Handle Agent rejections of ETW registration and unregistration (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7075983866" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10047" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10047/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10047"&gt;#10047&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Debugger&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[Debugger] Surface C# local functions in symbol database under their source name (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6039023155" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9518" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9518/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9518"&gt;#9518&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] Remove the unused adaptive cache (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6076849504" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9543" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9543/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9543"&gt;#9543&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] DEBUG-6536 Check the probe's rate first and skip known-dropped conditional probes (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6695716802" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9845" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9845/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9845"&gt;#9845&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] DEBUG-2606 Serialize primitive arrays without boxing (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6713410635" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9850" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9850/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9850"&gt;#9850&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] DEBUG-6463 Begin async span probes only on a call's first MoveNext (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6713410809" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9851" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9851/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9851"&gt;#9851&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] DEBUG-4673 Apply maxReferenceDepth to nested collections (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6713414594" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9852" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9852/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9852"&gt;#9852&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] DEBUG-4009 Stop tagging a captured frame with a no-capture reason in Exception Replay (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6713421845" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9854" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9854/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9854"&gt;#9854&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] Capture values by their runtime type and don't run customer exception overrides (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6766856284" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9894" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9894/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9894"&gt;#9894&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] Avoid IndexOutOfRangeException for short state machine field names (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6849412895" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9944" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9944/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9944"&gt;#9944&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Debugger] Limit the matches Regex timeout to a few values on .NET 6+ (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6901171467" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9978" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9978/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9978"&gt;#9978&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Serverless&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[Azure Functions] Skip Git metadata extraction in isolated Azure Functions host processes (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6801888152" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9921" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9921/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9921"&gt;#9921&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Serverless] Bump Datadog.Serverless.Compat to 1.13.0 (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7010042070" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10021" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10021/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10021"&gt;#10021&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[Tracer] Reject non-lowercase-hex version in W3C traceparent parsing (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6771842578" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9896" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9896/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9896"&gt;#9896&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Fix a couple of minor ActivityHandler bugs (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6897443609" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9975" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9975/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9975"&gt;#9975&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Miscellaneous&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[Profiler] Add the fault address and loaded modules to Linux crash reports (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6795910308" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9911" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9911/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9911"&gt;#9911&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[SCA] Report the core library file version as runtime_version in telemetry (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6921528057" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9987" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9987/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9987"&gt;#9987&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Revert "[SCA] Report the core library file version as runtime_version in telemetry" (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7133709953" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10067" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10067/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10067"&gt;#10067&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Build / Test&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fix flake in Activity tests (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7051161998" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10032" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10032/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10032"&gt;#10032&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Fix broken Sqlite integration tests in .NET Core 3.0 (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6891376791" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9970" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9970/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9970"&gt;#9970&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Benchmarks] Migrate macrobenchmarks into the repo (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6625878908" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9828" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9828/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9828"&gt;#9828&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Update and test newer System.Data.SQLite (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6768775326" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9895" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9895/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9895"&gt;#9895&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Use restored NuGet cache for managed unit tests (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6798996659" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9919" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9919/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9919"&gt;#9919&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Test Package Versions Bump] Updating package versions (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6819765976" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9930" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9930/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9930"&gt;#9930&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Smoke Test Docker Image Bump] Updating docker image tags (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6835210957" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9934" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9934/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9934"&gt;#9934&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Fix flake in hangfire tests (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6842961995" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9936" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9936/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9936"&gt;#9936&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Benchmarks] Narrow flaky quarantine to detected benchmarks, comment on allocated_mem only (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6843150567" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9937" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9937/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9937"&gt;#9937&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Build] Check that the test agent receives a profile in the smoke tests (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6867558202" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9960" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9960/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9960"&gt;#9960&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Test Package Versions Bump] Updating package versions (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6884495284" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9968" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9968/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9968"&gt;#9968&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Run native unit tests on Linux arm64 (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6896445130" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9973" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9973/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9973"&gt;#9973&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Run gRPC and RabbitMQ integration tests with the OTel bridge enabled (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6896908615" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9974" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9974/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9974"&gt;#9974&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[CI] Stop leftover sample processes before the profiler Windows benchmarks (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6898280091" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9976" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9976/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9976"&gt;#9976&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Fix CI restore failure by updating System.Text.Json (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6920854850" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9986" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9986/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9986"&gt;#9986&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Double number of prs to end code freeze on (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6921847545" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9989" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9989/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9989"&gt;#9989&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[CI] Remove the macOS job from the tracer CppCheck stage (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6928408167" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9991" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9991/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9991"&gt;#9991&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Build Windows smoke test agent on ltsc2025 (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6928852058" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9992" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9992/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9992"&gt;#9992&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Stop uploading .nupkg archives in working-directory artifacts (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6941627786" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9996" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9996/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9996"&gt;#9996&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[CI] Keep the inherited NU1901-1904 suppression in projects that set their own NoWarn (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6947605047" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9999" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9999/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9999"&gt;#9999&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Swap pools and bump the docker version used in some tests (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6948679322" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10000" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10000/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10000"&gt;#10000&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Test Package Versions Bump] Updating package versions (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6973366052" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10005" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10005/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10005"&gt;#10005&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Smoke Test Docker Image Bump] Updating docker image tags (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6989300343" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10010" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10010/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10010"&gt;#10010&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[Benchmarks] Add missing macrobenchmark SLOs and modify stale ones (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7029229566" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10025" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10025/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10025"&gt;#10025&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Fix swapped NuGet version comments (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7030846280" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10028" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10028/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10028"&gt;#10028&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Bump windows docker image (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7034070369" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10029" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10029/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10029"&gt;#10029&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Restore legacy Serilog test coverage on modern .NET (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7099893961" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10052" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10052/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10052"&gt;#10052&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Add a review rule for recording calculated configuration telemetry (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6766707816" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9893" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9893/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9893"&gt;#9893&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;[DSM] Fix flaky AWS SQS DSM test by waiting for agent discovery (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6843207631" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/9938" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/9938/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/9938"&gt;#9938&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://github.com/DataDog/dd-trace-dotnet/compare/v3.60.0...v3.61.0"&gt;Changes since 3.60.0&lt;/a&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>StackExchange/StackExchange.Redis - Releases - 2026-12-21</title>
+    <id>https://github.com/StackExchange/StackExchange.Redis#2026-12-21</id>
+    <link href="https://github.com/StackExchange/StackExchange.Redis" />
+    <updated>2026-12-22T04:52:06Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/4.0.0-rc2"&gt;4.0.0-rc2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;The second release candidate of StackExchange.Redis 4.0. This is a pre-release: please try it, and &lt;a href="https://github.com/seredis/StackExchange.Redis/issues"&gt;report what you find&lt;/a&gt;. The current stable release is &lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/3.6.0"&gt;3.6.0&lt;/a&gt;. Upgrading from 3.x still needs no code changes; see &lt;strong&gt;&lt;a href="https://seredis.dev/Upgrading" rel="nofollow"&gt;Upgrading to 4.0&lt;/a&gt;&lt;/strong&gt;, and the &lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/4.0.0-rc1"&gt;rc1 notes&lt;/a&gt; for everything 4.0 brings.&lt;/p&gt;
+&lt;h2&gt;What's new since rc1&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Blocking commands, on leased connections (experimental, &lt;a href="https://seredis.dev/exp/SER104" rel="nofollow"&gt;SER104&lt;/a&gt;).&lt;/strong&gt; &lt;code&gt;BLPOP&lt;/code&gt;, &lt;code&gt;BRPOP&lt;/code&gt;, &lt;code&gt;BLMPOP&lt;/code&gt;, &lt;code&gt;BLMOVE&lt;/code&gt;, &lt;code&gt;BZPOPMIN&lt;/code&gt;/&lt;code&gt;BZPOPMAX&lt;/code&gt;, &lt;code&gt;BZMPOP&lt;/code&gt;, and &lt;code&gt;XREAD&lt;/code&gt;/&lt;code&gt;XREADGROUP ... BLOCK&lt;/code&gt; are now available, as &lt;code&gt;Blocking*&lt;/code&gt; methods on the groups (&lt;code&gt;db.Lists.BlockingLeftPopAsync(keys, timeout)&lt;/code&gt; and so on). Each call runs on a dedicated connection taken from a small pool per server, so the shared connection never waits on one. The timeout is the server's block time, which you choose; a server-side timeout is a null or empty result, not an exception, and the &lt;code&gt;CancellationToken&lt;/code&gt; is the way out early. See &lt;a href="https://seredis.dev/Groups#blocking-commands" rel="nofollow"&gt;Blocking commands&lt;/a&gt;. Fixes &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="2900000040" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/2854" data-hovercard-type="issue" data-hovercard-url="/seredis/StackExchange.Redis/issues/2854/hovercard" href="https://github.com/seredis/StackExchange.Redis/issues/2854"&gt;#2854&lt;/a&gt;.
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;LeaseConnectionAsync&lt;/code&gt;&lt;/strong&gt; gives you such a connection for as long as you hold it, with &lt;code&gt;WaitAsync&lt;/code&gt; (&lt;code&gt;WAIT&lt;/code&gt;) and &lt;code&gt;WaitAofAsync&lt;/code&gt; (&lt;code&gt;WAITAOF&lt;/code&gt;) on it, and every group method working through it. Extension libraries use it to add their own blocking commands; see &lt;a href="https://seredis.dev/Extending" rel="nofollow"&gt;Extending the client&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;ConfigurationOptions.MaxLeasedConnections&lt;/code&gt;&lt;/strong&gt; (&lt;code&gt;maxLeased=&lt;/code&gt;) caps the pool, defaulting to 5 per server; &lt;code&gt;0&lt;/code&gt; turns leasing off.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Library identity for libraries built on this one&lt;/strong&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="8688195" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/discussions/2937" data-hovercard-type="discussion" data-hovercard-url="/seredis/StackExchange.Redis/discussions/2937/hovercard" href="https://github.com/seredis/StackExchange.Redis/discussions/2937"&gt;#2937&lt;/a&gt;): &lt;code&gt;ClientLibrary&lt;/code&gt; and &lt;code&gt;TryAddLibrary&lt;/code&gt; (or &lt;code&gt;DefaultOptionsProvider.AdditionalLibraries&lt;/code&gt;) report a library beside this one in &lt;code&gt;CLIENT SETINFO&lt;/code&gt;, for example &lt;code&gt;lib-name SE.Redis/NRedisStack&lt;/code&gt; and &lt;code&gt;lib-ver 4.0.0/1.2.0&lt;/code&gt;, on every connection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;For extension libraries&lt;/strong&gt;, from porting NRedisStack onto the groups:
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;Compose(...)&lt;/code&gt; can be returned from a helper method;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;SendAsync(ref RespRequestFrame)&lt;/code&gt; with no result type;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;ReadOnlyLease&amp;lt;T&amp;gt;.Rent(length, out Span&amp;lt;T&amp;gt;)&lt;/code&gt;, so a library can return leases of its own element types;&lt;/li&gt;
+&lt;li&gt;inbuilt handlers for &lt;code&gt;RedisResult&lt;/code&gt;, &lt;code&gt;double[]&lt;/code&gt; and &lt;code&gt;ReadOnlyLease&amp;lt;double&amp;gt;&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;[AsciiHash]&lt;/code&gt; parsers keep a &lt;code&gt;scoped&lt;/code&gt; input;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;WithServerFor(key, flags)&lt;/code&gt; pins a context to the server a key routes to, for commands that must follow each other there (such as RediSearch cursors). &lt;code&gt;RedisKey.Null&lt;/code&gt; is now public.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sentinel docs:&lt;/strong&gt; a new &lt;a href="https://seredis.dev/Sentinel" rel="nofollow"&gt;Sentinel&lt;/a&gt; page, covering connecting, failover, reading from replicas, and the ACL permissions a client needs. Six other docs issues are fixed in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7136985523" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3536" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3536/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3536"&gt;#3536&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Concurrent throughput under virtualisation.&lt;/strong&gt; rc1 checked an empty &lt;code&gt;ConcurrentDictionary&lt;/code&gt; with &lt;code&gt;IsEmpty&lt;/code&gt; on every routed command, and &lt;code&gt;IsEmpty&lt;/code&gt; on an empty dictionary takes all of its locks. On bare metal that cost a few percent more CPU per operation. In a VM (such as Docker Desktop), 64 concurrent callers ran at around a third of the alpha's throughput. That check, and three like it, are fixed, and throughput is back to the alpha's figures.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;An error inside an aggregate reply&lt;/strong&gt; (for example a Lua script returning &lt;code&gt;{1, redis.error_reply('boom')}&lt;/code&gt;) reads as an error element again, as it did in 2.x, rather than failing the whole &lt;code&gt;RedisResult&lt;/code&gt; with &lt;code&gt;InvalidOperationException&lt;/code&gt;. This has been broken since 3.0.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Batches and transactions&lt;/strong&gt; honour &lt;code&gt;ConfigurationOptions.RequestBufferPool&lt;/code&gt; for large requests, and no longer rent a buffer per small command.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;lib-ver&lt;/code&gt; is no longer sent when &lt;code&gt;SetClientLibrary&lt;/code&gt; is off.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;What to check when you upgrade from rc1&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Keys named in replies through a key prefix&lt;/strong&gt; now come back without the prefix. On a database with a key prefix (&lt;code&gt;WithKeyPrefix&lt;/code&gt;, or a prefixed context), the &lt;code&gt;Key&lt;/code&gt; of a multi-key pop (&lt;code&gt;LMPOP&lt;/code&gt;, &lt;code&gt;ZMPOP&lt;/code&gt;, and their blocking forms) and of each stream in a multi-stream &lt;code&gt;StreamRead&lt;/code&gt;/&lt;code&gt;StreamReadGroup&lt;/code&gt; is now the key as you named it. 3.x and rc1 included the prefix, so code that strips it itself, or compares against the prefixed key, needs to stop. On the zero-copy stream reply, &lt;code&gt;RespNamedStream.Name&lt;/code&gt; is still the raw wire value; the new &lt;code&gt;RespNamedStream.Key&lt;/code&gt; is the stripped key.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Doubles are sent as the shortest text that reads back exactly,&lt;/strong&gt; rather than as G17. &lt;code&gt;0.7&lt;/code&gt; goes out as &lt;code&gt;0.7&lt;/code&gt;, not &lt;code&gt;0.69999999999999996&lt;/code&gt;. Each value is still exactly the same number to the server; what changes is the stored text of a double written as a string value, such as with &lt;code&gt;SET&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Library-name suffixes are sorted ordinally,&lt;/strong&gt; not by the current culture, so &lt;code&gt;lib-name&lt;/code&gt; no longer depends on the machine's locale. For example, ASP.NET Core's suffixes now read &lt;code&gt;SE.Redis-DC-aspnet&lt;/code&gt; everywhere.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Experimental APIs&lt;/h2&gt;
+&lt;p&gt;New in this release: &lt;a href="https://seredis.dev/exp/SER104" rel="nofollow"&gt;SER104&lt;/a&gt;, leased connections and the blocking commands. The rest are as in rc1.&lt;/p&gt;
+&lt;h2&gt;The changes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Docs quick wins: a Sentinel page, and fixes for six docs issues (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7136985523" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3536" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3536/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3536"&gt;#3536&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;4.0.0-rc2: a per-command lock regression, extension-library papercuts, library identity, nested errors in &lt;code&gt;RedisResult&lt;/code&gt;, and shorter doubles on the wire (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7122321902" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3535" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3535/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3535"&gt;#3535&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Copy small batched requests into the operation, and honour &lt;code&gt;RequestBufferPool&lt;/code&gt; for batches (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7153131096" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3538" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3538/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3538"&gt;#3538&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Leased connections and blocking commands (SER104) (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7156695410" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3539" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3539/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3539"&gt;#3539&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Version offset for 4.0.0-rc2 (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7162579288" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3540" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3540/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3540"&gt;#3540&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/seredis/StackExchange.Redis/compare/4.0.0-rc1...4.0.0-rc2"&gt;&lt;tt&gt;4.0.0-rc1...4.0.0-rc2&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
 </feed>

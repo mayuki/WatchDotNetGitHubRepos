@@ -1,6 +1,210 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>Azure/azure-sdk-for-net - Releases</title>
   <link href="https://github.com/Azure/azure-sdk-for-net" />
-  <updated>2026-12-21T03:06:49Z</updated>
+  <updated>2026-12-22T04:51:42Z</updated>
   <id>https://github.com/Azure/azure-sdk-for-net</id>
+  <entry>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-21</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-21</id>
+    <link href="https://github.com/Azure/azure-sdk-for-net" />
+    <updated>2026-12-22T04:51:42Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.IotOperations_1.3.0"&gt;Azure.ResourceManager.IotOperations_1.3.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.3.0 (2026-12-17)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;p&gt;Upgraded to api-version 2026-10-01:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Added &lt;code&gt;IotOperationsInstanceData.SkuName&lt;/code&gt; and &lt;code&gt;IotOperationsInstanceSkuName&lt;/code&gt; to support configuring instance billing SKUs.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;DataflowGraphDestinationNodeSettings.OutputSchemaSettings&lt;/code&gt;, &lt;code&gt;DataflowGraphDestinationSchemaSettings&lt;/code&gt;, and &lt;code&gt;DataflowGraphDestinationSchemaSerializationFormat&lt;/code&gt; for configuring dataflow graph destination output schemas.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;CertManagerIssuerRef(CertManagerIssuerKind, string)&lt;/code&gt; constructor overload so &lt;code&gt;Group&lt;/code&gt; is optional.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerInstance_1.4.1"&gt;Azure.ResourceManager.ContainerInstance_1.4.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.4.1 (2026-12-12)&lt;/h2&gt;
+&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed JSON wire serialization of &lt;code&gt;ContainerInstanceAzureFileVolume.UserAssignedIdentityClientId&lt;/code&gt; to use &lt;code&gt;"userManagedIdentityClientId"&lt;/code&gt; per the &lt;code&gt;2026-07-01&lt;/code&gt; API specification while keeping the &lt;code&gt;UserAssignedIdentityClientId&lt;/code&gt; public property name backward-compatible.&lt;/li&gt;
+&lt;li&gt;Preserved the 1.4.0 optional parameter default values on the &lt;code&gt;[EditorBrowsable(EditorBrowsableState.Never)]&lt;/code&gt; &lt;code&gt;ArmContainerInstanceModelFactory&lt;/code&gt; compatibility overloads (&lt;code&gt;ContainerGroupData&lt;/code&gt;, &lt;code&gt;ContainerGroupProfileData&lt;/code&gt;, &lt;code&gt;NGroupData&lt;/code&gt;, and &lt;code&gt;NGroupPatch&lt;/code&gt;), and fixed the &lt;code&gt;ContainerGroupData&lt;/code&gt; compatibility overload to forward &lt;code&gt;containerGroupProvisioningState&lt;/code&gt; to &lt;code&gt;ProvisioningState&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ArmContainerInstanceModelFactory.ContainerGroupData&lt;/code&gt; (including the &lt;code&gt;[EditorBrowsable(EditorBrowsableState.Never)]&lt;/code&gt; &lt;code&gt;osType&lt;/code&gt; overload), &lt;code&gt;ContainerInstanceContainer&lt;/code&gt;, and &lt;code&gt;InitContainerDefinitionContent&lt;/code&gt; to populate every supplied value; several arguments were previously ignored.&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;SetTags&lt;/code&gt; and &lt;code&gt;SetTagsAsync&lt;/code&gt; on &lt;code&gt;ContainerGroupResource&lt;/code&gt;, &lt;code&gt;NGroupResource&lt;/code&gt;, &lt;code&gt;ContainerGroupProfileResource&lt;/code&gt;, and &lt;code&gt;ContainerGroupSandboxResource&lt;/code&gt; to replace tags with a single PUT instead of deleting the tag resource first.&lt;/li&gt;
+&lt;li&gt;Fixed subscription-scope &lt;code&gt;GetContainerGroups&lt;/code&gt;, &lt;code&gt;GetNGroups&lt;/code&gt;, &lt;code&gt;GetContainerGroupProfiles&lt;/code&gt;, and &lt;code&gt;GetContainerGroupSandboxes&lt;/code&gt; operations to honor &lt;code&gt;ArmClientOptions.SetApiVersion&lt;/code&gt; overrides instead of always sending &lt;code&gt;2026-07-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fixed async paging to honor cancellation tokens passed via &lt;code&gt;WithCancellation&lt;/code&gt; and updated &lt;code&gt;AsPages&lt;/code&gt; to accept relative continuation tokens.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Compute.BulkActions_1.2.0"&gt;Azure.ResourceManager.Compute.BulkActions_1.2.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0 (2026-12-16)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;p&gt;The following capabilities are new since the &lt;code&gt;1.1.0&lt;/code&gt; GA release and were introduced across the &lt;code&gt;1.2.0-beta.*&lt;/code&gt; releases:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Added support for bulk virtual machine creation through &lt;code&gt;LocationBasedBulkCreateResource&lt;/code&gt; and &lt;code&gt;LocationBasedBulkCreateCustomResource&lt;/code&gt;. Bulk creation supports shared VM configuration; custom bulk creation also supports explicit VM names or generated name prefixes and per-VM overrides.&lt;/li&gt;
+&lt;li&gt;Added availability-zone placement policies, included and excluded zones, and extended-location targeting, with per-VM placement overrides for custom bulk creation.&lt;/li&gt;
+&lt;li&gt;Added Spot VM configuration through &lt;code&gt;BulkActionVMProperties.Priority&lt;/code&gt;, &lt;code&gt;BillingMaxPrice&lt;/code&gt;, and &lt;code&gt;EvictionPolicy&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added get and list operations for bulk-create resources, long-running operation polling, pageable per-VM operation status, and resolved VM details for custom bulk creation.&lt;/li&gt;
+&lt;li&gt;Added capacity and placement recommendations for bulk start operations through &lt;code&gt;BulkActionExecutionParameterDetail.CapacityRecommendationSettings&lt;/code&gt;, of type &lt;code&gt;BulkActionCapacityRecommendationSettings&lt;/code&gt;. When a VM fails to start due to an allocation failure, recommendations are returned in &lt;code&gt;ComputeBulkOperationDetails.CapacityRecommendation&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added optional VM guest-agent health verification after a start operation through &lt;code&gt;BulkActionExecutionParameterDetail.ShouldVerifyVmAgentHealth&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;BulkActionExecutionParameterDetail.AdditionalCreateParameters&lt;/code&gt; for supplying additional create configuration.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;p&gt;The following changes affect preview APIs available in the &lt;code&gt;1.2.0-beta.*&lt;/code&gt; releases:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed scheduled-action and occurrence APIs and their associated models from this release.&lt;/li&gt;
+&lt;li&gt;Removed &lt;code&gt;BulkReimageOperation&lt;/code&gt;, &lt;code&gt;BulkListOperationErrors&lt;/code&gt;, and &lt;code&gt;BulkAcknowledgeOperationErrors&lt;/code&gt;, their asynchronous counterparts, and their associated models from this release.&lt;/li&gt;
+&lt;li&gt;Removed delete and cancel operations from &lt;code&gt;LocationBasedBulkCreateResource&lt;/code&gt; and &lt;code&gt;LocationBasedBulkCreateCustomResource&lt;/code&gt;, and removed &lt;code&gt;Tags&lt;/code&gt; from &lt;code&gt;LocationBasedBulkCreateData&lt;/code&gt; and &lt;code&gt;LocationBasedBulkCreateCustomData&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed the single-argument constructors and the &lt;code&gt;Resources&lt;/code&gt; setters from &lt;code&gt;ExecuteStartContent&lt;/code&gt;, &lt;code&gt;ExecuteDeallocateContent&lt;/code&gt;, &lt;code&gt;ExecuteHibernateContent&lt;/code&gt;, and &lt;code&gt;ExecuteDeleteContent&lt;/code&gt;. Supply both &lt;code&gt;executionParameters&lt;/code&gt; and &lt;code&gt;resources&lt;/code&gt; when constructing these models.&lt;/li&gt;
+&lt;li&gt;Removed the &lt;code&gt;ResourcesWithContext&lt;/code&gt; properties from the execute-content models and the &lt;code&gt;ResourceWithContext&lt;/code&gt; and &lt;code&gt;ResourcesWithContext&lt;/code&gt; models. Use &lt;code&gt;UserRequestResources&lt;/code&gt; through the execute-content models' &lt;code&gt;Resources&lt;/code&gt; property instead.&lt;/li&gt;
+&lt;li&gt;Updated the corresponding &lt;code&gt;ArmComputeBulkActionsModelFactory&lt;/code&gt; methods to reflect the removed models and properties.&lt;/li&gt;
+&lt;li&gt;Replaced BulkActions-specific image, security, additional capabilities, Windows configuration, and network profile models with shared Compute models. The shared Windows configuration uses closed enums for WinRM protocol and unattended settings.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;BulkActionVMProperties&lt;/code&gt; now uses Compute's &lt;code&gt;VirtualMachineStorageProfile&lt;/code&gt;, &lt;code&gt;VirtualMachineOSDisk&lt;/code&gt;, &lt;code&gt;VirtualMachineDataDisk&lt;/code&gt;, &lt;code&gt;VirtualMachineOSProfile&lt;/code&gt;, and &lt;code&gt;CapacityReservationProfile&lt;/code&gt;. Use &lt;code&gt;CapacityReservation.CapacityReservationGroupId&lt;/code&gt; and &lt;code&gt;OSProfile.RequireGuestProvisionSignal&lt;/code&gt; in place of the previous flattened or renamed properties. Disk caching and OS type now use Compute's closed &lt;code&gt;CachingType&lt;/code&gt; and &lt;code&gt;SupportedOperatingSystemType&lt;/code&gt; enums.&lt;/li&gt;
+&lt;li&gt;Bulk-create requests also use the shared Compute priority and eviction enums, scheduled events profile, and existing NIC reference. Set &lt;code&gt;VirtualMachineNetworkInterfaceReference.Primary&lt;/code&gt; directly instead of &lt;code&gt;NetworkInterfaceReference.Properties.IsPrimary&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed local bulk-create enum types to use singular names.&lt;/li&gt;
+&lt;li&gt;Bulk-create security profiles now use Compute's &lt;code&gt;Azure.ResourceManager.Compute.Models.UefiSettings&lt;/code&gt;. Set &lt;code&gt;IsVirtualTpmEnabled&lt;/code&gt; on that type instead of &lt;code&gt;IsVTpmEnabled&lt;/code&gt; on the former BulkActions model.&lt;/li&gt;
+&lt;li&gt;Renamed bulk-create per-VM operation-status methods to &lt;code&gt;GetVirtualMachineOperationStatuses&lt;/code&gt; and &lt;code&gt;GetVirtualMachineOperationStatusesAsync&lt;/code&gt;. The separate subscription extensions &lt;code&gt;GetAsyncOperationStatus&lt;/code&gt;, &lt;code&gt;GetBulkCreateAsyncOperationStatus&lt;/code&gt;, and their &lt;code&gt;Async&lt;/code&gt; variants are now internal. Use the &lt;code&gt;ArmOperation&lt;/code&gt; returned by create or update to track completion.&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;Placement&lt;/code&gt; property on &lt;code&gt;LocationBasedBulkCreateData&lt;/code&gt;, &lt;code&gt;LocationBasedBulkCreateCustomData&lt;/code&gt;, and &lt;code&gt;BulkCreateCustomOverride&lt;/code&gt; now uses Compute's &lt;code&gt;VirtualMachinePlacement&lt;/code&gt; instead of &lt;code&gt;BulkActionsVirtualMachinePlacement&lt;/code&gt;. &lt;code&gt;ZonePlacementPolicy&lt;/code&gt; is a &lt;code&gt;string&lt;/code&gt; instead of &lt;code&gt;ZonePlacementPolicyType&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;Identity&lt;/code&gt; property on bulk-create request data and per-VM overrides now uses &lt;code&gt;Azure.ResourceManager.Models.ManagedServiceIdentity&lt;/code&gt; instead of &lt;code&gt;VirtualMachineIdentity&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Several properties now use SDK types instead of strings. For example, &lt;code&gt;CapacityReservation.CapacityReservationGroupId&lt;/code&gt; uses &lt;code&gt;ResourceIdentifier&lt;/code&gt;, &lt;code&gt;WinRMListener.CertificateUri&lt;/code&gt; uses &lt;code&gt;Uri&lt;/code&gt;, capacity recommendation &lt;code&gt;DesiredLocations&lt;/code&gt; uses &lt;code&gt;IList&amp;lt;AzureLocation&amp;gt;&lt;/code&gt;, and &lt;code&gt;CapacityRecommendationPlacementScore.Region&lt;/code&gt; uses &lt;code&gt;AzureLocation?&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated the client to target the stable service API version &lt;code&gt;2026-10-16&lt;/code&gt; instead of &lt;code&gt;2026-10-06-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Bulk-create requests send &lt;code&gt;SystemAssigned, UserAssigned&lt;/code&gt; for combined managed identities so that VMs receive both identities.&lt;/li&gt;
+&lt;li&gt;BulkActions leaves VM-profile validation to the service. A property or enum value exposed on a shared Compute type is not necessarily supported by the BulkActions API.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerRegistry_1.5.0"&gt;Azure.ResourceManager.ContainerRegistry_1.5.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.5.0 (2026-12-15)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated the default API version to &lt;code&gt;2026-11-01&lt;/code&gt; for the stable release.&lt;/li&gt;
+&lt;li&gt;Added stable support for regional registry endpoints and IPv4/IPv6 dual-stack connectivity.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed &lt;code&gt;ConnectedRegistryData.Mode&lt;/code&gt; so values assigned on request models are serialized to &lt;code&gt;properties.mode&lt;/code&gt; and values returned by the service are deserialized into &lt;code&gt;Mode&lt;/code&gt; (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;CheckContainerRegistryNameAvailability&lt;/code&gt; to honor &lt;code&gt;ArmClientOptions.SetApiVersion(ContainerRegistryResource.ResourceType, ...)&lt;/code&gt; again (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ContainerRegistryImportSource.RegistryAddress&lt;/code&gt; to accept and serialize bare hostnames such as &lt;code&gt;"mcr.microsoft.com"&lt;/code&gt; and preserve absolute addresses as written. Assigning a bare hostname threw &lt;code&gt;UriFormatException&lt;/code&gt; in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; and &lt;code&gt;1.5.0-beta.4&lt;/code&gt;, and serializing it threw &lt;code&gt;InvalidOperationException&lt;/code&gt; in &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ContainerRegistryPrivateLinkResourceData.RequiredZoneNames&lt;/code&gt; and &lt;code&gt;RequiredMembers&lt;/code&gt; to return an empty list instead of throwing &lt;code&gt;NullReferenceException&lt;/code&gt; or returning &lt;code&gt;null&lt;/code&gt; when &lt;code&gt;properties&lt;/code&gt; is omitted or all optional factory arguments are null (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Fixed &lt;code&gt;ContainerRegistryWebhookCreateOrUpdateContent&lt;/code&gt; serialization throwing &lt;code&gt;NullReferenceException&lt;/code&gt; when &lt;code&gt;ServiceUri&lt;/code&gt; is not set (regressed in &lt;code&gt;1.5.0-beta.3&lt;/code&gt; through &lt;code&gt;1.5.0-beta.5&lt;/code&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed preview-only archive, archive-version, import/export-pipeline, and pipeline-run APIs. Applications using these features must continue using &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed preview-only cache-rule managed identities and additional authentication models, including Google Artifact Registry, AWS Elastic Container Registry, and Microsoft Entra federated identity credential authentication. Applications using these features must continue using &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Removed preview-only connected-registry managed identities, synchronization results and triggers, authentication-type settings, and disk-capacity properties. The stable API retains token-based synchronization.&lt;/li&gt;
+&lt;li&gt;Removed preview-only soft-delete policy, metadata-search, and writable-cache repository settings. Applications using these settings must continue using &lt;code&gt;1.5.0-beta.5&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;The default &lt;code&gt;2026-11-01&lt;/code&gt; API version does not define the four domain-name-label-scope members shipped in &lt;code&gt;1.4.0&lt;/code&gt; (&lt;code&gt;ContainerRegistryData.AutoGeneratedDomainNameLabelScope&lt;/code&gt;, &lt;code&gt;ContainerRegistryNameAvailabilityContent.ResourceGroupName&lt;/code&gt;, &lt;code&gt;ContainerRegistryNameAvailabilityContent.AutoGeneratedDomainNameLabelScope&lt;/code&gt;, and &lt;code&gt;ContainerRegistryNameAvailableResult.AvailableLoginServerName&lt;/code&gt;). These members remain available for compatibility; if you still need domain-name-label scope, configure &lt;code&gt;ArmClientOptions.SetApiVersion(ContainerRegistryResource.ResourceType, "2025-11-01")&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CosmosDB_1.6.0"&gt;Azure.ResourceManager.CosmosDB_1.6.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.6.0 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded the default API version to &lt;code&gt;2026-07-15&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;BackupRetentionLockExpiresOn&lt;/code&gt; to account backup policies.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;IsPerPartitionAutomaticFailoverEnabled&lt;/code&gt; to account data, create/update content, and patches.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;CosmosDBThroughputBucket&lt;/code&gt; and &lt;code&gt;ThroughputBuckets&lt;/code&gt; to throughput settings.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed APIs introduced only in preview releases that are not available in the stable &lt;code&gt;2026-07-15&lt;/code&gt; API version.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.HybridCompute_1.2.0"&gt;Azure.ResourceManager.HybridCompute_1.2.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.2.0 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded api-version from &lt;code&gt;2026-07-15&lt;/code&gt; to &lt;code&gt;2026-09-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;VmApplicationResource&lt;/code&gt;, &lt;code&gt;VmApplicationCollection&lt;/code&gt;, and &lt;code&gt;VmApplicationData&lt;/code&gt; to manage VM applications on hybrid machines, accessible via &lt;code&gt;HybridComputeMachineResource.GetVmApplications()&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ShouldTreatFailureAsDeploymentFailure&lt;/code&gt; to &lt;code&gt;VmApplicationProperties&lt;/code&gt; and &lt;code&gt;VmApplicationUpdateProperties&lt;/code&gt; to control whether an application operation failure causes the deployment to fail.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ClientPublicKey&lt;/code&gt; property to &lt;code&gt;HybridComputeMachinePatch&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;TpmTransition&lt;/code&gt; value to &lt;code&gt;HybridComputeIdentityKeyStore&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.MachineLearning_1.4.0"&gt;Azure.ResourceManager.MachineLearning_1.4.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.4.0 (2026-12-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded API version from &lt;code&gt;2026-07-01&lt;/code&gt; to &lt;code&gt;2026-09-01&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded dependent &lt;code&gt;Azure.Core&lt;/code&gt; to &lt;code&gt;1.65.0&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.FrontDoor_1.5.0"&gt;Azure.ResourceManager.FrontDoor_1.5.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.5.0 (2026-12-12)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded API version to &lt;code&gt;2026-04-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;DisplayName&lt;/code&gt;, &lt;code&gt;Status&lt;/code&gt;, and &lt;code&gt;ManagedRuleSetStatus&lt;/code&gt; to &lt;code&gt;ManagedRuleSetDefinition&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ParanoiaLevel&lt;/code&gt; and &lt;code&gt;FrontDoorParanoiaLevel&lt;/code&gt; to &lt;code&gt;ManagedRuleDefinition&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;Asn&lt;/code&gt; and &lt;code&gt;JA4&lt;/code&gt; values to &lt;code&gt;FrontDoorWebApplicationFirewallPolicyGroupByVariableName&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Regenerated the SDK from TypeSpec after simplifying Front Door C# customizations while preserving the existing public API surface and serialization behavior.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Confluent_1.3.0-beta.4"&gt;Azure.ResourceManager.Confluent_1.3.0-beta.4&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.3.0-beta.4 (2026-12-17)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded the service API version to &lt;code&gt;2026-12-10-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ConfluentOfferDetail.SaasResourceId&lt;/code&gt; (&lt;code&gt;ResourceIdentifier&lt;/code&gt;) and the corresponding &lt;code&gt;ArmConfluentModelFactory.ConfluentOfferDetail&lt;/code&gt; parameter for the ARM SaaS resource ID.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Dell.Storage_1.1.0-beta.1"&gt;Azure.ResourceManager.Dell.Storage_1.1.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.1.0-beta.1 (2026-12-16)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated the default service API version for &lt;code&gt;Dell.Storage&lt;/code&gt; to &lt;code&gt;2026-03-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;DellFileSystemResource.GetLatestLinkedSaas&lt;/code&gt; and &lt;code&gt;DellFileSystemResource.GetLatestLinkedSaasAsync&lt;/code&gt; operations along with the &lt;code&gt;DellFileSystemLatestLinkedSaasResult&lt;/code&gt; model (&lt;code&gt;SaasResourceId&lt;/code&gt; and &lt;code&gt;IsHiddenSaas&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Added a parameterless constructor and the &lt;code&gt;SaasResourceId&lt;/code&gt; (&lt;code&gt;ResourceIdentifier&lt;/code&gt;) property to &lt;code&gt;DellFileSystemMarketplaceDetails&lt;/code&gt;, making &lt;code&gt;PlanId&lt;/code&gt;, &lt;code&gt;OfferId&lt;/code&gt;, and &lt;code&gt;PlanName&lt;/code&gt; optional while preserving the existing constructor overload.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ArmDellStorageModelFactory.DellFileSystemLatestLinkedSaasResult&lt;/code&gt; and updated &lt;code&gt;ArmDellStorageModelFactory.DellFileSystemMarketplaceDetails&lt;/code&gt; to support &lt;code&gt;saasResourceId&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
 </feed>
