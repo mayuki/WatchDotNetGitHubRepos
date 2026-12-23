@@ -1,6 +1,74 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>MessagePack-CSharp/MessagePack-CSharp - Releases</title>
   <link href="https://github.com/MessagePack-CSharp/MessagePack-CSharp" />
-  <updated>2026-12-22T04:52:00Z</updated>
+  <updated>2026-12-23T04:00:40Z</updated>
   <id>https://github.com/MessagePack-CSharp/MessagePack-CSharp</id>
+  <entry>
+    <title>MessagePack-CSharp/MessagePack-CSharp - Releases - 2026-12-22</title>
+    <id>https://github.com/MessagePack-CSharp/MessagePack-CSharp#2026-12-22</id>
+    <link href="https://github.com/MessagePack-CSharp/MessagePack-CSharp" />
+    <updated>2026-12-23T04:00:40Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v3.1.13"&gt;v3.1.13&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;This security update is for applications using MessagePack 3.x. Upgrade to &lt;a href="https://www.nuget.org/packages/MessagePack/3.1.13" rel="nofollow"&gt;MessagePack 3.1.13&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;Security fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Match the full length of string keys in dynamic object deserialization so that a key with trailing NUL bytes cannot match a shorter member name.&lt;/li&gt;
+&lt;li&gt;Reject malformed LZ4 blocks that could expose data from pooled buffers. Fix an out-of-bounds write in the 32-bit decoder.&lt;/li&gt;
+&lt;li&gt;Limit the length, modifiers, and nesting depth of type names before resolving them. These limits are configurable through &lt;code&gt;MessagePackSecurity&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Assembly version change&lt;/h2&gt;
+&lt;p&gt;Starting with this release, the assembly version is fixed at &lt;code&gt;3.1.0.0&lt;/code&gt; for the 3.1 line (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2310" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2310/hovercard"&gt;#2310&lt;/a&gt;). The NuGet package version is &lt;code&gt;3.1.13&lt;/code&gt;. If your application uses explicit assembly versions or binding redirects, review them when upgrading.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/compare/v3.1.12...v3.1.13"&gt;Full changelog&lt;/a&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.1.2"&gt;v4.1.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;&lt;strong&gt;Compatibility note for &lt;code&gt;[DataContract]&lt;/code&gt; collection classes&lt;/strong&gt; (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2374" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2374/hovercard"&gt;#2374&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;4.1.2 restores the v3 behavior for collection classes such as &lt;code&gt;[DataContract] class Tags : List&amp;lt;string&amp;gt;&lt;/code&gt;. They serialize as their elements. The collection's own &lt;code&gt;[DataMember]&lt;/code&gt; properties and fields are omitted.&lt;/p&gt;
+&lt;p&gt;If you stored these classes as &lt;strong&gt;root values&lt;/strong&gt; with 4.0.x or 4.1.0–4.1.1, check that data before upgrading. Those versions could write the object's members instead of its elements, so 4.1.2 cannot reliably read those values back as originally intended. For example, a list without data members was stored as an empty array even when it had elements. The missing elements cannot be recovered from those bytes.&lt;/p&gt;
+&lt;p&gt;Deserialization can also succeed with the wrong meaning. For instance, a &lt;code&gt;[DataMember]&lt;/code&gt; string stored as the only field of a &lt;code&gt;List&amp;lt;string&amp;gt;&lt;/code&gt; subclass can be read as the first list element. If you persist both metadata and elements, migrate the old member data using the old schema and use a wrapper object with separate fields for metadata and elements.&lt;/p&gt;
+&lt;h3&gt;Performance&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Faster ASCII string reads and writes, improved UTF-8 handling and less overhead when adjusting string headers (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2365" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2365/hovercard"&gt;#2365&lt;/a&gt;, &lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2375" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2375/hovercard"&gt;#2375&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Faster reads and writes for collections of strings and short collections of primitives (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2371" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2371/hovercard"&gt;#2371&lt;/a&gt;, &lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2372" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2372/hovercard"&gt;#2372&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;More efficient string key matching during deserialization (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2373" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2373/hovercard"&gt;#2373&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Generic types can use a type-level &lt;code&gt;[MessagePackFormatter]&lt;/code&gt; with a compatible generic formatter or factory. This fixes a migration issue that produced MsgPack014 (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2374" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2374/hovercard"&gt;#2374&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;TypeFormatter&lt;/code&gt; and &lt;code&gt;TypelessTypeLoader.LoadAnyType&lt;/code&gt; now reject type names with more than 32 array, pointer or by-ref modifiers or more than 64 levels of bracket nesting. The existing 1,024-character limit still applies (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/commit/27cc47443fe340f220f694c4a6cdb53090c59fba"&gt;27cc4744&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.nuget.org/packages/MessagePack/4.1.2" rel="nofollow"&gt;NuGet&lt;/a&gt; · &lt;a href="https://github.com/Cysharp/MessagePack-CSharp/compare/v4.1.1...v4.1.2"&gt;Full changelog&lt;/a&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v2.5.315"&gt;v2.5.315&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;p&gt;This security update is for applications using MessagePack 2.x. Upgrade to &lt;a href="https://www.nuget.org/packages/MessagePack/2.5.315" rel="nofollow"&gt;MessagePack 2.5.315&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;Security fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Match the full length of string keys in dynamic object deserialization so that a key with trailing NUL bytes cannot match a shorter member name.&lt;/li&gt;
+&lt;li&gt;Reject malformed LZ4 blocks that could expose data from pooled buffers. Fix an out-of-bounds write in the 32-bit decoder.&lt;/li&gt;
+&lt;li&gt;Limit the length, modifiers, and nesting depth of type names before resolving them. These limits are configurable through &lt;code&gt;MessagePackSecurity&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Other changes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Restore the missing Unity metadata file for &lt;code&gt;DynamicAssemblyFactory.cs&lt;/code&gt; (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2314" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2314/hovercard"&gt;#2314&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;The standalone &lt;code&gt;MessagePack.Generator&lt;/code&gt; tool (&lt;code&gt;mpc&lt;/code&gt;) is excluded from this release. Its latest 2.5 version remains 2.5.307. Update the runtime package separately.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/compare/v2.5.307...v2.5.315"&gt;Full changelog&lt;/a&gt;&lt;/p&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
 </feed>
