@@ -1,53 +1,37 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>Azure/azure-sdk-for-net - Releases</title>
   <link href="https://github.com/Azure/azure-sdk-for-net" />
-  <updated>2026-12-23T04:00:18Z</updated>
+  <updated>2026-12-24T04:06:20Z</updated>
   <id>https://github.com/Azure/azure-sdk-for-net</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-22</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-22</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-23</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-23</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-23T04:00:18Z</updated>
+    <updated>2026-12-24T04:06:20Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1"&gt;Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1"&gt;Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.1.0-beta.1 (2026-12-22)&lt;/h2&gt;
+                                &lt;h2&gt;1.1.0-beta.1 (2026-12-21)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Added support for service API version &lt;code&gt;2026-05-01-preview&lt;/code&gt;, which is now the default.&lt;/li&gt;
-&lt;li&gt;Added solution deployments, solution and configuration-template metadata and schemas, and hierarchy configuration metadata and versions.&lt;/li&gt;
-&lt;li&gt;Added bulk solution review, unstaging, hierarchy selection, and solution stage and job state information.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated configuration and schema value properties whose wire shape changed from &lt;code&gt;string&lt;/code&gt; to &lt;code&gt;string | object&lt;/code&gt; in &lt;code&gt;2026-05-01-preview&lt;/code&gt; to expose &lt;code&gt;BinaryData&lt;/code&gt; replacements, and marked the GA 1.0.1 &lt;code&gt;string&lt;/code&gt; properties and &lt;code&gt;string&lt;/code&gt; constructors as &lt;code&gt;[Obsolete]&lt;/code&gt; compatibility shims (when the service returns an object, the obsolete &lt;code&gt;string&lt;/code&gt; shims return the raw JSON text):
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;EdgeConfigTemplateVersionProperties.Configurations&lt;/code&gt; -&amp;gt; &lt;code&gt;ConfigurationsData&lt;/code&gt; (and &lt;code&gt;EdgeConfigTemplateVersionProperties(string)&lt;/code&gt; -&amp;gt; &lt;code&gt;EdgeConfigTemplateVersionProperties.FromConfigurationsData(BinaryData)&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;EdgeSchemaVersionProperties.Value&lt;/code&gt; -&amp;gt; &lt;code&gt;ValueData&lt;/code&gt; (and &lt;code&gt;EdgeSchemaVersionProperties(string)&lt;/code&gt; -&amp;gt; &lt;code&gt;EdgeSchemaVersionProperties.FromValueData(BinaryData)&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;EdgeSolutionTemplateVersionProperties.Configurations&lt;/code&gt; -&amp;gt; &lt;code&gt;ConfigurationsData&lt;/code&gt; (and &lt;code&gt;EdgeSolutionTemplateVersionProperties(string, IDictionary&amp;lt;string, BinaryData&amp;gt;)&lt;/code&gt; -&amp;gt; &lt;code&gt;EdgeSolutionTemplateVersionProperties(IDictionary&amp;lt;string, BinaryData&amp;gt;)&lt;/code&gt; with &lt;code&gt;ConfigurationsData&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;EdgeSolutionVersionProperties.Configuration&lt;/code&gt; -&amp;gt; &lt;code&gt;ConfigurationData&lt;/code&gt; and &lt;code&gt;EdgeSolutionVersionProperties.TargetLevelConfiguration&lt;/code&gt; -&amp;gt; &lt;code&gt;TargetLevelConfigurationData&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;ArmWorkloadOrchestrationModelFactory&lt;/code&gt; methods for &lt;code&gt;EdgeConfigTemplateVersionProperties&lt;/code&gt;, &lt;code&gt;EdgeSchemaVersionProperties&lt;/code&gt;, &lt;code&gt;EdgeSolutionTemplateVersionProperties&lt;/code&gt;, and &lt;code&gt;EdgeSolutionVersionProperties&lt;/code&gt; preserve their GA 1.0.1 parameter order and defaults while exposing optional &lt;code&gt;BinaryData&lt;/code&gt; parameters (&lt;code&gt;configurationsData&lt;/code&gt;, &lt;code&gt;valueData&lt;/code&gt;, &lt;code&gt;configurationData&lt;/code&gt;, and &lt;code&gt;targetLevelConfigurationData&lt;/code&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
+&lt;li&gt;Added support for API version &lt;code&gt;2026-11-30-preview&lt;/code&gt;, including cyber recovery configuration profiles and regional resiliency goals.&lt;/li&gt;
+&lt;li&gt;Exposed the zonal and regional resiliency requirement models on unified resilience goals.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.2"&gt;Azure.Search.Documents_12.2.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1"&gt;Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;12.2.0-beta.2 (2026-12-21)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.1 (2026-12-21)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Exposed &lt;code&gt;KnowledgeBaseModel.Kind&lt;/code&gt; (&lt;code&gt;KnowledgeBaseModelKind&lt;/code&gt;), &lt;code&gt;KnowledgeSource.Kind&lt;/code&gt; (&lt;code&gt;KnowledgeSourceKind&lt;/code&gt;), &lt;code&gt;KnowledgeSourceVectorizer.Kind&lt;/code&gt; and &lt;code&gt;VectorSearchVectorizer.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchVectorizerKind&lt;/code&gt;), &lt;code&gt;KnowledgeBaseActivityRecord.Type&lt;/code&gt; (&lt;code&gt;KnowledgeBaseActivityRecordType&lt;/code&gt;), &lt;code&gt;KnowledgeBaseMessageContent.Type&lt;/code&gt; (&lt;code&gt;KnowledgeBaseMessageContentType&lt;/code&gt;), &lt;code&gt;KnowledgeBaseReference.Type&lt;/code&gt; (&lt;code&gt;KnowledgeBaseReferenceType&lt;/code&gt;), and &lt;code&gt;KnowledgeRetrievalReasoningEffort.Kind&lt;/code&gt; (&lt;code&gt;KnowledgeRetrievalReasoningEffortKind&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;Exposed &lt;code&gt;McpServerAuthentication.Kind&lt;/code&gt; (&lt;code&gt;McpServerAuthenticationKind&lt;/code&gt;), &lt;code&gt;McpServerOutputParsing.Kind&lt;/code&gt; (&lt;code&gt;McpServerOutputParsingKind&lt;/code&gt;), &lt;code&gt;SearchIndexKnowledgeSourceBoost.Kind&lt;/code&gt; (&lt;code&gt;SearchIndexKnowledgeSourceBoostKind&lt;/code&gt;), &lt;code&gt;VectorSearchAlgorithmConfiguration.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchAlgorithmKind&lt;/code&gt;), &lt;code&gt;VectorSearchCompression.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchCompressionKind&lt;/code&gt;), &lt;code&gt;VectorQuery.Kind&lt;/code&gt; (&lt;code&gt;VectorQueryKind&lt;/code&gt;), &lt;code&gt;VectorQueryTopicGraph.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchTopicGraphKind&lt;/code&gt;), and &lt;code&gt;VectorThreshold.Kind&lt;/code&gt; (&lt;code&gt;VectorThresholdKind&lt;/code&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed &lt;code&gt;SimpleField&lt;/code&gt;, &lt;code&gt;SearchableField&lt;/code&gt;, and fields built by &lt;code&gt;FieldBuilder&lt;/code&gt; serializing &lt;code&gt;"permissionFilter": null&lt;/code&gt; when no permission filter is set, which caused index create or update requests to fail with HTTP 400 on service versions that don't define &lt;code&gt;permissionFilter&lt;/code&gt;, such as &lt;code&gt;2026-04-01&lt;/code&gt;. (&lt;a href="https://github.com/Azure/azure-sdk-for-net/issues/65632" data-hovercard-type="issue" data-hovercard-url="/Azure/azure-sdk-for-net/issues/65632/hovercard"&gt;#65632&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Initial preview of the Azure Migrate Container Apps Assessments management client library.&lt;/li&gt;
+&lt;li&gt;Create, retrieve, list, and delete Container Apps migration assessments.&lt;/li&gt;
+&lt;li&gt;Retrieve assessment configuration, assessed web applications, managed-environment recommendations, summaries, cost details, and report download links.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;

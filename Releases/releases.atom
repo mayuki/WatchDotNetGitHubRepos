@@ -1,64 +1,59 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-23T04:00:49Z</updated>
+  <updated>2026-12-24T04:06:49Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
   <entry>
-    <title>aws/aws-sdk-net - Releases - 2026-12-22</title>
-    <id>https://github.com/aws/aws-sdk-net#2026-12-22</id>
+    <title>aws/aws-sdk-net - Releases - 2026-12-23</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-23</id>
     <link href="https://github.com/aws/aws-sdk-net" />
-    <updated>2026-12-23T04:00:17Z</updated>
+    <updated>2026-12-24T04:06:19Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.29.0"&gt;4.1.29.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.30.0"&gt;4.1.30.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h3&gt;4.1.29.0 (2026-12-22 19:08 UTC)&lt;/h3&gt;
+                                &lt;h3&gt;4.1.30.0 (2026-12-23 19:07 UTC)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Account (4.1.101.0)
+&lt;li&gt;CognitoIdentityProvider (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;This release adds three new API operations (GetMpaConfiguration, PutMpaConfiguration, and DeleteMpaConfiguration) to manage multi-party approval for an AWS Organizations management account. It also makes AccountId optional in the primary email operations when multi-party approval is enabled.&lt;/li&gt;
+&lt;li&gt;This release adds APIs that associate managed login branding and terms with multiple user pool clients and a MessageAction parameter on AdminResetUserPassword that lets administrators suppress the password-reset message so users receive a reset code only when they start password recovery themselves.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;BedrockAgentCore (4.1.101.0)
+&lt;li&gt;ConnectCampaignsV2 (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Deprecates the legacy Amazon Bedrock AgentCore Registry SearchRegistryRecords operation, which reached end of support on 2026-10-30. Use AWS Agent Registry instead.&lt;/li&gt;
+&lt;li&gt;Amazon Connect Campaigns SDK update for task campaigns&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;BedrockAgentCoreControl (4.1.102.0)
+&lt;li&gt;EC2 (4.1.103.0)
 &lt;ul&gt;
-&lt;li&gt;Deprecates the legacy Amazon Bedrock AgentCore Registry operations for registries and registry records, which reached end of support on 2026-10-30. Use AWS Agent Registry instead.&lt;/li&gt;
+&lt;li&gt;Adds new instance types to the InstanceType enum. T9g are burstable general-purpose instances. I9g and I9ge are storage-optimized and X9g and X9gd are memory-optimized. G7, Trn3, and P7 are accelerated computing instances. All are built on the AWS Nitro System.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Connect (4.1.101.0)
+&lt;li&gt;Lightsail (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Amazon Connect Customer now offers 14 public APIs to create, manage, and search analytics dashboards and widgets. You can use these APIs to create dashboards and widgets in bulk, keep their definitions consistent across instances, and manage them in your existing CI-CD workflows.&lt;/li&gt;
+&lt;li&gt;This release adds the fullSnapshotSizeInBytes field to the GetDiskSnapshot, GetDiskSnapshots, GetInstanceSnapshot, and GetInstanceSnapshots API responses, which reports the full stored size of a snapshot in bytes.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;DSQL (4.1.102.0)
+&lt;li&gt;MediaLive (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Adds support for ephemeral clusters and early-access features in Amazon Aurora DSQL, including creating a cluster on a preview major version. Adds ephemeral, earlyAccess, and versions to CreateCluster requests and to CreateCluster and GetCluster responses.&lt;/li&gt;
+&lt;li&gt;This release adds the AribDynamicAudioTrack setting to AWS Elemental MediaLive audio descriptions, which updates input audio channel selection and AAC settings dynamically based on the audio mode signaled in ARIB STD-B39 VANC.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;EC2 (4.1.102.0)
+&lt;li&gt;MediaTailor (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Add nlb to IpamPolicyResourceType.&lt;/li&gt;
+&lt;li&gt;Add DASH tag processor function&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;KeyManagementService (4.1.101.0)
+&lt;li&gt;Resiliencehubv2 (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;This release adds support for ML-DSA (Module-Lattice-Based Digital Signature Algorithm) data key pairs with the GenerateDataKeyPair and GenerateDataKeyPairWithoutPlaintext APIs in AWS KMS. ML-DSA, as specified in NIST FIPS 204, is a post-quantum digital signature algorithm.&lt;/li&gt;
+&lt;li&gt;AWS Resilience Hub adds attributed resources to ListDependencies, the busiest resources whose DNS queries are attributed to each dependency, with the number of attributed resources per dependency and per data point.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;MPA (4.1.101.0)
+&lt;li&gt;SageMaker (4.1.103.0)
 &lt;ul&gt;
-&lt;li&gt;Multi-party approval now blocks deletion of an approval team while an integrated AWS service still depends on it, and reports which service blocked the request to end customers.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Extensions.Logging.Log4NetAdaptor (4.1.100.2)
-&lt;ul&gt;
-&lt;li&gt;Update the minimum version of log4net to 3.6.0 to address &lt;a title="GHSA-g956-ph29-3vq5" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-g956-ph29-3vq5/hovercard" href="https://github.com/advisories/GHSA-g956-ph29-3vq5"&gt;GHSA-g956-ph29-3vq5&lt;/a&gt;, &lt;a title="GHSA-r5vq-477m-wcfc" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-r5vq-477m-wcfc/hovercard" href="https://github.com/advisories/GHSA-r5vq-477m-wcfc"&gt;GHSA-r5vq-477m-wcfc&lt;/a&gt;, &lt;a title="GHSA-r886-mf8r-26c7" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-r886-mf8r-26c7/hovercard" href="https://github.com/advisories/GHSA-r886-mf8r-26c7"&gt;GHSA-r886-mf8r-26c7&lt;/a&gt;, &lt;a title="GHSA-j8mm-w573-8v6c" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-j8mm-w573-8v6c/hovercard" href="https://github.com/advisories/GHSA-j8mm-w573-8v6c"&gt;GHSA-j8mm-w573-8v6c&lt;/a&gt;, &lt;a title="GHSA-wf3f-44xg-jxj3" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-wf3f-44xg-jxj3/hovercard" href="https://github.com/advisories/GHSA-wf3f-44xg-jxj3"&gt;GHSA-wf3f-44xg-jxj3&lt;/a&gt;, &lt;a title="GHSA-834f-w75c-wxm6" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-834f-w75c-wxm6/hovercard" href="https://github.com/advisories/GHSA-834f-w75c-wxm6"&gt;GHSA-834f-w75c-wxm6&lt;/a&gt;, &lt;a title="GHSA-jqh7-qm7m-vcgg" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-jqh7-qm7m-vcgg/hovercard" href="https://github.com/advisories/GHSA-jqh7-qm7m-vcgg"&gt;GHSA-jqh7-qm7m-vcgg&lt;/a&gt;, and &lt;a title="GHSA-qwr2-h49j-j5m8" data-hovercard-type="advisory" data-hovercard-url="/advisories/GHSA-qwr2-h49j-j5m8/hovercard" href="https://github.com/advisories/GHSA-qwr2-h49j-j5m8"&gt;GHSA-qwr2-h49j-j5m8&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Amazon SageMaker Batch Transform now supports G7 instances, powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs. They deliver highly cost-effective and powerful performance for generative AI inference.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
@@ -69,50 +64,34 @@
             </content>
   </entry>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-22</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-22</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-23</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-23</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-23T04:00:18Z</updated>
+    <updated>2026-12-24T04:06:20Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1"&gt;Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1"&gt;Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.1.0-beta.1 (2026-12-22)&lt;/h2&gt;
+                                &lt;h2&gt;1.1.0-beta.1 (2026-12-21)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Added support for service API version &lt;code&gt;2026-05-01-preview&lt;/code&gt;, which is now the default.&lt;/li&gt;
-&lt;li&gt;Added solution deployments, solution and configuration-template metadata and schemas, and hierarchy configuration metadata and versions.&lt;/li&gt;
-&lt;li&gt;Added bulk solution review, unstaging, hierarchy selection, and solution stage and job state information.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Updated configuration and schema value properties whose wire shape changed from &lt;code&gt;string&lt;/code&gt; to &lt;code&gt;string | object&lt;/code&gt; in &lt;code&gt;2026-05-01-preview&lt;/code&gt; to expose &lt;code&gt;BinaryData&lt;/code&gt; replacements, and marked the GA 1.0.1 &lt;code&gt;string&lt;/code&gt; properties and &lt;code&gt;string&lt;/code&gt; constructors as &lt;code&gt;[Obsolete]&lt;/code&gt; compatibility shims (when the service returns an object, the obsolete &lt;code&gt;string&lt;/code&gt; shims return the raw JSON text):
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;EdgeConfigTemplateVersionProperties.Configurations&lt;/code&gt; -&amp;gt; &lt;code&gt;ConfigurationsData&lt;/code&gt; (and &lt;code&gt;EdgeConfigTemplateVersionProperties(string)&lt;/code&gt; -&amp;gt; &lt;code&gt;EdgeConfigTemplateVersionProperties.FromConfigurationsData(BinaryData)&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;EdgeSchemaVersionProperties.Value&lt;/code&gt; -&amp;gt; &lt;code&gt;ValueData&lt;/code&gt; (and &lt;code&gt;EdgeSchemaVersionProperties(string)&lt;/code&gt; -&amp;gt; &lt;code&gt;EdgeSchemaVersionProperties.FromValueData(BinaryData)&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;EdgeSolutionTemplateVersionProperties.Configurations&lt;/code&gt; -&amp;gt; &lt;code&gt;ConfigurationsData&lt;/code&gt; (and &lt;code&gt;EdgeSolutionTemplateVersionProperties(string, IDictionary&amp;lt;string, BinaryData&amp;gt;)&lt;/code&gt; -&amp;gt; &lt;code&gt;EdgeSolutionTemplateVersionProperties(IDictionary&amp;lt;string, BinaryData&amp;gt;)&lt;/code&gt; with &lt;code&gt;ConfigurationsData&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;EdgeSolutionVersionProperties.Configuration&lt;/code&gt; -&amp;gt; &lt;code&gt;ConfigurationData&lt;/code&gt; and &lt;code&gt;EdgeSolutionVersionProperties.TargetLevelConfiguration&lt;/code&gt; -&amp;gt; &lt;code&gt;TargetLevelConfigurationData&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;ArmWorkloadOrchestrationModelFactory&lt;/code&gt; methods for &lt;code&gt;EdgeConfigTemplateVersionProperties&lt;/code&gt;, &lt;code&gt;EdgeSchemaVersionProperties&lt;/code&gt;, &lt;code&gt;EdgeSolutionTemplateVersionProperties&lt;/code&gt;, and &lt;code&gt;EdgeSolutionVersionProperties&lt;/code&gt; preserve their GA 1.0.1 parameter order and defaults while exposing optional &lt;code&gt;BinaryData&lt;/code&gt; parameters (&lt;code&gt;configurationsData&lt;/code&gt;, &lt;code&gt;valueData&lt;/code&gt;, &lt;code&gt;configurationData&lt;/code&gt;, and &lt;code&gt;targetLevelConfigurationData&lt;/code&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
+&lt;li&gt;Added support for API version &lt;code&gt;2026-11-30-preview&lt;/code&gt;, including cyber recovery configuration profiles and regional resiliency goals.&lt;/li&gt;
+&lt;li&gt;Exposed the zonal and regional resiliency requirement models on unified resilience goals.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.2"&gt;Azure.Search.Documents_12.2.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1"&gt;Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;12.2.0-beta.2 (2026-12-21)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.1 (2026-12-21)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Exposed &lt;code&gt;KnowledgeBaseModel.Kind&lt;/code&gt; (&lt;code&gt;KnowledgeBaseModelKind&lt;/code&gt;), &lt;code&gt;KnowledgeSource.Kind&lt;/code&gt; (&lt;code&gt;KnowledgeSourceKind&lt;/code&gt;), &lt;code&gt;KnowledgeSourceVectorizer.Kind&lt;/code&gt; and &lt;code&gt;VectorSearchVectorizer.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchVectorizerKind&lt;/code&gt;), &lt;code&gt;KnowledgeBaseActivityRecord.Type&lt;/code&gt; (&lt;code&gt;KnowledgeBaseActivityRecordType&lt;/code&gt;), &lt;code&gt;KnowledgeBaseMessageContent.Type&lt;/code&gt; (&lt;code&gt;KnowledgeBaseMessageContentType&lt;/code&gt;), &lt;code&gt;KnowledgeBaseReference.Type&lt;/code&gt; (&lt;code&gt;KnowledgeBaseReferenceType&lt;/code&gt;), and &lt;code&gt;KnowledgeRetrievalReasoningEffort.Kind&lt;/code&gt; (&lt;code&gt;KnowledgeRetrievalReasoningEffortKind&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;Exposed &lt;code&gt;McpServerAuthentication.Kind&lt;/code&gt; (&lt;code&gt;McpServerAuthenticationKind&lt;/code&gt;), &lt;code&gt;McpServerOutputParsing.Kind&lt;/code&gt; (&lt;code&gt;McpServerOutputParsingKind&lt;/code&gt;), &lt;code&gt;SearchIndexKnowledgeSourceBoost.Kind&lt;/code&gt; (&lt;code&gt;SearchIndexKnowledgeSourceBoostKind&lt;/code&gt;), &lt;code&gt;VectorSearchAlgorithmConfiguration.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchAlgorithmKind&lt;/code&gt;), &lt;code&gt;VectorSearchCompression.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchCompressionKind&lt;/code&gt;), &lt;code&gt;VectorQuery.Kind&lt;/code&gt; (&lt;code&gt;VectorQueryKind&lt;/code&gt;), &lt;code&gt;VectorQueryTopicGraph.Kind&lt;/code&gt; (&lt;code&gt;VectorSearchTopicGraphKind&lt;/code&gt;), and &lt;code&gt;VectorThreshold.Kind&lt;/code&gt; (&lt;code&gt;VectorThresholdKind&lt;/code&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Bugs Fixed&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed &lt;code&gt;SimpleField&lt;/code&gt;, &lt;code&gt;SearchableField&lt;/code&gt;, and fields built by &lt;code&gt;FieldBuilder&lt;/code&gt; serializing &lt;code&gt;"permissionFilter": null&lt;/code&gt; when no permission filter is set, which caused index create or update requests to fail with HTTP 400 on service versions that don't define &lt;code&gt;permissionFilter&lt;/code&gt;, such as &lt;code&gt;2026-04-01&lt;/code&gt;. (&lt;a href="https://github.com/Azure/azure-sdk-for-net/issues/65632" data-hovercard-type="issue" data-hovercard-url="/Azure/azure-sdk-for-net/issues/65632/hovercard"&gt;#65632&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Initial preview of the Azure Migrate Container Apps Assessments management client library.&lt;/li&gt;
+&lt;li&gt;Create, retrieve, list, and delete Container Apps migration assessments.&lt;/li&gt;
+&lt;li&gt;Retrieve assessment configuration, assessed web applications, managed-environment recommendations, summaries, cost details, and report download links.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
@@ -121,99 +100,63 @@
             </content>
   </entry>
   <entry>
-    <title>DataDog/dd-trace-dotnet - Releases - 2026-12-22</title>
-    <id>https://github.com/DataDog/dd-trace-dotnet#2026-12-22</id>
-    <link href="https://github.com/DataDog/dd-trace-dotnet" />
-    <updated>2026-12-23T04:00:19Z</updated>
+    <title>CommunityToolkit/Windows - Releases - 2026-12-23</title>
+    <id>https://github.com/CommunityToolkit/Windows#2026-12-23</id>
+    <link href="https://github.com/CommunityToolkit/Windows" />
+    <updated>2026-12-24T04:06:26Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/DataDog/dd-trace-dotnet/releases/tag/v3.61.1"&gt;3.61.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/CommunityToolkit/Windows/releases/tag/9.0.261223-preview1"&gt;9.0.261223-preview1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;Summary&lt;/h2&gt;
+                                &lt;h2&gt;What's Changed&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;[SCA] Report the core library file version as &lt;code&gt;runtime_patches&lt;/code&gt; in telemetry (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7156973025" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10075" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10075/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10075"&gt;#10075&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;[Native Loader] Detect musl on Alpine images without /etc/alpine-release (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7180158738" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10085" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10085/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10085"&gt;#10085&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Fix Segmented selection automation providers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/azchohfi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/azchohfi"&gt;@azchohfi&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6524005512" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/892" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/892/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/892"&gt;#892&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix TokenizingTextBox counter colors on local theme changes by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/azchohfi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/azchohfi"&gt;@azchohfi&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6572215312" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/895" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/895/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/895"&gt;#895&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;RichSuggestBox: close suggestion popup on unload by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/azchohfi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/azchohfi"&gt;@azchohfi&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6592309265" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/899" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/899/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/899"&gt;#899&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix GridSplitter crash when using native AOT by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/lhak/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/lhak"&gt;@lhak&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4779322901" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/868" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/868/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/868"&gt;#868&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Switch NuGet.org publishing to Trusted Publishing (OIDC) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6779455723" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/910" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/910/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/910"&gt;#910&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove legacy UWP (UAP) support and MSBuild.Sdk.Extras by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6707278889" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/905" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/905/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/905"&gt;#905&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove Uno on WinUI 2 (Uno.UI) support by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6714314657" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/906" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/906/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/906"&gt;#906&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add Copilot instructions and validation skill by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6727352385" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/909" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/909/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/909"&gt;#909&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Align all modern .NET projects on .NET 10 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6798053320" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/912" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/912/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/912"&gt;#912&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Split NuGet packages per UI framework (Uwp, WinUI, Uno) by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6801576862" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/913" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/913/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/913"&gt;#913&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update GitHub Actions to their latest stable versions by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6804500251" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/914" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/914/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/914"&gt;#914&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update CsWinRT to 2.3.1 and address AOT analyzer warnings by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6807375673" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/915" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/915/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/915"&gt;#915&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update Uno Platform to 7.0 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6820027210" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/916" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/916/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/916"&gt;#916&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump tooling and remove MSB4011 suppressions by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6854045549" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/919" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/919/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/919"&gt;#919&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix image brushes not rendering on Windows App SDK by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6878705641" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/920" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/920/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/920"&gt;#920&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Make EnumValuesExtension trimming and AOT safe by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6878764975" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/921" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/921/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/921"&gt;#921&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove Surface Dial support from TextBoxExtensions by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6878860778" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/922" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/922/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/922"&gt;#922&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Make TokenizingTextBox and RichSuggestBox items bindable under AOT by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6879003669" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/923" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/923/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/923"&gt;#923&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Replace reflection-based sample bindings with x:Bind by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6902462063" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/929" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/929/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/929"&gt;#929&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix TokenizingTextBox crash when AutoSuggestBox raises TextChanged after unload by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7021466882" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/932" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/932/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/932"&gt;#932&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Implement the Invoke pattern for SettingsCard by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6956671362" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/930" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/930/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/930"&gt;#930&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Enable RadialGauge on Uno Platform by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7057894107" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/945" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/945/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/945"&gt;#945&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Set ColorPicker automation names on Uno too by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056672538" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/944" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/944/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/944"&gt;#944&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workaround from StringExtensions.GetLocalized by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056671641" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/943" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/943/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/943"&gt;#943&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workarounds from SettingsControls by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056670681" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/942" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/942/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/942"&gt;#942&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workaround from MetadataControl by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056669767" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/941" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/941/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/941"&gt;#941&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workarounds from TokenizingTextBox by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056668773" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/940" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/940/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/940"&gt;#940&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workaround from RangeSelector by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056667093" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/939" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/939/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/939"&gt;#939&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workaround from SwitchPresenter by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056666105" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/938" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/938/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/938"&gt;#938&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workarounds from Triggers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056665153" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/937" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/937/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/937"&gt;#937&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workaround from Sizers by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056664110" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/936" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/936/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/936"&gt;#936&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove obsolete Uno workarounds from Segmented by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/MartinZikmund/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/MartinZikmund"&gt;@MartinZikmund&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7056661949" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/935" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/935/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/935"&gt;#935&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update XAML Behaviors to 3.1.0-preview1 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7169113710" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/948" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/948/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/948"&gt;#948&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Support conditional x:Bind pairs in the sample index exporter by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7193830627" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/950" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/950/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/950"&gt;#950&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Use trim-safe XAML behaviors in samples by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7171123644" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/949" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/949/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/949"&gt;#949&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix RichSuggestBox samples crashing under Native AOT by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7197997916" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/951" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/951/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/951"&gt;#951&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update XAML Behaviors to 3.1.0-preview2 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7226454870" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/953" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/953/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/953"&gt;#953&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump version to 9.0 by &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Sergio0694/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Sergio0694"&gt;@Sergio0694&lt;/a&gt; in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7227276288" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/954" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/954/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/954"&gt;#954&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2&gt;Changes&lt;/h2&gt;
-&lt;h3&gt;ASM&lt;/h3&gt;
+&lt;h2&gt;New Contributors&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;[SCA] Report the core library file version as &lt;code&gt;runtime_patches&lt;/code&gt; in telemetry (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7156973025" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10075" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10075/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10075"&gt;#10075&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/azchohfi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/azchohfi"&gt;@azchohfi&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6524005512" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/892" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/892/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/892"&gt;#892&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/lhak/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/lhak"&gt;@lhak&lt;/a&gt; made their first contribution in &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="4779322901" data-permission-text="Title is private" data-url="https://github.com/CommunityToolkit/Windows/issues/868" data-hovercard-type="pull_request" data-hovercard-url="/CommunityToolkit/Windows/pull/868/hovercard" href="https://github.com/CommunityToolkit/Windows/pull/868"&gt;#868&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Miscellaneous&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;[Native Loader] Detect musl on Alpine images without /etc/alpine-release (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7180158738" data-permission-text="Title is private" data-url="https://github.com/DataDog/dd-trace-dotnet/issues/10085" data-hovercard-type="pull_request" data-hovercard-url="/DataDog/dd-trace-dotnet/pull/10085/hovercard" href="https://github.com/DataDog/dd-trace-dotnet/pull/10085"&gt;#10085&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://github.com/DataDog/dd-trace-dotnet/compare/v3.61.0...v3.61.1"&gt;Changes since 3.61.0&lt;/a&gt;&lt;/p&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
-  <entry>
-    <title>MessagePack-CSharp/MessagePack-CSharp - Releases - 2026-12-22</title>
-    <id>https://github.com/MessagePack-CSharp/MessagePack-CSharp#2026-12-22</id>
-    <link href="https://github.com/MessagePack-CSharp/MessagePack-CSharp" />
-    <updated>2026-12-23T04:00:40Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v3.1.13"&gt;v3.1.13&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;p&gt;This security update is for applications using MessagePack 3.x. Upgrade to &lt;a href="https://www.nuget.org/packages/MessagePack/3.1.13" rel="nofollow"&gt;MessagePack 3.1.13&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;Security fixes&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Match the full length of string keys in dynamic object deserialization so that a key with trailing NUL bytes cannot match a shorter member name.&lt;/li&gt;
-&lt;li&gt;Reject malformed LZ4 blocks that could expose data from pooled buffers. Fix an out-of-bounds write in the 32-bit decoder.&lt;/li&gt;
-&lt;li&gt;Limit the length, modifiers, and nesting depth of type names before resolving them. These limits are configurable through &lt;code&gt;MessagePackSecurity&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Assembly version change&lt;/h2&gt;
-&lt;p&gt;Starting with this release, the assembly version is fixed at &lt;code&gt;3.1.0.0&lt;/code&gt; for the 3.1 line (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2310" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2310/hovercard"&gt;#2310&lt;/a&gt;). The NuGet package version is &lt;code&gt;3.1.13&lt;/code&gt;. If your application uses explicit assembly versions or binding redirects, review them when upgrading.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/compare/v3.1.12...v3.1.13"&gt;Full changelog&lt;/a&gt;&lt;/p&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.1.2"&gt;v4.1.2&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;p&gt;&lt;strong&gt;Compatibility note for &lt;code&gt;[DataContract]&lt;/code&gt; collection classes&lt;/strong&gt; (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2374" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2374/hovercard"&gt;#2374&lt;/a&gt;)&lt;/p&gt;
-&lt;p&gt;4.1.2 restores the v3 behavior for collection classes such as &lt;code&gt;[DataContract] class Tags : List&amp;lt;string&amp;gt;&lt;/code&gt;. They serialize as their elements. The collection's own &lt;code&gt;[DataMember]&lt;/code&gt; properties and fields are omitted.&lt;/p&gt;
-&lt;p&gt;If you stored these classes as &lt;strong&gt;root values&lt;/strong&gt; with 4.0.x or 4.1.0–4.1.1, check that data before upgrading. Those versions could write the object's members instead of its elements, so 4.1.2 cannot reliably read those values back as originally intended. For example, a list without data members was stored as an empty array even when it had elements. The missing elements cannot be recovered from those bytes.&lt;/p&gt;
-&lt;p&gt;Deserialization can also succeed with the wrong meaning. For instance, a &lt;code&gt;[DataMember]&lt;/code&gt; string stored as the only field of a &lt;code&gt;List&amp;lt;string&amp;gt;&lt;/code&gt; subclass can be read as the first list element. If you persist both metadata and elements, migrate the old member data using the old schema and use a wrapper object with separate fields for metadata and elements.&lt;/p&gt;
-&lt;h3&gt;Performance&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Faster ASCII string reads and writes, improved UTF-8 handling and less overhead when adjusting string headers (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2365" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2365/hovercard"&gt;#2365&lt;/a&gt;, &lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2375" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2375/hovercard"&gt;#2375&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Faster reads and writes for collections of strings and short collections of primitives (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2371" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2371/hovercard"&gt;#2371&lt;/a&gt;, &lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2372" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2372/hovercard"&gt;#2372&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;More efficient string key matching during deserialization (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2373" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2373/hovercard"&gt;#2373&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Generic types can use a type-level &lt;code&gt;[MessagePackFormatter]&lt;/code&gt; with a compatible generic formatter or factory. This fixes a migration issue that produced MsgPack014 (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2374" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2374/hovercard"&gt;#2374&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;TypeFormatter&lt;/code&gt; and &lt;code&gt;TypelessTypeLoader.LoadAnyType&lt;/code&gt; now reject type names with more than 32 array, pointer or by-ref modifiers or more than 64 levels of bracket nesting. The existing 1,024-character limit still applies (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/commit/27cc47443fe340f220f694c4a6cdb53090c59fba"&gt;27cc4744&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.nuget.org/packages/MessagePack/4.1.2" rel="nofollow"&gt;NuGet&lt;/a&gt; · &lt;a href="https://github.com/Cysharp/MessagePack-CSharp/compare/v4.1.1...v4.1.2"&gt;Full changelog&lt;/a&gt;&lt;/p&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v2.5.315"&gt;v2.5.315&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;p&gt;This security update is for applications using MessagePack 2.x. Upgrade to &lt;a href="https://www.nuget.org/packages/MessagePack/2.5.315" rel="nofollow"&gt;MessagePack 2.5.315&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;Security fixes&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Match the full length of string keys in dynamic object deserialization so that a key with trailing NUL bytes cannot match a shorter member name.&lt;/li&gt;
-&lt;li&gt;Reject malformed LZ4 blocks that could expose data from pooled buffers. Fix an out-of-bounds write in the 32-bit decoder.&lt;/li&gt;
-&lt;li&gt;Limit the length, modifiers, and nesting depth of type names before resolving them. These limits are configurable through &lt;code&gt;MessagePackSecurity&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Other changes&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Restore the missing Unity metadata file for &lt;code&gt;DynamicAssemblyFactory.cs&lt;/code&gt; (&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/pull/2314" data-hovercard-type="pull_request" data-hovercard-url="/Cysharp/MessagePack-CSharp/pull/2314/hovercard"&gt;#2314&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;The standalone &lt;code&gt;MessagePack.Generator&lt;/code&gt; tool (&lt;code&gt;mpc&lt;/code&gt;) is excluded from this release. Its latest 2.5 version remains 2.5.307. Update the runtime package separately.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/compare/v2.5.307...v2.5.315"&gt;Full changelog&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/CommunityToolkit/Windows/compare/8.3.261208...9.0.261223-preview1"&gt;&lt;tt&gt;8.3.261208...9.0.261223-preview1&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
