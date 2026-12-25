@@ -1,37 +1,44 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>Azure/azure-sdk-for-net - Releases</title>
   <link href="https://github.com/Azure/azure-sdk-for-net" />
-  <updated>2026-12-24T04:06:20Z</updated>
+  <updated>2026-12-25T03:52:00Z</updated>
   <id>https://github.com/Azure/azure-sdk-for-net</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-23</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-23</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-24</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-24</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-24T04:06:20Z</updated>
+    <updated>2026-12-25T03:52:00Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1"&gt;Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Chaos_1.2.0"&gt;Azure.ResourceManager.Chaos_1.2.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.1.0-beta.1 (2026-12-21)&lt;/h2&gt;
+                                &lt;h2&gt;1.2.0 (2026-12-10)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Added support for API version &lt;code&gt;2026-11-30-preview&lt;/code&gt;, including cyber recovery configuration profiles and regional resiliency goals.&lt;/li&gt;
-&lt;li&gt;Exposed the zonal and regional resiliency requirement models on unified resilience goals.&lt;/li&gt;
+&lt;li&gt;Stable release targeting API version &lt;code&gt;2026-11-01&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1"&gt;Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerService_1.11.0"&gt;Azure.ResourceManager.ContainerService_1.11.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.0.0-beta.1 (2026-12-21)&lt;/h2&gt;
+                                &lt;h2&gt;1.11.0 (2026-12-22)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Initial preview of the Azure Migrate Container Apps Assessments management client library.&lt;/li&gt;
-&lt;li&gt;Create, retrieve, list, and delete Container Apps migration assessments.&lt;/li&gt;
-&lt;li&gt;Retrieve assessment configuration, assessed web applications, managed-environment recommendations, summaries, cost details, and report download links.&lt;/li&gt;
+&lt;li&gt;Upgraded api-version to 2026-10-01.&lt;/li&gt;
+&lt;li&gt;Added control-plane scaling configuration with &lt;code&gt;ManagedClusterControlPlaneScalingSize&lt;/code&gt; values &lt;code&gt;H2&lt;/code&gt;, &lt;code&gt;H4&lt;/code&gt;, &lt;code&gt;H8&lt;/code&gt;, and &lt;code&gt;Disabled&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ContainerServiceOSSku.Ubuntu2604&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;ArmClient.GetManagedClusterUpgradeProfileResource&lt;/code&gt; and &lt;code&gt;ArmClient.GetAgentPoolUpgradeProfileResource&lt;/code&gt; now throw &lt;code&gt;ArgumentException&lt;/code&gt; when an upgrade-profile resource ID has a singleton name other than &lt;code&gt;default&lt;/code&gt; (compared case-insensitively). This validation is by design: these resources always send requests to &lt;code&gt;/upgradeProfiles/default&lt;/code&gt;; previously, a different name such as &lt;code&gt;latest&lt;/code&gt; was accepted but did not change the request target. Use the corresponding resource type's &lt;code&gt;CreateResourceIdentifier&lt;/code&gt; method to construct a matching ID.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Preview-only APIs introduced in &lt;code&gt;1.11.0-beta.1&lt;/code&gt; are not included in this stable release targeting API version &lt;code&gt;2026-10-01&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
