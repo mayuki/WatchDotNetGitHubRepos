@@ -1,44 +1,176 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-25T03:52:31Z</updated>
+  <updated>2026-12-26T03:50:12Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-24</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-24</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-25</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-25</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-25T03:52:00Z</updated>
+    <updated>2026-12-26T03:49:49Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Chaos_1.2.0"&gt;Azure.ResourceManager.Chaos_1.2.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1"&gt;Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.2.0 (2026-12-10)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.1 (2026-09-07)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Stable release targeting API version &lt;code&gt;2026-11-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Initial release of the Azure Resource Manager App Service SRE Agent client library.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerService_1.11.0"&gt;Azure.ResourceManager.ContainerService_1.11.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Commerce_1.0.0-beta.1"&gt;Azure.ResourceManager.Commerce_1.0.0-beta.1&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.11.0 (2026-12-22)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.0-beta.1 (2026-08-17)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Upgraded api-version to 2026-10-01.&lt;/li&gt;
-&lt;li&gt;Added control-plane scaling configuration with &lt;code&gt;ManagedClusterControlPlaneScalingSize&lt;/code&gt; values &lt;code&gt;H2&lt;/code&gt;, &lt;code&gt;H4&lt;/code&gt;, &lt;code&gt;H8&lt;/code&gt;, and &lt;code&gt;Disabled&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;ContainerServiceOSSku.Ubuntu2604&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Initial release of the Azure.ResourceManager.Commerce library, providing management-plane support for Commerce resources.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Resources.Deployments_1.1.0"&gt;Azure.ResourceManager.Resources.Deployments_1.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.1.0 (2026-11-10)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;code&gt;ArmClient.GetManagedClusterUpgradeProfileResource&lt;/code&gt; and &lt;code&gt;ArmClient.GetAgentPoolUpgradeProfileResource&lt;/code&gt; now throw &lt;code&gt;ArgumentException&lt;/code&gt; when an upgrade-profile resource ID has a singleton name other than &lt;code&gt;default&lt;/code&gt; (compared case-insensitively). This validation is by design: these resources always send requests to &lt;code&gt;/upgradeProfiles/default&lt;/code&gt;; previously, a different name such as &lt;code&gt;latest&lt;/code&gt; was accepted but did not change the request target. Use the corresponding resource type's &lt;code&gt;CreateResourceIdentifier&lt;/code&gt; method to construct a matching ID.&lt;/li&gt;
+&lt;li&gt;Updated to support API version &lt;code&gt;2026-06-01&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Other Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Preview-only APIs introduced in &lt;code&gt;1.11.0-beta.1&lt;/code&gt; are not included in this stable release targeting API version &lt;code&gt;2026-10-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Retained &lt;code&gt;ExtensionConfigPropertyType&lt;/code&gt;, &lt;code&gt;ArmDeploymentExtensionConfigItem.ExtensionConfigPropertyType&lt;/code&gt;, and the existing model factory signature for compatibility with SDK version &lt;code&gt;1.0.0&lt;/code&gt;, although API version &lt;code&gt;2026-06-01&lt;/code&gt; no longer defines the extension configuration &lt;code&gt;type&lt;/code&gt; property.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AgriculturePlatform_1.0.0-beta.3"&gt;Azure.ResourceManager.AgriculturePlatform_1.0.0-beta.3&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.0.0-beta.3 (2026-10-15)&lt;/h2&gt;
+&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Changed &lt;code&gt;AgricultureServiceConfig.InstanceUri&lt;/code&gt; from &lt;code&gt;string&lt;/code&gt; to &lt;code&gt;System.Uri&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Changed &lt;code&gt;DataConnectorCredentials.KeyVaultUri&lt;/code&gt; from &lt;code&gt;string&lt;/code&gt; to &lt;code&gt;System.Uri&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ServiceFabricManagedClusters_1.4.0-beta.2"&gt;Azure.ResourceManager.ServiceFabricManagedClusters_1.4.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.4.0-beta.2 (2026-12-16)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Upgraded to API version &lt;code&gt;2026-09-01-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added Instance Mix support through &lt;code&gt;ServiceFabricManagedNodeTypeSkuProfile&lt;/code&gt;, ranked VM sizes, and allocation strategies.&lt;/li&gt;
+&lt;li&gt;Added configurable caching, write acceleration, IOPS, and throughput for primary and additional data disks.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ReimageAllDisks&lt;/code&gt; for single-node recovery, including the OS disk and all data disks.&lt;/li&gt;
+&lt;li&gt;Disk throughput properties use &lt;code&gt;MBps&lt;/code&gt; casing to indicate megabytes per second, consistent with the Compute SDK.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Breaking Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Expanded the &lt;code&gt;NodeTypeVmssDataDisk&lt;/code&gt; and &lt;code&gt;ServiceFabricManagedNodeTypeData&lt;/code&gt; model factory methods with Instance Mix and data disk configuration parameters. Callers using positional arguments must update for the new parameter order; named arguments and object initializers are recommended.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;HostEndpointSettings&lt;/code&gt; to &lt;code&gt;ProxyAgentHostEndpointSettings&lt;/code&gt;, &lt;code&gt;SfmcOperationStatus&lt;/code&gt; to &lt;code&gt;ServiceFabricManagedClusterOperationStatus&lt;/code&gt;, and &lt;code&gt;FaultSimulationContentWrapper&lt;/code&gt; to &lt;code&gt;StartFaultSimulationContent&lt;/code&gt; to provide descriptive, contextual names.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ManagedOps_1.0.0-beta.2"&gt;Azure.ResourceManager.ManagedOps_1.0.0-beta.2&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;h2&gt;1.0.0-beta.2 (2026-12-15)&lt;/h2&gt;
+&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated the default API version for &lt;code&gt;Microsoft.ManagedOps&lt;/code&gt; to &lt;code&gt;2026-01-06-preview&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ManagedOpsErrorDetails&lt;/code&gt; and exposed &lt;code&gt;ErrorDetails&lt;/code&gt; on service information models (&lt;code&gt;ManagedOpsAzureMonitorInformation&lt;/code&gt;, &lt;code&gt;ManagedOpsChangeTrackingInformation&lt;/code&gt;, &lt;code&gt;ManagedOpsUpdateManagerInformation&lt;/code&gt;, &lt;code&gt;ManagedOpsGuestConfigurationInformation&lt;/code&gt;, &lt;code&gt;ManagedOpsDefenderForServersInformation&lt;/code&gt;, and &lt;code&gt;ManagedOpsDefenderCspmInformation&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ManagedOpsProvisioningState.Accepted&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;ManagedOpsSkuName&lt;/code&gt; and &lt;code&gt;ManagedOpsSkuTier&lt;/code&gt; extensible enums, public constructor &lt;code&gt;ManagedOpsSku(ManagedOpsSkuName, ManagedOpsSkuTier)&lt;/code&gt;, and setter on &lt;code&gt;ManagedOpsProperties.Sku&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Exposed &lt;code&gt;ManagedOpsUpdateManagerInformation&lt;/code&gt;, &lt;code&gt;ManagedOpsGuestConfigurationInformation&lt;/code&gt;, &lt;code&gt;ManagedOpsDefenderForServersInformation&lt;/code&gt;, and &lt;code&gt;ManagedOpsDefenderCspmInformation&lt;/code&gt; publicly and added corresponding factory methods on &lt;code&gt;ArmManagedOpsModelFactory&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Changed &lt;code&gt;ManagedOpsSku.Name&lt;/code&gt; and &lt;code&gt;ManagedOpsSku.Tier&lt;/code&gt; from &lt;code&gt;string&lt;/code&gt; to &lt;code&gt;ManagedOpsSkuName&lt;/code&gt; and &lt;code&gt;ManagedOpsSkuTier&lt;/code&gt;, and updated &lt;code&gt;ArmManagedOpsModelFactory.ManagedOpsSku&lt;/code&gt; accordingly.&lt;/li&gt;
+&lt;li&gt;Removed flattened enablement-status properties on &lt;code&gt;ManagedOpsServiceInformation&lt;/code&gt; (&lt;code&gt;AzureUpdateManagerEnablementStatus&lt;/code&gt;, &lt;code&gt;AzurePolicyAndMachineEnablementStatus&lt;/code&gt;, &lt;code&gt;DefenderForServersEnablementStatus&lt;/code&gt;, and &lt;code&gt;DefenderCspmEnablementStatus&lt;/code&gt;) in favor of the service information properties (&lt;code&gt;AzureUpdateManager&lt;/code&gt;, &lt;code&gt;AzurePolicyAndMachineConfiguration&lt;/code&gt;, &lt;code&gt;DefenderForServers&lt;/code&gt;, and &lt;code&gt;DefenderCspm&lt;/code&gt;), and updated &lt;code&gt;ArmManagedOpsModelFactory.ManagedOpsServiceInformation&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Renamed &lt;code&gt;ManagedOpsDesiredConfigurationUpdate&lt;/code&gt; to &lt;code&gt;ManagedOpsDesiredConfigurationPatch&lt;/code&gt; and updated &lt;code&gt;ManagedOpPatch.ManagedOpUpdateDesiredConfiguration&lt;/code&gt; accordingly.&lt;/li&gt;
+&lt;li&gt;Updated &lt;code&gt;Azure.Core&lt;/code&gt; dependency to &lt;code&gt;1.65.0&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>mysql-net/MySqlConnector - Releases - 2026-12-25</title>
+    <id>https://github.com/mysql-net/MySqlConnector#2026-12-25</id>
+    <link href="https://github.com/mysql-net/MySqlConnector" />
+    <updated>2026-12-26T03:50:07Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/mysql-net/MySqlConnector/releases/tag/3.1.0"&gt;3.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;Fix &lt;a title="GHSA-7mx5-fvfm-f6jj" href="https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-7mx5-fvfm-f6jj"&gt;GHSA-7mx5-fvfm-f6jj&lt;/a&gt;: Authentication relay by MitM attacker when TLS certificate validation is deferred.
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; MariaDB zero-configuration TLS (which validates an untrusted server certificate after authentication, using the password) is now only used when the new &lt;code&gt;DeferCertificateValidation=True&lt;/code&gt; connection string option is set.&lt;/li&gt;
+&lt;li&gt;By default, with &lt;code&gt;SslMode=VerifyCA&lt;/code&gt; or &lt;code&gt;VerifyFull&lt;/code&gt;, a server certificate that isn't trusted by the OS or by &lt;code&gt;SslCa&lt;/code&gt; now causes the TLS handshake to fail.&lt;/li&gt;
+&lt;li&gt;With &lt;code&gt;DeferCertificateValidation=True&lt;/code&gt;, the connection fails before an authentication response is sent if the authentication method and password can't be used to validate the certificate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Fix &lt;a href="https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-w59r-f6h9-v29h"&gt;GHSA-w59r-f6h9-v29h&lt;/a&gt;: Forged and expired server certificates accepted when &lt;code&gt;SslCa&lt;/code&gt; is used.
+&lt;ul&gt;
+&lt;li&gt;The server's own certificate (not the last certificate in the chain it sent) is now validated against the &lt;code&gt;SslCa&lt;/code&gt; certificates.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; With &lt;code&gt;SslMode=VerifyFull&lt;/code&gt; and &lt;code&gt;SslCa&lt;/code&gt;, a revoked server certificate is now rejected unless &lt;code&gt;SkipCertificateRevocationCheck=True&lt;/code&gt; is set.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Fix &lt;a href="https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-jx6c-6rxp-3j2m"&gt;GHSA-jx6c-6rxp-3j2m&lt;/a&gt;: Windows credentials sent to an unverified server that requests GSSAPI authentication.
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; &lt;code&gt;auth_gssapi_client&lt;/code&gt; authentication is now only used if &lt;code&gt;ServerSPN&lt;/code&gt; is set or no password is specified.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; A command now throws &lt;code&gt;InvalidOperationException&lt;/code&gt; if its connection is enlisted in a &lt;code&gt;System.Transactions.Transaction&lt;/code&gt; that has completed (e.g., a &lt;code&gt;TransactionScope&lt;/code&gt; that timed out) but is still the ambient transaction.
+&lt;ul&gt;
+&lt;li&gt;Previously, the command was executed (and committed) outside any transaction.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; &lt;code&gt;CertificatePassword&lt;/code&gt; is stripped from &lt;code&gt;MySqlConnection.ConnectionString&lt;/code&gt; once the connection has been opened, as is already done for &lt;code&gt;Password&lt;/code&gt;, unless &lt;code&gt;PersistSecurityInfo=True&lt;/code&gt;.
+&lt;ul&gt;
+&lt;li&gt;It is also no longer included in the default pool name used for metrics or logged when a connection pool is created.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;MySqlDataSourceBuilder.UseKillQueryStatement&lt;/code&gt;: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1702" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1702/hovercard"&gt;#1702&lt;/a&gt;.
+&lt;ul&gt;
+&lt;li&gt;This can be used to cancel commands with &lt;code&gt;CALL mysql.rds_kill_query(id)&lt;/code&gt; on Amazon RDS and Aurora.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;MySqlDataSource.Name&lt;/code&gt;: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1698" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1698/hovercard"&gt;#1698&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Fix crash when a &lt;code&gt;TransactionScope&lt;/code&gt; times out and its connection is lost or in use: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1711" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1711/hovercard"&gt;#1711&lt;/a&gt;, &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/745" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/745/hovercard"&gt;#745&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Harden MySqlConnector against malformed responses from a malicious server.&lt;/li&gt;
+&lt;li&gt;Apply &lt;code&gt;ConnectionTimeout&lt;/code&gt; to the rest of the connection attempt after the TLS handshake has started.
+&lt;ul&gt;
+&lt;li&gt;Previously, a server that stopped responding after the TLS handshake would block &lt;code&gt;Open&lt;/code&gt; indefinitely.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Use &lt;code&gt;TlsVersion&lt;/code&gt;, &lt;code&gt;TlsCipherSuites&lt;/code&gt;, and &lt;code&gt;CancellationTimeout&lt;/code&gt; for the connections that are opened to cancel a command or to follow a server redirection.&lt;/li&gt;
+&lt;li&gt;Fix &lt;code&gt;caching_sha2_password&lt;/code&gt; authentication over a Unix domain socket: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1697" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1697/hovercard"&gt;#1697&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Fix the periodic password provider running after &lt;code&gt;MySqlDataSource&lt;/code&gt; is disposed: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1701" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1701/hovercard"&gt;#1701&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Fix responses being read for the wrong command after &lt;code&gt;BeginTransaction&lt;/code&gt; fails to set the isolation level when pipelining is enabled.&lt;/li&gt;
+&lt;li&gt;Fix a prepared command with an enum parameter that has &lt;code&gt;MySqlDbType.String&lt;/code&gt; or &lt;code&gt;MySqlDbType.VarChar&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fix parameters not being substituted after a comment that ends with &lt;code&gt;**/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fix some &lt;code&gt;float&lt;/code&gt; and &lt;code&gt;TimeSpan&lt;/code&gt; parameter values being omitted from the SQL sent to the server.&lt;/li&gt;
+&lt;li&gt;Fix quoting of file names and delimiters in &lt;code&gt;MySqlBulkLoader&lt;/code&gt; with &lt;code&gt;NoBackslashEscapes=True&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fix &lt;code&gt;MySqlBulkCopy&lt;/code&gt; for a destination column whose name contains a backtick.&lt;/li&gt;
+&lt;li&gt;Fix exponential time to parse a stored procedure parameter whose quoted name contains a comma.&lt;/li&gt;
+&lt;li&gt;Fix "Bad Data" exception when loading some &lt;code&gt;SslKey&lt;/code&gt; private keys on .NET Framework.&lt;/li&gt;
+&lt;li&gt;Fix a private key file being left in the user's key store for each connection that uses &lt;code&gt;SslKey&lt;/code&gt; on Windows (.NET Framework and &lt;code&gt;netstandard2.1&lt;/code&gt; builds).&lt;/li&gt;
+&lt;li&gt;Thanks to &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/j-rally/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/j-rally"&gt;@j-rally&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/euriconicacio/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/euriconicacio"&gt;@euriconicacio&lt;/a&gt;, and &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/HLMLSAMDO/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/HLMLSAMDO"&gt;@HLMLSAMDO&lt;/a&gt; for contributions to this release.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;

@@ -1,6 +1,79 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>mysql-net/MySqlConnector - Releases</title>
   <link href="https://github.com/mysql-net/MySqlConnector" />
-  <updated>2026-12-25T03:52:24Z</updated>
+  <updated>2026-12-26T03:50:07Z</updated>
   <id>https://github.com/mysql-net/MySqlConnector</id>
+  <entry>
+    <title>mysql-net/MySqlConnector - Releases - 2026-12-25</title>
+    <id>https://github.com/mysql-net/MySqlConnector#2026-12-25</id>
+    <link href="https://github.com/mysql-net/MySqlConnector" />
+    <updated>2026-12-26T03:50:07Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/mysql-net/MySqlConnector/releases/tag/3.1.0"&gt;3.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;Fix &lt;a title="GHSA-7mx5-fvfm-f6jj" href="https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-7mx5-fvfm-f6jj"&gt;GHSA-7mx5-fvfm-f6jj&lt;/a&gt;: Authentication relay by MitM attacker when TLS certificate validation is deferred.
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; MariaDB zero-configuration TLS (which validates an untrusted server certificate after authentication, using the password) is now only used when the new &lt;code&gt;DeferCertificateValidation=True&lt;/code&gt; connection string option is set.&lt;/li&gt;
+&lt;li&gt;By default, with &lt;code&gt;SslMode=VerifyCA&lt;/code&gt; or &lt;code&gt;VerifyFull&lt;/code&gt;, a server certificate that isn't trusted by the OS or by &lt;code&gt;SslCa&lt;/code&gt; now causes the TLS handshake to fail.&lt;/li&gt;
+&lt;li&gt;With &lt;code&gt;DeferCertificateValidation=True&lt;/code&gt;, the connection fails before an authentication response is sent if the authentication method and password can't be used to validate the certificate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Fix &lt;a href="https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-w59r-f6h9-v29h"&gt;GHSA-w59r-f6h9-v29h&lt;/a&gt;: Forged and expired server certificates accepted when &lt;code&gt;SslCa&lt;/code&gt; is used.
+&lt;ul&gt;
+&lt;li&gt;The server's own certificate (not the last certificate in the chain it sent) is now validated against the &lt;code&gt;SslCa&lt;/code&gt; certificates.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; With &lt;code&gt;SslMode=VerifyFull&lt;/code&gt; and &lt;code&gt;SslCa&lt;/code&gt;, a revoked server certificate is now rejected unless &lt;code&gt;SkipCertificateRevocationCheck=True&lt;/code&gt; is set.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Fix &lt;a href="https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-jx6c-6rxp-3j2m"&gt;GHSA-jx6c-6rxp-3j2m&lt;/a&gt;: Windows credentials sent to an unverified server that requests GSSAPI authentication.
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; &lt;code&gt;auth_gssapi_client&lt;/code&gt; authentication is now only used if &lt;code&gt;ServerSPN&lt;/code&gt; is set or no password is specified.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; A command now throws &lt;code&gt;InvalidOperationException&lt;/code&gt; if its connection is enlisted in a &lt;code&gt;System.Transactions.Transaction&lt;/code&gt; that has completed (e.g., a &lt;code&gt;TransactionScope&lt;/code&gt; that timed out) but is still the ambient transaction.
+&lt;ul&gt;
+&lt;li&gt;Previously, the command was executed (and committed) outside any transaction.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; &lt;code&gt;CertificatePassword&lt;/code&gt; is stripped from &lt;code&gt;MySqlConnection.ConnectionString&lt;/code&gt; once the connection has been opened, as is already done for &lt;code&gt;Password&lt;/code&gt;, unless &lt;code&gt;PersistSecurityInfo=True&lt;/code&gt;.
+&lt;ul&gt;
+&lt;li&gt;It is also no longer included in the default pool name used for metrics or logged when a connection pool is created.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;MySqlDataSourceBuilder.UseKillQueryStatement&lt;/code&gt;: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1702" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1702/hovercard"&gt;#1702&lt;/a&gt;.
+&lt;ul&gt;
+&lt;li&gt;This can be used to cancel commands with &lt;code&gt;CALL mysql.rds_kill_query(id)&lt;/code&gt; on Amazon RDS and Aurora.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;MySqlDataSource.Name&lt;/code&gt;: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1698" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1698/hovercard"&gt;#1698&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Fix crash when a &lt;code&gt;TransactionScope&lt;/code&gt; times out and its connection is lost or in use: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1711" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1711/hovercard"&gt;#1711&lt;/a&gt;, &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/745" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/745/hovercard"&gt;#745&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Harden MySqlConnector against malformed responses from a malicious server.&lt;/li&gt;
+&lt;li&gt;Apply &lt;code&gt;ConnectionTimeout&lt;/code&gt; to the rest of the connection attempt after the TLS handshake has started.
+&lt;ul&gt;
+&lt;li&gt;Previously, a server that stopped responding after the TLS handshake would block &lt;code&gt;Open&lt;/code&gt; indefinitely.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Use &lt;code&gt;TlsVersion&lt;/code&gt;, &lt;code&gt;TlsCipherSuites&lt;/code&gt;, and &lt;code&gt;CancellationTimeout&lt;/code&gt; for the connections that are opened to cancel a command or to follow a server redirection.&lt;/li&gt;
+&lt;li&gt;Fix &lt;code&gt;caching_sha2_password&lt;/code&gt; authentication over a Unix domain socket: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1697" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1697/hovercard"&gt;#1697&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Fix the periodic password provider running after &lt;code&gt;MySqlDataSource&lt;/code&gt; is disposed: &lt;a href="https://github.com/mysql-net/MySqlConnector/issues/1701" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1701/hovercard"&gt;#1701&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Fix responses being read for the wrong command after &lt;code&gt;BeginTransaction&lt;/code&gt; fails to set the isolation level when pipelining is enabled.&lt;/li&gt;
+&lt;li&gt;Fix a prepared command with an enum parameter that has &lt;code&gt;MySqlDbType.String&lt;/code&gt; or &lt;code&gt;MySqlDbType.VarChar&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fix parameters not being substituted after a comment that ends with &lt;code&gt;**/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fix some &lt;code&gt;float&lt;/code&gt; and &lt;code&gt;TimeSpan&lt;/code&gt; parameter values being omitted from the SQL sent to the server.&lt;/li&gt;
+&lt;li&gt;Fix quoting of file names and delimiters in &lt;code&gt;MySqlBulkLoader&lt;/code&gt; with &lt;code&gt;NoBackslashEscapes=True&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fix &lt;code&gt;MySqlBulkCopy&lt;/code&gt; for a destination column whose name contains a backtick.&lt;/li&gt;
+&lt;li&gt;Fix exponential time to parse a stored procedure parameter whose quoted name contains a comma.&lt;/li&gt;
+&lt;li&gt;Fix "Bad Data" exception when loading some &lt;code&gt;SslKey&lt;/code&gt; private keys on .NET Framework.&lt;/li&gt;
+&lt;li&gt;Fix a private key file being left in the user's key store for each connection that uses &lt;code&gt;SslKey&lt;/code&gt; on Windows (.NET Framework and &lt;code&gt;netstandard2.1&lt;/code&gt; builds).&lt;/li&gt;
+&lt;li&gt;Thanks to &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/j-rally/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/j-rally"&gt;@j-rally&lt;/a&gt;, &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/euriconicacio/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/euriconicacio"&gt;@euriconicacio&lt;/a&gt;, and &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/HLMLSAMDO/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/HLMLSAMDO"&gt;@HLMLSAMDO&lt;/a&gt; for contributions to this release.&lt;/li&gt;
+&lt;/ul&gt;
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
 </feed>
