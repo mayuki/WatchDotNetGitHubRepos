@@ -1,44 +1,37 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>Azure/azure-sdk-for-net - Releases</title>
   <link href="https://github.com/Azure/azure-sdk-for-net" />
-  <updated>2026-12-30T04:08:21Z</updated>
+  <updated>2026-12-31T04:19:54Z</updated>
   <id>https://github.com/Azure/azure-sdk-for-net</id>
   <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-29</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-29</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-30</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-30</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-30T04:08:21Z</updated>
+    <updated>2026-12-31T04:19:54Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1"&gt;Azure.ResourceManager.Network_1.19.0-beta.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PureStorageBlock_1.1.0"&gt;Azure.ResourceManager.PureStorageBlock_1.1.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.19.0-beta.1 (2026-12-23)&lt;/h2&gt;
+                                &lt;h2&gt;1.1.0 (2026-12-25)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Upgraded the default Network API version from 2026-05-01 to 2026-07-01.&lt;/li&gt;
-&lt;li&gt;Added IPv6 address support for Azure Firewall hub IP addresses.&lt;/li&gt;
-&lt;li&gt;Added geo-linked network security perimeters with creation mode and remote perimeter resource ID settings.&lt;/li&gt;
-&lt;li&gt;Added Application Gateway TLS server name indication settings for probes and backend settings, including certificate chain, expiry, and server name validation options.&lt;/li&gt;
+&lt;li&gt;Added support for API version &lt;code&gt;2026-10-01&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added management resources and collections for Volume Groups (&lt;code&gt;PureStorageVolumeGroupResource&lt;/code&gt;, &lt;code&gt;PureStorageVolumeGroupCollection&lt;/code&gt;), Recoverable Volume Groups (&lt;code&gt;PureStorageRecoverableVolumeGroupResource&lt;/code&gt;, &lt;code&gt;PureStorageRecoverableVolumeGroupCollection&lt;/code&gt;), Volume Group Snapshots (&lt;code&gt;PureStorageVolumeGroupSnapshotResource&lt;/code&gt;, &lt;code&gt;PureStorageVolumeGroupSnapshotCollection&lt;/code&gt;), and PureStorage Volumes (&lt;code&gt;PureStorageVolumeResource&lt;/code&gt;, &lt;code&gt;PureStorageVolumeCollection&lt;/code&gt;), including POST-based snapshot listing (&lt;code&gt;PureStorageVolumeGroupResource.GetSnapshots&lt;/code&gt; / &lt;code&gt;GetSnapshotsAsync&lt;/code&gt; returning &lt;code&gt;PureStorageVolumeGroupSnapshotPostListResult&lt;/code&gt;) and volume/volume group overwrite and recovery operations.&lt;/li&gt;
+&lt;li&gt;Added Platform Console settings and authentication support (&lt;code&gt;PlatformConsoleSettings&lt;/code&gt;, &lt;code&gt;PlatformConsoleAuthenticationConfiguration&lt;/code&gt;, &lt;code&gt;PlatformConsoleAuthenticationResult&lt;/code&gt;, and &lt;code&gt;PureStoragePoolResource.ConfigurePlatformConsoleAuthentication&lt;/code&gt; / &lt;code&gt;ConfigurePlatformConsoleAuthenticationAsync&lt;/code&gt;), as well as iSCSI connection parameters (&lt;code&gt;PureStorageIscsiEndpoint&lt;/code&gt;, &lt;code&gt;PureStorageBlockConnectionParametersResult&lt;/code&gt;, and &lt;code&gt;PureStorageVolumeGroupResource.GetConnectionParameters&lt;/code&gt; / &lt;code&gt;GetConnectionParametersAsync&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Added SaaS resource activation and linking operations (&lt;code&gt;ActivatePureStorageSaaSResource&lt;/code&gt; / &lt;code&gt;ActivatePureStorageSaaSResourceAsync&lt;/code&gt;, &lt;code&gt;PureStorageReservationResource.LinkSaaS&lt;/code&gt; / &lt;code&gt;LinkSaaSAsync&lt;/code&gt;, and &lt;code&gt;PureStorageReservationResource.GetLatestLinkedSaaS&lt;/code&gt; / &lt;code&gt;GetLatestLinkedSaaSAsync&lt;/code&gt;) and associated content/result models.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;PureStoragePoolPatch.Properties&lt;/code&gt; (&lt;code&gt;PureStoragePoolUpdateProperties&lt;/code&gt;) to support updating both provisioned bandwidth and Platform Console settings, while preserving &lt;code&gt;PureStoragePoolPatch.StoragePoolUpdateProvisionedBandwidthMbPerSec&lt;/code&gt; as a hidden backward-compatibility property.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Breaking Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;code&gt;NetworkSecurityPerimeterCollection.CreateOrUpdate&lt;/code&gt; and &lt;code&gt;CreateOrUpdateAsync&lt;/code&gt; now return polling long-running operations. When passing &lt;code&gt;WaitUntil.Started&lt;/code&gt;, wait for completion with &lt;code&gt;WaitForCompletion&lt;/code&gt;/&lt;code&gt;WaitForCompletionAsync&lt;/code&gt;, or poll with &lt;code&gt;UpdateStatus&lt;/code&gt;/&lt;code&gt;UpdateStatusAsync&lt;/code&gt; until &lt;code&gt;HasCompleted&lt;/code&gt; is true, before reading &lt;code&gt;Value&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;The sync and async AVS connection actions (&lt;code&gt;DisableAvsConnection&lt;/code&gt;, &lt;code&gt;EnableAvsConnection&lt;/code&gt;, &lt;code&gt;FinalizeAvsConnection&lt;/code&gt;, and &lt;code&gt;RepairAvsConnection&lt;/code&gt;) now use &lt;code&gt;Azure-AsyncOperation&lt;/code&gt; instead of &lt;code&gt;Location&lt;/code&gt; for long-running operation completion with API version &lt;code&gt;2026-10-01&lt;/code&gt;. Equivalent live-service completion semantics are assumed and have not been verified.&lt;/li&gt;
 &lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2"&gt;Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;1.3.0-beta.2 (2026-12-29)&lt;/h2&gt;
-&lt;h3&gt;Features Added&lt;/h3&gt;
+&lt;h3&gt;Other Changes&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Upgraded API version to &lt;code&gt;2026-09-25-preview&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added Marketplace offer and plan discovery via &lt;code&gt;PaloAltoNetworksMarketplaceOfferResource&lt;/code&gt; and &lt;code&gt;PaloAltoNetworksMarketplaceOfferCollection&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added Strata Cloud Manager link-code resolution (&lt;code&gt;ResolveStrataCloudManager&lt;/code&gt; / &lt;code&gt;ResolveStrataCloudManagerAsync&lt;/code&gt;) and &lt;code&gt;StrataCloudManagerConfiguration&lt;/code&gt; support on firewall create and update payloads.&lt;/li&gt;
-&lt;li&gt;Added firewall deployment and traffic settings, including &lt;code&gt;FirewallMode&lt;/code&gt;, &lt;code&gt;SessionDrainTimeoutInMinutes&lt;/code&gt;, frontend &lt;code&gt;IdleTimeoutInMinutes&lt;/code&gt;/&lt;code&gt;LoadDistribution&lt;/code&gt;/&lt;code&gt;TcpReset&lt;/code&gt;, and network profile &lt;code&gt;OutboundIdleTimeoutInMinutes&lt;/code&gt;/&lt;code&gt;OutboundTcpReset&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Additional service/live/recorded scenario tests are not a prerequisite for this stable release, and the release does not wait for service-team test coverage. The SDK continues to follow the published &lt;code&gt;Azure-AsyncOperation&lt;/code&gt; response contract for &lt;code&gt;LinkSaaS&lt;/code&gt;; its live completion response remains unverified.&lt;/li&gt;
+&lt;li&gt;Preserved the GA patch properties and model factory parameter names and optional defaults after the generator renamed synthesized update models. Also preserved the prefixed &lt;code&gt;PureStoragePoolPatch.PureStoragePoolUpdateProvisionedBandwidthMbPerSec&lt;/code&gt; property and the &lt;code&gt;pureStorageAvs*UpdateSoftDeletion&lt;/code&gt; factory parameter names from the unreleased main-branch API.&lt;/li&gt;
+&lt;li&gt;Preserved &lt;code&gt;PureStoragePoolPatch&lt;/code&gt; model factory calls with a &lt;code&gt;null&lt;/code&gt; or &lt;code&gt;default&lt;/code&gt; bandwidth argument by suppressing the conflicting properties-wrapper overload. Platform Console settings remain available through the returned patch's &lt;code&gt;Properties&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;

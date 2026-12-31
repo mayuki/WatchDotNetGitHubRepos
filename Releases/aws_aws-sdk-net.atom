@@ -1,60 +1,46 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>aws/aws-sdk-net - Releases</title>
   <link href="https://github.com/aws/aws-sdk-net" />
-  <updated>2026-12-30T04:08:20Z</updated>
+  <updated>2026-12-31T04:19:53Z</updated>
   <id>https://github.com/aws/aws-sdk-net</id>
   <entry>
-    <title>aws/aws-sdk-net - Releases - 2026-12-29</title>
-    <id>https://github.com/aws/aws-sdk-net#2026-12-29</id>
+    <title>aws/aws-sdk-net - Releases - 2026-12-30</title>
+    <id>https://github.com/aws/aws-sdk-net#2026-12-30</id>
     <link href="https://github.com/aws/aws-sdk-net" />
-    <updated>2026-12-30T04:08:20Z</updated>
+    <updated>2026-12-31T04:19:53Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.32.0"&gt;4.1.32.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.33.0"&gt;4.1.33.0&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h3&gt;4.1.32.0 (2026-12-29 19:13 UTC)&lt;/h3&gt;
+                                &lt;h3&gt;4.1.33.0 (2026-12-30 19:22 UTC)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;BedrockAgentCore (4.1.102.0)
+&lt;li&gt;BedrockAgentCoreControl (4.1.104.0)
 &lt;ul&gt;
-&lt;li&gt;Adds a completionCode parameter to CompleteResourceTokenAuth. Pass back the single-use code that is appended to the authorization redirect, so that completing a session requires having received that redirect rather than only knowing the session URI.&lt;/li&gt;
+&lt;li&gt;Prompt Caching support for custom evaluators&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;BedrockAgentCoreControl (4.1.103.0)
+&lt;li&gt;Connect (4.1.104.0)
 &lt;ul&gt;
-&lt;li&gt;Amazon Bedrock AgentCore Gateway Lambda targets now support an optional propagatedHeadersEncoding setting which now optionally passes propagated headers and query parameters as strings to strongly typed functions.&lt;/li&gt;
+&lt;li&gt;Amazon Connect now supports agent proficiency levels from 0 to 10. New SearchTaskTemplates API allows for users to search for task templates based on task template name, task template description, field names, and field descriptions. CreateTaskTemplate now supports tag-on-create capabilities.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Connect (4.1.103.0)
+&lt;li&gt;EMRContainers (4.1.101.0)
 &lt;ul&gt;
-&lt;li&gt;Amazon Connect custom metrics can now read data from related event sources via RelatedEventSources and PrimaryEventSource in CreateMetric and UpdateMetricContent. DescribeMetric and SearchMetrics return them. GetMetricDataV2 adds SnapshotTimes to return select metrics at specific instants.&lt;/li&gt;
+&lt;li&gt;This feature adds managedLogs and the S3 log encryptionKeyArn to job template monitoring configuration.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;DSQL (4.1.103.0)
+&lt;li&gt;SageMaker (4.1.105.0)
 &lt;ul&gt;
-&lt;li&gt;Adds support for major version upgrades in Amazon Aurora DSQL with UpdateCluster&lt;/li&gt;
+&lt;li&gt;Adds the SecurityConfig parameter to CreateHub and DescribeHub to encrypt hub content with a customer managed AWS KMS key. Adds the IncludedData parameter to DescribeHubContent. Set it to MetadataOnly to retrieve metadata without decrypt permission on the key (default AllData returns full content).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;MediaPackageV2 (4.1.101.0)
+&lt;li&gt;Core 4.1.100.5
 &lt;ul&gt;
-&lt;li&gt;This feature adds an option to MediaPackage v2 TS origin endpoints to write the SAMPLE-AES audio setup information and transport stream timestamp in a single ID3 tag in packed audio segments&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Mgn (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;AWS Transform for migrations now returns the Availability Zone ID of each subnet in network migration mapper segment constructs, so you can see the zone that a subnet is placed in.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;NeptuneGraph (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;Adds support for updating replicaCount on provisioned graphs and updates validations for new fields introduced with Graph Sessions.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;S3 (4.1.100.3)
-&lt;ul&gt;
-&lt;li&gt;Fixed an issue where TransferUtility's OpenStreamWithResponse returned corrupted data without an error, because the checksum of a part streamed directly to the caller was never validated.&lt;/li&gt;
-&lt;li&gt;Fixed an issue where reading the stream from TransferUtility's OpenStreamWithResponse never returned if a part failed while later parts were waiting for buffer space, and made DownloadWithResponse and DownloadDirectoryWithResponse stop requesting the parts of a file once one of them has failed.&lt;/li&gt;
+&lt;li&gt;CredentialProfile.Properties now keeps a profile's own custom settings instead of replacing them with the contents of the referenced [services] section.&lt;/li&gt;
+&lt;li&gt;Service clients now use the profile's endpoint_url when the referenced [services] section has no endpoint_url, or a blank one, for that service.&lt;/li&gt;
+&lt;li&gt;To follow the service-specific endpoint URL specification, service clients no longer use an endpoint_url placed in a service sub-section of the profile itself, which the specification does not allow; move it into a [services] section referenced by the profile's services setting.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
