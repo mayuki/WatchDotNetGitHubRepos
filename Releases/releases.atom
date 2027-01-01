@@ -1,104 +1,23 @@
 ﻿<feed xmlns="http://www.w3.org/2005/Atom">
   <title>.NET related GitHub Releases</title>
   <link href="https://github.com/mayuki/WatchDotNetGitHubRepos" />
-  <updated>2026-12-31T04:20:29Z</updated>
+  <updated>2027-01-01T04:39:23Z</updated>
   <id>https://github.com/mayuki/WatchDotNetGitHubRepos</id>
   <entry>
-    <title>autofac/Autofac - Releases - 2026-12-30</title>
-    <id>https://github.com/autofac/Autofac#2026-12-30</id>
-    <link href="https://github.com/autofac/Autofac" />
-    <updated>2026-12-31T04:19:50Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/autofac/Autofac/releases/tag/v10.1.0"&gt;v10.1.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h2&gt;What's Changed&lt;/h2&gt;
-&lt;p&gt;Build large containers faster on .NET 10 and later - each constructor is now compiled the first time its component is resolved instead of during &lt;code&gt;Build()&lt;/code&gt;, so components that are never resolved cost almost nothing. Building 1,000 distinct components takes about 4 ms instead of 55 ms. Native AOT, .NET Framework, and .NET 8 and 9 are unchanged (Issue &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7302685564" data-permission-text="Title is private" data-url="https://github.com/autofac/Autofac/issues/1558" data-hovercard-type="issue" data-hovercard-url="/autofac/Autofac/issues/1558/hovercard" href="https://github.com/autofac/Autofac/issues/1558"&gt;#1558&lt;/a&gt;/PR &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7353066215" data-permission-text="Title is private" data-url="https://github.com/autofac/Autofac/issues/1560" data-hovercard-type="pull_request" data-hovercard-url="/autofac/Autofac/pull/1560/hovercard" href="https://github.com/autofac/Autofac/pull/1560"&gt;#1560&lt;/a&gt; - thanks &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/snaumenko-st/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/snaumenko-st"&gt;@snaumenko-st&lt;/a&gt; for the report!)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/autofac/Autofac/compare/v10.0.0...v10.1.0"&gt;&lt;tt&gt;v10.0.0...v10.1.0&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
-  <entry>
-    <title>aws/aws-sdk-net - Releases - 2026-12-30</title>
-    <id>https://github.com/aws/aws-sdk-net#2026-12-30</id>
-    <link href="https://github.com/aws/aws-sdk-net" />
-    <updated>2026-12-31T04:19:53Z</updated>
-    <content type="html">
-                &lt;div&gt;
-                    
-                        &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/aws/aws-sdk-net/releases/tag/4.1.33.0"&gt;4.1.33.0&lt;/a&gt;&lt;/h2&gt;
-                            &lt;div&gt;
-                                &lt;h3&gt;4.1.33.0 (2026-12-30 19:22 UTC)&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;BedrockAgentCoreControl (4.1.104.0)
-&lt;ul&gt;
-&lt;li&gt;Prompt Caching support for custom evaluators&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Connect (4.1.104.0)
-&lt;ul&gt;
-&lt;li&gt;Amazon Connect now supports agent proficiency levels from 0 to 10. New SearchTaskTemplates API allows for users to search for task templates based on task template name, task template description, field names, and field descriptions. CreateTaskTemplate now supports tag-on-create capabilities.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;EMRContainers (4.1.101.0)
-&lt;ul&gt;
-&lt;li&gt;This feature adds managedLogs and the S3 log encryptionKeyArn to job template monitoring configuration.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SageMaker (4.1.105.0)
-&lt;ul&gt;
-&lt;li&gt;Adds the SecurityConfig parameter to CreateHub and DescribeHub to encrypt hub content with a customer managed AWS KMS key. Adds the IncludedData parameter to DescribeHubContent. Set it to MetadataOnly to retrieve metadata without decrypt permission on the key (default AllData returns full content).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Core 4.1.100.5
-&lt;ul&gt;
-&lt;li&gt;CredentialProfile.Properties now keeps a profile's own custom settings instead of replacing them with the contents of the referenced [services] section.&lt;/li&gt;
-&lt;li&gt;Service clients now use the profile's endpoint_url when the referenced [services] section has no endpoint_url, or a blank one, for that service.&lt;/li&gt;
-&lt;li&gt;To follow the service-specific endpoint URL specification, service clients no longer use an endpoint_url placed in a service sub-section of the profile itself, which the specification does not allow; move it into a [services] section referenced by the profile's services setting.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-                            &lt;/div&gt;
-                        &lt;/article&gt;
-                    
-                &lt;/div&gt;
-            </content>
-  </entry>
-  <entry>
-    <title>Azure/azure-sdk-for-net - Releases - 2026-12-30</title>
-    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-30</id>
+    <title>Azure/azure-sdk-for-net - Releases - 2026-12-31</title>
+    <id>https://github.com/Azure/azure-sdk-for-net#2026-12-31</id>
     <link href="https://github.com/Azure/azure-sdk-for-net" />
-    <updated>2026-12-31T04:19:54Z</updated>
+    <updated>2027-01-01T04:38:47Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PureStorageBlock_1.1.0"&gt;Azure.ResourceManager.PureStorageBlock_1.1.0&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7232968"&gt;Azure.Template_1.0.3-beta.7232968&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;h2&gt;1.1.0 (2026-12-25)&lt;/h2&gt;
+                                &lt;h2&gt;1.0.3-beta.7232968 (2026-12-30)&lt;/h2&gt;
 &lt;h3&gt;Features Added&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Added support for API version &lt;code&gt;2026-10-01&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Added management resources and collections for Volume Groups (&lt;code&gt;PureStorageVolumeGroupResource&lt;/code&gt;, &lt;code&gt;PureStorageVolumeGroupCollection&lt;/code&gt;), Recoverable Volume Groups (&lt;code&gt;PureStorageRecoverableVolumeGroupResource&lt;/code&gt;, &lt;code&gt;PureStorageRecoverableVolumeGroupCollection&lt;/code&gt;), Volume Group Snapshots (&lt;code&gt;PureStorageVolumeGroupSnapshotResource&lt;/code&gt;, &lt;code&gt;PureStorageVolumeGroupSnapshotCollection&lt;/code&gt;), and PureStorage Volumes (&lt;code&gt;PureStorageVolumeResource&lt;/code&gt;, &lt;code&gt;PureStorageVolumeCollection&lt;/code&gt;), including POST-based snapshot listing (&lt;code&gt;PureStorageVolumeGroupResource.GetSnapshots&lt;/code&gt; / &lt;code&gt;GetSnapshotsAsync&lt;/code&gt; returning &lt;code&gt;PureStorageVolumeGroupSnapshotPostListResult&lt;/code&gt;) and volume/volume group overwrite and recovery operations.&lt;/li&gt;
-&lt;li&gt;Added Platform Console settings and authentication support (&lt;code&gt;PlatformConsoleSettings&lt;/code&gt;, &lt;code&gt;PlatformConsoleAuthenticationConfiguration&lt;/code&gt;, &lt;code&gt;PlatformConsoleAuthenticationResult&lt;/code&gt;, and &lt;code&gt;PureStoragePoolResource.ConfigurePlatformConsoleAuthentication&lt;/code&gt; / &lt;code&gt;ConfigurePlatformConsoleAuthenticationAsync&lt;/code&gt;), as well as iSCSI connection parameters (&lt;code&gt;PureStorageIscsiEndpoint&lt;/code&gt;, &lt;code&gt;PureStorageBlockConnectionParametersResult&lt;/code&gt;, and &lt;code&gt;PureStorageVolumeGroupResource.GetConnectionParameters&lt;/code&gt; / &lt;code&gt;GetConnectionParametersAsync&lt;/code&gt;).&lt;/li&gt;
-&lt;li&gt;Added SaaS resource activation and linking operations (&lt;code&gt;ActivatePureStorageSaaSResource&lt;/code&gt; / &lt;code&gt;ActivatePureStorageSaaSResourceAsync&lt;/code&gt;, &lt;code&gt;PureStorageReservationResource.LinkSaaS&lt;/code&gt; / &lt;code&gt;LinkSaaSAsync&lt;/code&gt;, and &lt;code&gt;PureStorageReservationResource.GetLatestLinkedSaaS&lt;/code&gt; / &lt;code&gt;GetLatestLinkedSaaSAsync&lt;/code&gt;) and associated content/result models.&lt;/li&gt;
-&lt;li&gt;Added &lt;code&gt;PureStoragePoolPatch.Properties&lt;/code&gt; (&lt;code&gt;PureStoragePoolUpdateProperties&lt;/code&gt;) to support updating both provisioned bandwidth and Platform Console settings, while preserving &lt;code&gt;PureStoragePoolPatch.StoragePoolUpdateProvisionedBandwidthMbPerSec&lt;/code&gt; as a hidden backward-compatibility property.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Breaking Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;The sync and async AVS connection actions (&lt;code&gt;DisableAvsConnection&lt;/code&gt;, &lt;code&gt;EnableAvsConnection&lt;/code&gt;, &lt;code&gt;FinalizeAvsConnection&lt;/code&gt;, and &lt;code&gt;RepairAvsConnection&lt;/code&gt;) now use &lt;code&gt;Azure-AsyncOperation&lt;/code&gt; instead of &lt;code&gt;Location&lt;/code&gt; for long-running operation completion with API version &lt;code&gt;2026-10-01&lt;/code&gt;. Equivalent live-service completion semantics are assumed and have not been verified.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Other Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Additional service/live/recorded scenario tests are not a prerequisite for this stable release, and the release does not wait for service-team test coverage. The SDK continues to follow the published &lt;code&gt;Azure-AsyncOperation&lt;/code&gt; response contract for &lt;code&gt;LinkSaaS&lt;/code&gt;; its live completion response remains unverified.&lt;/li&gt;
-&lt;li&gt;Preserved the GA patch properties and model factory parameter names and optional defaults after the generator renamed synthesized update models. Also preserved the prefixed &lt;code&gt;PureStoragePoolPatch.PureStoragePoolUpdateProvisionedBandwidthMbPerSec&lt;/code&gt; property and the &lt;code&gt;pureStorageAvs*UpdateSoftDeletion&lt;/code&gt; factory parameter names from the unreleased main-branch API.&lt;/li&gt;
-&lt;li&gt;Preserved &lt;code&gt;PureStoragePoolPatch&lt;/code&gt; model factory calls with a &lt;code&gt;null&lt;/code&gt; or &lt;code&gt;default&lt;/code&gt; bandwidth argument by suppressing the conflicting properties-wrapper overload. Platform Console settings remain available through the returned patch's &lt;code&gt;Properties&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added &lt;code&gt;WidgetAnalyticsClientSettings&lt;/code&gt; to support creating a &lt;code&gt;WidgetAnalyticsClient&lt;/code&gt; from &lt;code&gt;IConfiguration&lt;/code&gt;, including configuration-based credential resolution and dependency injection registration.&lt;/li&gt;
 &lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
@@ -107,35 +26,47 @@
             </content>
   </entry>
   <entry>
-    <title>StackExchange/StackExchange.Redis - Releases - 2026-12-30</title>
-    <id>https://github.com/StackExchange/StackExchange.Redis#2026-12-30</id>
-    <link href="https://github.com/StackExchange/StackExchange.Redis" />
-    <updated>2026-12-31T04:20:25Z</updated>
+    <title>CommunityToolkit/Aspire - Releases - 2026-12-31</title>
+    <id>https://github.com/CommunityToolkit/Aspire#2026-12-31</id>
+    <link href="https://github.com/CommunityToolkit/Aspire" />
+    <updated>2027-01-01T04:38:53Z</updated>
     <content type="html">
                 &lt;div&gt;
                     
                         &lt;article&gt;
-                            &lt;h2&gt;&lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/4.0.0-rc3"&gt;4.0.0-rc3&lt;/a&gt;&lt;/h2&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/CommunityToolkit/Aspire/releases/tag/v17.0.2"&gt;v17.0.2&lt;/a&gt;&lt;/h2&gt;
                             &lt;div&gt;
-                                &lt;p&gt;The third release candidate of StackExchange.Redis 4.0, and we expect it to be the last before 4.0.0. This is a pre-release: please try it, and &lt;a href="https://github.com/seredis/StackExchange.Redis/issues"&gt;report what you find&lt;/a&gt;. The current stable release is &lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/3.6.0"&gt;3.6.0&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Upgrading from 3.x still needs no code changes. &lt;strong&gt;&lt;a href="https://seredis.dev/WhatsNew" rel="nofollow"&gt;What's new in 4.0&lt;/a&gt;&lt;/strong&gt; covers everything 4.0 brings, with the release each change arrived in, and &lt;strong&gt;&lt;a href="https://seredis.dev/Upgrading" rel="nofollow"&gt;Upgrading to 4.0&lt;/a&gt;&lt;/strong&gt; lists the behaviour differences worth checking.&lt;/p&gt;
-&lt;h2&gt;Highlights since rc2&lt;/h2&gt;
+                                
+                            &lt;/div&gt;
+                        &lt;/article&gt;
+                    
+                &lt;/div&gt;
+            </content>
+  </entry>
+  <entry>
+    <title>mysql-net/MySqlConnector - Releases - 2026-12-31</title>
+    <id>https://github.com/mysql-net/MySqlConnector#2026-12-31</id>
+    <link href="https://github.com/mysql-net/MySqlConnector" />
+    <updated>2027-01-01T04:39:15Z</updated>
+    <content type="html">
+                &lt;div&gt;
+                    
+                        &lt;article&gt;
+                            &lt;h2&gt;&lt;a href="https://github.com/mysql-net/MySqlConnector/releases/tag/3.1.1"&gt;3.1.1&lt;/a&gt;&lt;/h2&gt;
+                            &lt;div&gt;
+                                &lt;ul&gt;
+&lt;li&gt;Fix &lt;a href="https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-cwmm-6395-fr7q"&gt;GHSA-cwmm-6395-fr7q&lt;/a&gt;: Certificate for a different host accepted on Windows when &lt;code&gt;SslCa&lt;/code&gt; is used.
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Declared Lua scripts&lt;/strong&gt; &lt;em&gt;(experimental, &lt;a href="https://seredis.dev/exp/SER105" rel="nofollow"&gt;SER105&lt;/a&gt;)&lt;/em&gt;: write a script on a method, with its parameters as the script's variables, and the build implements it and checks the Lua. (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7243505119" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3574" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3574/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3574"&gt;#3574&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Connecting on demand&lt;/strong&gt;: &lt;code&gt;connectMode=onDemand&lt;/code&gt; connects to servers as commands need them, and &lt;code&gt;replicasOnDemand&lt;/code&gt; leaves replicas until a read wants one. (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7253878188" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3575" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3575/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3575"&gt;#3575&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cluster quality of life&lt;/strong&gt;: &lt;code&gt;db.Keys.CountAsync&lt;/code&gt;/&lt;code&gt;FlushAsync&lt;/code&gt;/&lt;code&gt;ScanAsync&lt;/code&gt; across every shard (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7216473450" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3557" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3557/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3557"&gt;#3557&lt;/a&gt;), &lt;code&gt;MGET&lt;/code&gt; across slots (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7178919121" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3544" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3544/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3544"&gt;#3544&lt;/a&gt;), batches that honour replica preferences (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7194314854" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3554" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3554/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3554"&gt;#3554&lt;/a&gt;), and &lt;code&gt;READONLY&lt;/code&gt; on replica connections so replica reads are served by replicas (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7185121077" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3547" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3547/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3547"&gt;#3547&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Configuration and connecting&lt;/strong&gt;: &lt;code&gt;encode=%&lt;/code&gt; for values with commas or edge spaces (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7223194248" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3564" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3564/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3564"&gt;#3564&lt;/a&gt;), and a fallback to the last good address when DNS fails or stalls (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7229535689" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3571" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3571/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3571"&gt;#3571&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Error messages that group well&lt;/strong&gt; in log and APM tools, for timeouts and connect failures (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7221691941" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3562" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3562/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3562"&gt;#3562&lt;/a&gt;, &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7370498450" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3596" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3596/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3596"&gt;#3596&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Plus &lt;code&gt;decimal&lt;/code&gt; in &lt;code&gt;RedisValue&lt;/code&gt; (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7223272471" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3565" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3565/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3565"&gt;#3565&lt;/a&gt;), &lt;code&gt;TryGet*&lt;/code&gt; on profiled commands (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7223119128" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3563" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3563/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3563"&gt;#3563&lt;/a&gt;), RESP3 pub/sub sharing by default on Garnet and Dragonfly 1.15+ (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6764240701" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3397" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3397/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3397"&gt;#3397&lt;/a&gt;), and fixes for sentinel, failover, TLS reporting, leases and timeouts. The full list is in the changelog below.&lt;/li&gt;
+&lt;li&gt;On Windows, with &lt;code&gt;SslMode=VerifyFull&lt;/code&gt;, the host name is now checked when the server's certificate is validated against the &lt;code&gt;SslCa&lt;/code&gt; certificates.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2&gt;What to check when you upgrade from rc2&lt;/h2&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Possibly Breaking&lt;/strong&gt; Mark &lt;code&gt;MySqlHelper.EscapeString&lt;/code&gt; as &lt;code&gt;[Obsolete]&lt;/code&gt;: &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7413426410" data-permission-text="Title is private" data-url="https://github.com/mysql-net/MySqlConnector/issues/1717" data-hovercard-type="issue" data-hovercard-url="/mysql-net/MySqlConnector/issues/1717/hovercard" href="https://github.com/mysql-net/MySqlConnector/issues/1717"&gt;#1717&lt;/a&gt;.
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Exception messages&lt;/strong&gt; have a new shape: a fixed description, then everything that varies in one pair of parentheses. With &lt;code&gt;IncludeDetailInExceptions&lt;/code&gt; off, timeout messages leave out the counters and pool state. (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7221691941" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3562" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3562/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3562"&gt;#3562&lt;/a&gt;, &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7370498450" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3596" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3596/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3596"&gt;#3596&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;TLS failures&lt;/strong&gt;: a handshake dropped by the other end is &lt;code&gt;UnableToConnect&lt;/code&gt;, not &lt;code&gt;AuthenticationFailure&lt;/code&gt;, and a failed handshake is described as a TLS problem. (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7189815950" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3551" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3551/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3551"&gt;#3551&lt;/a&gt;, &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7337184051" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3593" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3593/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3593"&gt;#3593&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Pub/sub on Garnet and Dragonfly 1.15+&lt;/strong&gt; shares the interactive connection under RESP3; &lt;code&gt;sharedSubscriptionConnection=false&lt;/code&gt; keeps a dedicated one. (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6764240701" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3397" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3397/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3397"&gt;#3397&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;A write sent to a node that has just become a replica&lt;/strong&gt; is a &lt;code&gt;RedisConnectionException&lt;/code&gt;, so retry policies treat it as transient. (&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7221484490" data-permission-text="Title is private" data-url="https://github.com/seredis/StackExchange.Redis/issues/3561" data-hovercard-type="pull_request" data-hovercard-url="/seredis/StackExchange.Redis/pull/3561/hovercard" href="https://github.com/seredis/StackExchange.Redis/pull/3561"&gt;#3561&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Use command parameters instead of building SQL from escaped strings.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/seredis/StackExchange.Redis/compare/4.0.0-rc2...4.0.0-rc3"&gt;&lt;tt&gt;4.0.0-rc2...4.0.0-rc3&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;Thanks to &lt;a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Zaneris/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Zaneris"&gt;@Zaneris&lt;/a&gt; for reporting this vulnerability.&lt;/li&gt;
+&lt;/ul&gt;
                             &lt;/div&gt;
                         &lt;/article&gt;
                     
